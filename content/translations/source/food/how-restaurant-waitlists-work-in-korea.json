@@ -1,0 +1,3392 @@
+{
+  "schemaVersion": 2,
+  "sourceLocale": "en",
+  "sourcePath": "/food/how-restaurant-waitlists-work-in-korea",
+  "sourceFile": "app/food/how-restaurant-waitlists-work-in-korea/page.tsx",
+  "extractor": "extract-pilot-1",
+  "units": [
+    {
+      "id": "meta-title-9bf6c097",
+      "kind": "meta",
+      "tag": "title",
+      "anchor": "meta",
+      "group": "meta",
+      "path": "metadata.title",
+      "origin": "metadata.title",
+      "text": "How Restaurant Waitlists Work in Korea: Apps, Tablets & Paper Lists",
+      "attrs": {},
+      "placeholders": {},
+      "hash": "9bf6c09729248053ef3ffb86e9d7694f02bd1df4855c61310cce8c3882e8199b",
+      "translate": true,
+      "protect": [],
+      "firstPerson": false,
+      "inArticle": false,
+      "needsReview": false
+    },
+    {
+      "id": "meta-description-f3675e6a",
+      "kind": "meta",
+      "tag": "description",
+      "anchor": "meta",
+      "group": "meta",
+      "path": "metadata.description",
+      "origin": "metadata.description",
+      "text": "How Korean restaurant waitlists actually work: waiting tablets, paper lists, café order waits, and what to do without a Korean phone number.",
+      "attrs": {},
+      "placeholders": {},
+      "hash": "f3675e6a7f9e47ac4480f4c4be986d2015cb65957f9f870bbde6339b0396f18b",
+      "translate": true,
+      "protect": [],
+      "firstPerson": false,
+      "inArticle": false,
+      "needsReview": false
+    },
+    {
+      "id": "header-a-4caa539b",
+      "kind": "block",
+      "tag": "a",
+      "anchor": "header",
+      "group": "header",
+      "path": "page>main[1]>div[1]>article[1]>header[1]>Link[1]",
+      "origin": "jsx",
+      "text": "← Back to Food",
+      "attrs": {
+        "href": "/food"
+      },
+      "placeholders": {},
+      "hash": "4caa539b198df5094059f1a30171b7dca9a4c19244fa6aef92b1c6e4394484a0",
+      "translate": true,
+      "protect": [],
+      "firstPerson": false,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "header-p-fca56cd2",
+      "kind": "block",
+      "tag": "p",
+      "anchor": "header",
+      "group": "header",
+      "path": "page>main[1]>div[1]>article[1]>header[1]>p[1]",
+      "origin": "jsx",
+      "text": "Food guide",
+      "attrs": {},
+      "placeholders": {},
+      "hash": "fca56cd2d3ae40a07f1d1fd5f3b4b257238a751ded8d2a5ad635b29d07e02988",
+      "translate": true,
+      "protect": [],
+      "firstPerson": false,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "header-h1-359af001",
+      "kind": "block",
+      "tag": "h1",
+      "anchor": "header",
+      "group": "header",
+      "path": "page>main[1]>div[1]>article[1]>header[1]>h1[1]",
+      "origin": "jsx",
+      "text": "How Restaurant Waitlists Work in Korea: Apps, Tablets & Paper Lists",
+      "attrs": {},
+      "placeholders": {},
+      "hash": "359af00141bc766282bb44dced52be61f67329b8bd23c5556c84993a8d984957",
+      "translate": true,
+      "protect": [],
+      "firstPerson": false,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "header-p-38087d60",
+      "kind": "block",
+      "tag": "p",
+      "anchor": "header",
+      "group": "header",
+      "path": "page>main[1]>div[1]>article[1]>header[1]>p[2]",
+      "origin": "jsx",
+      "text": "8 min read",
+      "attrs": {},
+      "placeholders": {},
+      "hash": "38087d60a3222ea4567ad77ba22992e07b13ab2c1c3f68945cfcd40f820d1ae5",
+      "translate": true,
+      "protect": [],
+      "firstPerson": false,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "introduction-section-aria-label-0d0e8a7b",
+      "kind": "attr",
+      "tag": "section@aria-label",
+      "anchor": "introduction",
+      "group": "introduction",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section[1]@aria-label",
+      "origin": "jsx",
+      "text": "Introduction",
+      "attrs": {},
+      "placeholders": {},
+      "hash": "0d0e8a7b489fe3c8c26c632a37d695a61619d1ddcd766a10b6bb727dc3e17032",
+      "translate": true,
+      "protect": [],
+      "firstPerson": false,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "introduction-p-68e597e7",
+      "kind": "block",
+      "tag": "p",
+      "anchor": "introduction",
+      "group": "introduction",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section[1]>p[1]",
+      "origin": "jsx",
+      "text": "You arrive at a popular restaurant in Korea, ready for a good meal. There are people outside, but you can't tell if they're waiting for a table, picking up an order, or just hanging around.",
+      "attrs": {},
+      "placeholders": {},
+      "hash": "68e597e7d153ae5e3bfabc875ad35cac8ffb305c5cd138675b8fa045720c5a0e",
+      "translate": true,
+      "protect": [],
+      "firstPerson": false,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "introduction-p-ac399fd7",
+      "kind": "block",
+      "tag": "p",
+      "anchor": "introduction",
+      "group": "introduction",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section[1]>p[2]",
+      "origin": "jsx",
+      "text": "Should you stand in line? Find a tablet? Ask a staff member?",
+      "attrs": {},
+      "placeholders": {},
+      "hash": "ac399fd74909b31955b85fafdec0e9dc5a195d1f2f36f254810d13ae9c8a5e1f",
+      "translate": true,
+      "protect": [],
+      "firstPerson": false,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "introduction-p-8a777aff",
+      "kind": "block",
+      "tag": "p",
+      "anchor": "introduction",
+      "group": "introduction",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section[1]>p[3]",
+      "origin": "jsx",
+      "text": "The confusing part is that {strong1}not every Korean restaurant handles waiting the same way.{/strong1}",
+      "attrs": {},
+      "placeholders": {
+        "strong1": {
+          "tag": "strong",
+          "attrs": {}
+        }
+      },
+      "hash": "8a777aff9f57c29427b4a2adc891fe4f523b2d28a234a3d2c021e3a69a692c45",
+      "translate": true,
+      "protect": [],
+      "firstPerson": false,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "introduction-p-8e0ded80",
+      "kind": "block",
+      "tag": "p",
+      "anchor": "introduction",
+      "group": "introduction",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section[1]>p[4]",
+      "origin": "jsx",
+      "text": "During my three-day trip to Gangneung in September 2026, I experienced three different kinds of waiting: a digital waitlist, a line followed by a long drink-preparation wait, and a handwritten waiting list.",
+      "attrs": {},
+      "placeholders": {},
+      "hash": "8e0ded8017d3d04a4bfd3c16320b4f3e622089754d336690661d22b4da7017d5",
+      "translate": true,
+      "protect": [],
+      "firstPerson": true,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "introduction-p-ec7d6ac7",
+      "kind": "block",
+      "tag": "p",
+      "anchor": "introduction",
+      "group": "introduction",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section[1]>p[5]",
+      "origin": "jsx",
+      "text": "Here's how they worked and what I'd recommend to someone visiting Korea for the first time.",
+      "attrs": {},
+      "placeholders": {},
+      "hash": "ec7d6ac7b24e7bc031c865aafffa18a5d750d75a1ec58df103b5a2c03f4d18a3",
+      "translate": true,
+      "protect": [],
+      "firstPerson": true,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "before-you-go-h2-3987ed1c",
+      "kind": "block",
+      "tag": "h2",
+      "anchor": "before-you-go",
+      "group": "before-you-go",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#before-you-go>h2[1]",
+      "origin": "jsx",
+      "text": "1. Before You Go: Check How the Restaurant Handles Waiting",
+      "attrs": {},
+      "placeholders": {},
+      "hash": "3987ed1cec3da05dbe1c60c7abda9ab9b2a2586afb5c07a31299ad8f3de66147",
+      "translate": true,
+      "protect": [],
+      "firstPerson": false,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "before-you-go-p-577f4035",
+      "kind": "block",
+      "tag": "p",
+      "anchor": "before-you-go",
+      "group": "before-you-go",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#before-you-go>p[1]",
+      "origin": "jsx",
+      "text": "If there's a restaurant you really want to visit, check its waiting system before leaving your hotel.",
+      "attrs": {},
+      "placeholders": {},
+      "hash": "577f40351e418be59ae064819cbdad1be543bf7cb43c42a3857c6dea3837176d",
+      "translate": true,
+      "protect": [],
+      "firstPerson": false,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "before-you-go-p-89a6fa3e",
+      "kind": "block",
+      "tag": "p",
+      "anchor": "before-you-go",
+      "group": "before-you-go",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#before-you-go>p[2]",
+      "origin": "jsx",
+      "text": "A few places worth checking are:",
+      "attrs": {},
+      "placeholders": {},
+      "hash": "89a6fa3ebcc3dde50369a2259968d21b62faaa3c9102eb8ccb1a7bd595daae28",
+      "translate": true,
+      "protect": [],
+      "firstPerson": false,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "before-you-go-li-8afc6b8f",
+      "kind": "block",
+      "tag": "li",
+      "anchor": "before-you-go",
+      "group": "before-you-go",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#before-you-go>ul[1]>li[1]",
+      "origin": "jsx",
+      "text": "{strong1}CATCHTABLE:{/strong1} A Korean app that some restaurants use for reservations and waitlists. International visitors can use {strong2}CATCHTABLE GLOBAL{/strong2}, a version made for travelers (more on that below).",
+      "attrs": {},
+      "placeholders": {
+        "strong1": {
+          "tag": "strong",
+          "attrs": {}
+        },
+        "strong2": {
+          "tag": "strong",
+          "attrs": {}
+        }
+      },
+      "hash": "8afc6b8f594efe1c346f869eaac116f803cf943d69c0e3a5da0ce75a93113a4e",
+      "translate": true,
+      "protect": [],
+      "firstPerson": false,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "before-you-go-li-a23bd832",
+      "kind": "block",
+      "tag": "li",
+      "anchor": "before-you-go",
+      "group": "before-you-go",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#before-you-go>ul[1]>li[2]",
+      "origin": "jsx",
+      "text": "{strong1}Tabling ({span1}테이블링{/span1}):{/strong1} Another Korean service used for restaurant waiting and reservations. Registration requirements and available features can vary.",
+      "attrs": {},
+      "placeholders": {
+        "strong1": {
+          "tag": "strong",
+          "attrs": {}
+        },
+        "span1": {
+          "tag": "span",
+          "attrs": {
+            "lang": "ko"
+          }
+        }
+      },
+      "hash": "a23bd832f5e18660a8d56ec8e9dd82abdb01a455b744538aa8b52afce10b7580",
+      "translate": true,
+      "protect": [
+        "테이블링"
+      ],
+      "firstPerson": false,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "before-you-go-li-d78f5d2c",
+      "kind": "block",
+      "tag": "li",
+      "anchor": "before-you-go",
+      "group": "before-you-go",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#before-you-go>ul[1]>li[3]",
+      "origin": "jsx",
+      "text": "{strong1}The restaurant's official Instagram:{/strong1} Some businesses post waiting instructions, opening hours, or announcements there.",
+      "attrs": {},
+      "placeholders": {
+        "strong1": {
+          "tag": "strong",
+          "attrs": {}
+        }
+      },
+      "hash": "d78f5d2c4d161fb963b17fc6fb2db73e0afb151f10f4e3010e616d6ac28897f7",
+      "translate": true,
+      "protect": [],
+      "firstPerson": false,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "before-you-go-p-6ae64ec7",
+      "kind": "block",
+      "tag": "p",
+      "anchor": "before-you-go",
+      "group": "before-you-go",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#before-you-go>p[3]",
+      "origin": "jsx",
+      "text": "If you can't find anything online, don't worry. Some restaurants still handle waiting entirely in person.",
+      "attrs": {},
+      "placeholders": {},
+      "hash": "6ae64ec7a7c2020b2e2f495c9ed8098b883bda24154c3a22369dc289fb3d2651",
+      "translate": true,
+      "protect": [],
+      "firstPerson": false,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "before-you-go-p-7d49601f",
+      "kind": "block",
+      "tag": "p",
+      "anchor": "before-you-go",
+      "group": "before-you-go",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#before-you-go>p[4]",
+      "origin": "jsx",
+      "text": "The important thing is not to assume every restaurant uses the same app.",
+      "attrs": {},
+      "placeholders": {},
+      "hash": "7d49601f14463e708178321dc7af57fab7a8b6d12b54888d156378ff6db116e3",
+      "translate": true,
+      "protect": [],
+      "firstPerson": false,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "arriving-h2-8e277584",
+      "kind": "block",
+      "tag": "h2",
+      "anchor": "arriving",
+      "group": "arriving",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#arriving>h2[1]",
+      "origin": "jsx",
+      "text": "2. Arriving at the Restaurant: What Should You Look For?",
+      "attrs": {},
+      "placeholders": {},
+      "hash": "8e277584c627a3b233693e088902e07f82eaf2bab7d8058899bcbef367d099c9",
+      "translate": true,
+      "protect": [],
+      "firstPerson": false,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "arriving-p-cf71854d",
+      "kind": "block",
+      "tag": "p",
+      "anchor": "arriving",
+      "group": "arriving",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#arriving>p[1]",
+      "origin": "jsx",
+      "text": "When you arrive, first look around the entrance.",
+      "attrs": {},
+      "placeholders": {},
+      "hash": "cf71854d0da77235eaf41d95b089d283008dcefd9337e4e82e86659cb3cac4a2",
+      "translate": true,
+      "protect": [],
+      "firstPerson": false,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "arriving-h3-3e79b067",
+      "kind": "block",
+      "tag": "h3",
+      "anchor": "arriving",
+      "group": "arriving",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#arriving>h3[1]",
+      "origin": "jsx",
+      "text": "If you see a tablet or waiting kiosk",
+      "attrs": {},
+      "placeholders": {},
+      "hash": "3e79b06760dbf6a84ba3bdde60ef535a2a787f13459d50dad571aaa87214a70a",
+      "translate": true,
+      "protect": [],
+      "firstPerson": false,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "arriving-p-1226f1e8",
+      "kind": "block",
+      "tag": "p",
+      "anchor": "arriving",
+      "group": "arriving",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#arriving>p[2]",
+      "origin": "jsx",
+      "text": "The restaurant may use a digital waiting system. Check whether you need to enter your party size, phone number, or other information.",
+      "attrs": {},
+      "placeholders": {},
+      "hash": "1226f1e8d37bdd251f4a04921c5eeb988494a7539a04803b7b8cc868b1fbd2e2",
+      "translate": true,
+      "protect": [],
+      "firstPerson": false,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "arriving-p-7df71b8a",
+      "kind": "block",
+      "tag": "p",
+      "anchor": "arriving",
+      "group": "arriving",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#arriving>p[3]",
+      "origin": "jsx",
+      "text": "Before registering, make sure you understand how you'll know when it's your turn.",
+      "attrs": {},
+      "placeholders": {},
+      "hash": "7df71b8a053dcde5a016b7d8aafb431e54ef732c71889989baf24c9cbac8b2f6",
+      "translate": true,
+      "protect": [],
+      "firstPerson": false,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "arriving-h3-3e4ac5e0",
+      "kind": "block",
+      "tag": "h3",
+      "anchor": "arriving",
+      "group": "arriving",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#arriving>h3[2]",
+      "origin": "jsx",
+      "text": "If you see a notebook or waiting sheet",
+      "attrs": {},
+      "placeholders": {},
+      "hash": "3e4ac5e00d90c3ed4b4af294ce7c6c11cc5db58813ac477395d42afa455ccce9",
+      "translate": true,
+      "protect": [],
+      "firstPerson": false,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "arriving-p-9a80f164",
+      "kind": "block",
+      "tag": "p",
+      "anchor": "arriving",
+      "group": "arriving",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#arriving>p[4]",
+      "origin": "jsx",
+      "text": "Look for spaces to write your name and the number of people in your group.",
+      "attrs": {},
+      "placeholders": {},
+      "hash": "9a80f16449d83b2d36ce09797a2993cb5440850249d83c12c3f13a595a49c959",
+      "translate": true,
+      "protect": [],
+      "firstPerson": false,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "arriving-p-1739de76",
+      "kind": "block",
+      "tag": "p",
+      "anchor": "arriving",
+      "group": "arriving",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#arriving>p[5]",
+      "origin": "jsx",
+      "text": "Some restaurants use a simple handwritten list, and staff call customers when a table is ready.",
+      "attrs": {},
+      "placeholders": {},
+      "hash": "1739de76096eaca46efc21e83eabb0efdca82bb566811aeb0ded06bea15dd25f",
+      "translate": true,
+      "protect": [],
+      "firstPerson": false,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "arriving-h3-612222ae",
+      "kind": "block",
+      "tag": "h3",
+      "anchor": "arriving",
+      "group": "arriving",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#arriving>h3[3]",
+      "origin": "jsx",
+      "text": "If there's a line outside",
+      "attrs": {},
+      "placeholders": {},
+      "hash": "612222ae0399aa53cdb162928e5b551372cb7785ebe82be208c259f8918386f0",
+      "translate": true,
+      "protect": [],
+      "firstPerson": false,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "arriving-p-12695cc0",
+      "kind": "block",
+      "tag": "p",
+      "anchor": "arriving",
+      "group": "arriving",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#arriving>p[6]",
+      "origin": "jsx",
+      "text": "Check what the line is for. People might be waiting to register, enter the restaurant, or order food.",
+      "attrs": {},
+      "placeholders": {},
+      "hash": "12695cc09b3cd0588b04735a42ee17f16443c55d614392afbbf591011bc84205",
+      "translate": true,
+      "protect": [],
+      "firstPerson": false,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "arriving-h3-5400d102",
+      "kind": "block",
+      "tag": "h3",
+      "anchor": "arriving",
+      "group": "arriving",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#arriving>h3[4]",
+      "origin": "jsx",
+      "text": "If you can't find any waiting instructions",
+      "attrs": {},
+      "placeholders": {},
+      "hash": "5400d102d7e5b442ceabb2a64643562af1801accf22d4aa9701326f4b286b0ba",
+      "translate": true,
+      "protect": [],
+      "firstPerson": false,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "arriving-p-4f097cd8",
+      "kind": "block",
+      "tag": "p",
+      "anchor": "arriving",
+      "group": "arriving",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#arriving>p[7]",
+      "origin": "jsx",
+      "text": "Ask a staff member.",
+      "attrs": {},
+      "placeholders": {},
+      "hash": "4f097cd8dd0fe0d2b309188edd5061c2f2365de615e46f4fd892c42d595be79e",
+      "translate": true,
+      "protect": [],
+      "firstPerson": false,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "arriving-p-be6f17ea",
+      "kind": "block",
+      "tag": "p",
+      "anchor": "arriving",
+      "group": "arriving",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#arriving>p[8]",
+      "origin": "jsx",
+      "text": "Even if a table looks empty, don't assume you can sit down immediately. The restaurant may have a waiting list or reserved tables.",
+      "attrs": {},
+      "placeholders": {},
+      "hash": "be6f17ea4f4e99c61571a5c2450c468d05aa95de6c040ed667ef6db410aa5bff",
+      "translate": true,
+      "protect": [],
+      "firstPerson": false,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "arriving-p-9bc36535",
+      "kind": "block",
+      "tag": "p",
+      "anchor": "arriving",
+      "group": "arriving",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#arriving>p[9]",
+      "origin": "jsx",
+      "text": "I've also encountered restaurants where the waiting sheet wasn't displayed at the entrance. You had to ask a staff member for it.",
+      "attrs": {},
+      "placeholders": {},
+      "hash": "9bc36535f0113770e7bc85353c9a6befe548dce2a06b4ea8d9c0e512407ba477",
+      "translate": true,
+      "protect": [],
+      "firstPerson": true,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "arriving-p-23120795",
+      "kind": "block",
+      "tag": "p",
+      "anchor": "arriving",
+      "group": "arriving",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#arriving>p[10]",
+      "origin": "jsx",
+      "text": "Sometimes a quick question saves a lot of confusion.",
+      "attrs": {},
+      "placeholders": {},
+      "hash": "23120795b0ae78faebee2063ecf618cadd8128d43fa9f8b8a6acab78686d2eea",
+      "translate": true,
+      "protect": [],
+      "firstPerson": false,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "donghwa-garden-h2-c848739d",
+      "kind": "block",
+      "tag": "h2",
+      "anchor": "donghwa-garden",
+      "group": "donghwa-garden",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#donghwa-garden>h2[1]",
+      "origin": "jsx",
+      "text": "3. Donghwa Garden: Registering at a Tablet and Tracking My Place",
+      "attrs": {},
+      "placeholders": {},
+      "hash": "c848739d9b1184239441995a7024ac3ddaf51679e03d8a183d20aee1239e7185",
+      "translate": true,
+      "protect": [],
+      "firstPerson": false,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "donghwa-garden-p-5dda8bc0",
+      "kind": "block",
+      "tag": "p",
+      "anchor": "donghwa-garden",
+      "group": "donghwa-garden",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#donghwa-garden>p[1]",
+      "origin": "jsx",
+      "text": "One of the most memorable waits on my Gangneung trip was at Donghwa Garden ({span1}동화가든{/span1}), known for its spicy jjamppong sundubu.",
+      "attrs": {},
+      "placeholders": {
+        "span1": {
+          "tag": "span",
+          "attrs": {
+            "lang": "ko"
+          }
+        }
+      },
+      "hash": "5dda8bc06a00f6e9671375725a434ce83e8665e47dfa4d59b9b4ca5509850117",
+      "translate": true,
+      "protect": [
+        "동화가든"
+      ],
+      "firstPerson": true,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "donghwa-garden-p-2a519e61",
+      "kind": "block",
+      "tag": "p",
+      "anchor": "donghwa-garden",
+      "group": "donghwa-garden",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#donghwa-garden>p[2]",
+      "origin": "jsx",
+      "text": "I had no idea it would be so crowded.",
+      "attrs": {},
+      "placeholders": {},
+      "hash": "2a519e61f034f602654f0a99998cf32964b60d719d72b8824abc1b68b2e63f5f",
+      "translate": true,
+      "protect": [],
+      "firstPerson": true,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "donghwa-garden-articlephoto-alt-f6b4511a",
+      "kind": "attr",
+      "tag": "ArticlePhoto@alt",
+      "anchor": "donghwa-garden",
+      "group": "donghwa-garden",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#donghwa-garden>ArticlePhoto[1]@alt",
+      "origin": "jsx",
+      "text": "The Donghwa Garden restaurant building in Gangneung, with its Korean sign.",
+      "attrs": {
+        "src": "/images/travel/3-days-in-gangneung/donghwa-garden-storefront.webp"
+      },
+      "placeholders": {},
+      "hash": "f6b4511a59a3de5c0ec445c5d14d73c3368208bf4f40bd87dae55eb4b8c8392d",
+      "translate": true,
+      "protect": [],
+      "firstPerson": false,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "donghwa-garden-p-ed28cf9a",
+      "kind": "block",
+      "tag": "p",
+      "anchor": "donghwa-garden",
+      "group": "donghwa-garden",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#donghwa-garden>p[3]",
+      "origin": "jsx",
+      "text": "I registered using one of the three tablets outside the restaurant and entered my Korean phone number. My waitlist registration was linked to the CATCHTABLE app, and I received notifications through both the app and KakaoTalk.",
+      "attrs": {},
+      "placeholders": {},
+      "hash": "ed28cf9a7fc7cf6ea3cff91703bccc66a886a949ce4c75b314456ccb83ae9a52",
+      "translate": true,
+      "protect": [],
+      "firstPerson": true,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "donghwa-garden-p-3723c336",
+      "kind": "block",
+      "tag": "p",
+      "anchor": "donghwa-garden",
+      "group": "donghwa-garden",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#donghwa-garden>p[4]",
+      "origin": "jsx",
+      "text": "The useful part was being able to check how many groups were ahead of me and the estimated waiting time.",
+      "attrs": {},
+      "placeholders": {},
+      "hash": "3723c336dcbe33ca06c5021144cd096be4307bef6454b4162955610c2c71103f",
+      "translate": true,
+      "protect": [],
+      "firstPerson": true,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "donghwa-garden-p-6124a2c9",
+      "kind": "block",
+      "tag": "p",
+      "anchor": "donghwa-garden",
+      "group": "donghwa-garden",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#donghwa-garden>p[5]",
+      "origin": "jsx",
+      "text": "Instead of standing in the same spot for two hours, I walked around the nearby area and spent some time sitting in the waiting area outside the restaurant.",
+      "attrs": {},
+      "placeholders": {},
+      "hash": "6124a2c908a195d6caf89497f988cfdb01c8c58af57ba4a1ee8c1072fbbd61a1",
+      "translate": true,
+      "protect": [],
+      "firstPerson": true,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "donghwa-garden-p-16a3c533",
+      "kind": "block",
+      "tag": "p",
+      "anchor": "donghwa-garden",
+      "group": "donghwa-garden",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#donghwa-garden>p[6]",
+      "origin": "jsx",
+      "text": "{strong1}My total wait was around two hours.{/strong1}",
+      "attrs": {},
+      "placeholders": {
+        "strong1": {
+          "tag": "strong",
+          "attrs": {}
+        }
+      },
+      "hash": "16a3c533444c9ae3321c95dbf9fbeb1e4b7fd7e6c57aa23f07c958974787d88b",
+      "translate": true,
+      "protect": [],
+      "firstPerson": false,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "donghwa-garden-p-4f4dfef2",
+      "kind": "block",
+      "tag": "p",
+      "anchor": "donghwa-garden",
+      "group": "donghwa-garden",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#donghwa-garden>p[7]",
+      "origin": "jsx",
+      "text": "The estimated time helped me plan, but it's still an estimate, not a guaranteed seating time.",
+      "attrs": {},
+      "placeholders": {},
+      "hash": "4f4dfef2488db7267fa8ac6ef4499d8c2762fad7736b48065115d789413b7bf2",
+      "translate": true,
+      "protect": [],
+      "firstPerson": true,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "donghwa-garden-p-4b845d51",
+      "kind": "block",
+      "tag": "p",
+      "anchor": "donghwa-garden",
+      "group": "donghwa-garden",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#donghwa-garden>p[8]",
+      "origin": "jsx",
+      "text": "My advice? If you join a digital waitlist, keep checking your position and follow the restaurant's instructions about when you need to return.",
+      "attrs": {},
+      "placeholders": {},
+      "hash": "4b845d5145cb02440e258e674ee17474b2e7e8c8573837002c6042b373c473bf",
+      "translate": true,
+      "protect": [],
+      "firstPerson": false,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "donghwa-garden-p-24cfb96d",
+      "kind": "block",
+      "tag": "p",
+      "anchor": "donghwa-garden",
+      "group": "donghwa-garden",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#donghwa-garden>p[9]",
+      "origin": "jsx",
+      "text": "One important detail: I used a Korean phone number. I didn't test whether Donghwa Garden's on-site tablets accepted foreign numbers or worked with CATCHTABLE GLOBAL.",
+      "attrs": {},
+      "placeholders": {},
+      "hash": "24cfb96df0612cdd1aee7336991823594a2db8f80c939a92c9561eadb44346c9",
+      "translate": true,
+      "protect": [],
+      "firstPerson": true,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "toetmaru-h2-ef59d955",
+      "kind": "block",
+      "tag": "h2",
+      "anchor": "toetmaru",
+      "group": "toetmaru",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#toetmaru>h2[1]",
+      "origin": "jsx",
+      "text": "4. Toetmaru: A Short Line Doesn't Always Mean a Short Wait",
+      "attrs": {},
+      "placeholders": {},
+      "hash": "ef59d95596bc39566b2856f545d160a523e43dd63c8ba392babdfe42ca97d503",
+      "translate": true,
+      "protect": [],
+      "firstPerson": false,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "toetmaru-p-f10b8a39",
+      "kind": "block",
+      "tag": "p",
+      "anchor": "toetmaru",
+      "group": "toetmaru",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#toetmaru>p[1]",
+      "origin": "jsx",
+      "text": "At Toetmaru ({span1}툇마루{/span1}), a café famous for black sesame coffee, I had a different experience.",
+      "attrs": {},
+      "placeholders": {
+        "span1": {
+          "tag": "span",
+          "attrs": {
+            "lang": "ko"
+          }
+        }
+      },
+      "hash": "f10b8a3945f771b095494aa39d168fe4f6586ad9278f730f4b8e829031a1f89d",
+      "translate": true,
+      "protect": [
+        "툇마루"
+      ],
+      "firstPerson": true,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "toetmaru-p-3ea27f9a",
+      "kind": "block",
+      "tag": "p",
+      "anchor": "toetmaru",
+      "group": "toetmaru",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#toetmaru>p[2]",
+      "origin": "jsx",
+      "text": "When I arrived, people were lining up in front of the café. I couldn't use remote waiting that day, so I joined the line.",
+      "attrs": {},
+      "placeholders": {},
+      "hash": "3ea27f9af1f314e7daf6b21251685c28ce0eba2439dfcff678fb0951afac70e2",
+      "translate": true,
+      "protect": [],
+      "firstPerson": true,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "toetmaru-p-b317b675",
+      "kind": "block",
+      "tag": "p",
+      "anchor": "toetmaru",
+      "group": "toetmaru",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#toetmaru>p[3]",
+      "origin": "jsx",
+      "text": "The line didn't look especially long, so I thought it wouldn't take too much time.",
+      "attrs": {},
+      "placeholders": {},
+      "hash": "b317b675f471f92324a00dfdbda3bc4c25c3efde887845ea016200c9e306c74d",
+      "translate": true,
+      "protect": [],
+      "firstPerson": true,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "toetmaru-p-59711a1d",
+      "kind": "block",
+      "tag": "p",
+      "anchor": "toetmaru",
+      "group": "toetmaru",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#toetmaru>p[4]",
+      "origin": "jsx",
+      "text": "But after reaching the counter, ordering, and paying, a staff member told me my coffee would take about 30–40 minutes.",
+      "attrs": {},
+      "placeholders": {},
+      "hash": "59711a1d6cfe33a492624d9950a41952acfac344f676bbe7711485ad618ffeca",
+      "translate": true,
+      "protect": [],
+      "firstPerson": true,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "toetmaru-p-90b5b05f",
+      "kind": "block",
+      "tag": "p",
+      "anchor": "toetmaru",
+      "group": "toetmaru",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#toetmaru>p[5]",
+      "origin": "jsx",
+      "text": "I entered my phone number when ordering and received a KakaoTalk notification when my drink was ready.",
+      "attrs": {},
+      "placeholders": {},
+      "hash": "90b5b05f2846e98e30b88dfac47c2b6ec4b6b12bb93144dd50a6943e49b0d133",
+      "translate": true,
+      "protect": [],
+      "firstPerson": true,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "toetmaru-p-acad6d92",
+      "kind": "block",
+      "tag": "p",
+      "anchor": "toetmaru",
+      "group": "toetmaru",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#toetmaru>p[6]",
+      "origin": "jsx",
+      "text": "Unlike my CATCHTABLE restaurant wait, I couldn't see a live countdown or how many orders were ahead of mine.",
+      "attrs": {},
+      "placeholders": {},
+      "hash": "acad6d92705205324288b479cfdb0de916388d4eec324630e4def1e0a0888140",
+      "translate": true,
+      "protect": [],
+      "firstPerson": true,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "toetmaru-p-7b98d4bc",
+      "kind": "block",
+      "tag": "p",
+      "anchor": "toetmaru",
+      "group": "toetmaru",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#toetmaru>p[7]",
+      "origin": "jsx",
+      "text": "I walked around nearby for a little while, but I felt uneasy because I didn't know exactly when my coffee would be ready. So I stayed close to the café.",
+      "attrs": {},
+      "placeholders": {},
+      "hash": "7b98d4bc0aa7c090d9eec5d238c99649a7b6b67de81bf8bfcd87921489a5f5e5",
+      "translate": true,
+      "protect": [],
+      "firstPerson": true,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "toetmaru-p-8d625af3",
+      "kind": "block",
+      "tag": "p",
+      "anchor": "toetmaru",
+      "group": "toetmaru",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#toetmaru>p[8]",
+      "origin": "jsx",
+      "text": "In the end, my coffee was ready about 30 minutes after I ordered. Counting the time in line, the whole wait was about an hour.",
+      "attrs": {},
+      "placeholders": {},
+      "hash": "8d625af35705ecac48f6586155fba225ae01112aa2bc748abe64a4675f87db0e",
+      "translate": true,
+      "protect": [],
+      "firstPerson": true,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "toetmaru-p-ab4b1436",
+      "kind": "block",
+      "tag": "p",
+      "anchor": "toetmaru",
+      "group": "toetmaru",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#toetmaru>p[9]",
+      "origin": "jsx",
+      "text": "When I finally got my coffee, I couldn't find an available seat and took it away.",
+      "attrs": {},
+      "placeholders": {},
+      "hash": "ab4b1436a30c7a521b3c4598b677bbba2efadce67149275b02502b83e589b3b8",
+      "translate": true,
+      "protect": [],
+      "firstPerson": true,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "toetmaru-articlephoto-alt-6747010a",
+      "kind": "attr",
+      "tag": "ArticlePhoto@alt",
+      "anchor": "toetmaru",
+      "group": "toetmaru",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#toetmaru>ArticlePhoto[1]@alt",
+      "origin": "jsx",
+      "text": "Toetmaru's black sesame coffee in a takeaway cup, resting on a wooden log bench.",
+      "attrs": {
+        "src": "/images/travel/3-days-in-gangneung/toetmaru-black-sesame-coffee.webp"
+      },
+      "placeholders": {},
+      "hash": "6747010a70e476820c8fb07e62adfa0869417fd589791d65d2d4e393465c2953",
+      "translate": true,
+      "protect": [],
+      "firstPerson": false,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "toetmaru-p-bce02204",
+      "kind": "block",
+      "tag": "p",
+      "anchor": "toetmaru",
+      "group": "toetmaru",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#toetmaru>p[10]",
+      "origin": "jsx",
+      "text": "{strong1}What I learned:{/strong1} A short ordering line doesn't necessarily mean you'll get your food or drink quickly.",
+      "attrs": {},
+      "placeholders": {
+        "strong1": {
+          "tag": "strong",
+          "attrs": {}
+        }
+      },
+      "hash": "bce022049cc6c74402b53e57f12ccd4160af6e13bfbc2bb56e4d367d00c3ffd8",
+      "translate": true,
+      "protect": [],
+      "firstPerson": true,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "toetmaru-p-7d50b994",
+      "kind": "block",
+      "tag": "p",
+      "anchor": "toetmaru",
+      "group": "toetmaru",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#toetmaru>p[11]",
+      "origin": "jsx",
+      "text": "And remember that waiting for a table and waiting for an order you've already paid for are two different things.",
+      "attrs": {},
+      "placeholders": {},
+      "hash": "7d50b994cee6c05af11c006df7a2142b5d777267871b5a07520a9c807fb41295",
+      "translate": true,
+      "protect": [],
+      "firstPerson": false,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "geumcheon-kalguksu-h2-0d0bcd61",
+      "kind": "block",
+      "tag": "h2",
+      "anchor": "geumcheon-kalguksu",
+      "group": "geumcheon-kalguksu",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#geumcheon-kalguksu>h2[1]",
+      "origin": "jsx",
+      "text": "5. Geumcheon Kalguksu: Writing My Name on a Paper List",
+      "attrs": {},
+      "placeholders": {},
+      "hash": "0d0bcd61a30507737242c7073a8d2e5a7e08cf59ca9b8da8a13e29a4b415115e",
+      "translate": true,
+      "protect": [],
+      "firstPerson": false,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "geumcheon-kalguksu-p-54cf93d8",
+      "kind": "block",
+      "tag": "p",
+      "anchor": "geumcheon-kalguksu",
+      "group": "geumcheon-kalguksu",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#geumcheon-kalguksu>p[1]",
+      "origin": "jsx",
+      "text": "The simplest waiting system I encountered was at Geumcheon Kalguksu ({span1}금천칼국수{/span1}), where I went for spicy jang kalguksu.",
+      "attrs": {},
+      "placeholders": {
+        "span1": {
+          "tag": "span",
+          "attrs": {
+            "lang": "ko"
+          }
+        }
+      },
+      "hash": "54cf93d8aa8742969d70aef3ccaffc93e99aa496601acb3f77db99b3ee8ef198",
+      "translate": true,
+      "protect": [
+        "금천칼국수"
+      ],
+      "firstPerson": true,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "geumcheon-kalguksu-articlephoto-alt-11e2cf22",
+      "kind": "attr",
+      "tag": "ArticlePhoto@alt",
+      "anchor": "geumcheon-kalguksu",
+      "group": "geumcheon-kalguksu",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#geumcheon-kalguksu>ArticlePhoto[1]@alt",
+      "origin": "jsx",
+      "text": "A bowl of jang kalguksu at Geumcheon Kalguksu, with egg, seaweed flakes, and sesame seeds in an orange-red broth.",
+      "attrs": {
+        "src": "/images/travel/3-days-in-gangneung/geumcheon-jang-kalguksu.webp"
+      },
+      "placeholders": {},
+      "hash": "11e2cf224d16dcffe788cd85c7721fcf36a2ed1042ca2f0bca20c9ecdd82c952",
+      "translate": true,
+      "protect": [],
+      "firstPerson": false,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "geumcheon-kalguksu-p-cc836ec0",
+      "kind": "block",
+      "tag": "p",
+      "anchor": "geumcheon-kalguksu",
+      "group": "geumcheon-kalguksu",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#geumcheon-kalguksu>p[2]",
+      "origin": "jsx",
+      "text": "There was a waiting sheet at the entrance.",
+      "attrs": {},
+      "placeholders": {},
+      "hash": "cc836ec09cff0d60b84c879e532a4a0998860879b4a4bd0f4d2894c1ad27f009",
+      "translate": true,
+      "protect": [],
+      "firstPerson": false,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "geumcheon-kalguksu-p-8f5cdea9",
+      "kind": "block",
+      "tag": "p",
+      "anchor": "geumcheon-kalguksu",
+      "group": "geumcheon-kalguksu",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#geumcheon-kalguksu>p[3]",
+      "origin": "jsx",
+      "text": "I wrote down my name and the number of people in my group. No phone number was required.",
+      "attrs": {},
+      "placeholders": {},
+      "hash": "8f5cdea9f2a819233de90948d4696b83258aa300da1e5e86f3e608a8aed7f257",
+      "translate": true,
+      "protect": [],
+      "firstPerson": true,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "geumcheon-kalguksu-p-5c75b610",
+      "kind": "block",
+      "tag": "p",
+      "anchor": "geumcheon-kalguksu",
+      "group": "geumcheon-kalguksu",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#geumcheon-kalguksu>p[4]",
+      "origin": "jsx",
+      "text": "Staff occasionally checked whether the people on the list were still nearby and called their names when it was their turn.",
+      "attrs": {},
+      "placeholders": {},
+      "hash": "5c75b610c1259a0709dcffd8c4dc33e78e9579bd3cbcb272f532b816493e18ea",
+      "translate": true,
+      "protect": [],
+      "firstPerson": false,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "geumcheon-kalguksu-p-553ba2d0",
+      "kind": "block",
+      "tag": "p",
+      "anchor": "geumcheon-kalguksu",
+      "group": "geumcheon-kalguksu",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#geumcheon-kalguksu>p[5]",
+      "origin": "jsx",
+      "text": "I waited around 20 minutes.",
+      "attrs": {},
+      "placeholders": {},
+      "hash": "553ba2d0f213387c51429297b6104c355d82139beb471dd4f1cfe62d1950ab79",
+      "translate": true,
+      "protect": [],
+      "firstPerson": true,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "geumcheon-kalguksu-p-03f34a8b",
+      "kind": "block",
+      "tag": "p",
+      "anchor": "geumcheon-kalguksu",
+      "group": "geumcheon-kalguksu",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#geumcheon-kalguksu>p[6]",
+      "origin": "jsx",
+      "text": "I liked how straightforward it was. There was no need to open an app, sign up for an account, or wait for a phone notification.",
+      "attrs": {},
+      "placeholders": {},
+      "hash": "03f34a8b5c0544c2aacc2fe8e2e5fd262d6c1aa376911f9647cb07554fdd59c8",
+      "translate": true,
+      "protect": [],
+      "firstPerson": true,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "geumcheon-kalguksu-p-a425e23f",
+      "kind": "block",
+      "tag": "p",
+      "anchor": "geumcheon-kalguksu",
+      "group": "geumcheon-kalguksu",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#geumcheon-kalguksu>p[7]",
+      "origin": "jsx",
+      "text": "But you did need to stay close enough to hear your name.",
+      "attrs": {},
+      "placeholders": {},
+      "hash": "a425e23f6384319fb81d1d58ae8388ffe613035dc62fec8a71b5ca60e0c6ec21",
+      "translate": true,
+      "protect": [],
+      "firstPerson": false,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "geumcheon-kalguksu-p-8f115932",
+      "kind": "block",
+      "tag": "p",
+      "anchor": "geumcheon-kalguksu",
+      "group": "geumcheon-kalguksu",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#geumcheon-kalguksu>p[8]",
+      "origin": "jsx",
+      "text": "For someone visiting without a Korean phone number, a system like this can be easier to use.",
+      "attrs": {},
+      "placeholders": {},
+      "hash": "8f115932bb89334a91988a3874c5d77127affe74bfb15a18c01be66f7a5f038d",
+      "translate": true,
+      "protect": [],
+      "firstPerson": false,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "geumcheon-kalguksu-p-96e8d924",
+      "kind": "block",
+      "tag": "p",
+      "anchor": "geumcheon-kalguksu",
+      "group": "geumcheon-kalguksu",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#geumcheon-kalguksu>p[9]",
+      "origin": "jsx",
+      "text": "That doesn't mean every restaurant accepts names written in English or follows the same rules, so ask the staff if you're unsure.",
+      "attrs": {},
+      "placeholders": {},
+      "hash": "96e8d924cd25d36bbbb0fdd8ae39aab5a763b1bad512c98209df5638c83418aa",
+      "translate": true,
+      "protect": [],
+      "firstPerson": false,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "no-korean-phone-number-h2-7161f49f",
+      "kind": "block",
+      "tag": "h2",
+      "anchor": "no-korean-phone-number",
+      "group": "no-korean-phone-number",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#no-korean-phone-number>h2[1]",
+      "origin": "jsx",
+      "text": "6. What If You Don't Have a Korean Phone Number?",
+      "attrs": {},
+      "placeholders": {},
+      "hash": "7161f49f82dae395256afd239644adb59752838882b1fe0dd466a3a0a4e0f668",
+      "translate": true,
+      "protect": [],
+      "firstPerson": false,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "no-korean-phone-number-p-eb25efd6",
+      "kind": "block",
+      "tag": "p",
+      "anchor": "no-korean-phone-number",
+      "group": "no-korean-phone-number",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#no-korean-phone-number>p[1]",
+      "origin": "jsx",
+      "text": "This is one of the biggest concerns for international visitors.",
+      "attrs": {},
+      "placeholders": {},
+      "hash": "eb25efd6ce7d9e06a2550c1f4d46c979a8f45ea3da15c575ca60eb481fa3a618",
+      "translate": true,
+      "protect": [],
+      "firstPerson": false,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "no-korean-phone-number-p-245498df",
+      "kind": "block",
+      "tag": "p",
+      "anchor": "no-korean-phone-number",
+      "group": "no-korean-phone-number",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#no-korean-phone-number>p[2]",
+      "origin": "jsx",
+      "text": "Some Korean waiting systems request a local phone number, especially when notifications are sent through Korean messaging services.",
+      "attrs": {},
+      "placeholders": {},
+      "hash": "245498dfbe4a5dd3607a2a4af3e2a5f2099aadf8e6b38cd8109a6a5ec86cc019",
+      "translate": true,
+      "protect": [],
+      "firstPerson": false,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "no-korean-phone-number-p-33183cea",
+      "kind": "block",
+      "tag": "p",
+      "anchor": "no-korean-phone-number",
+      "group": "no-korean-phone-number",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#no-korean-phone-number>p[3]",
+      "origin": "jsx",
+      "text": "But {strong1}you don't necessarily need a Korean phone number to join every restaurant waitlist.{/strong1}",
+      "attrs": {},
+      "placeholders": {
+        "strong1": {
+          "tag": "strong",
+          "attrs": {}
+        }
+      },
+      "hash": "33183ceae496f30fbcbffb4adb196d4f81c1f7efa9696cbbe7458a3ec0b88e6b",
+      "translate": true,
+      "protect": [],
+      "firstPerson": false,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "no-korean-phone-number-h3-4014655d",
+      "kind": "block",
+      "tag": "h3",
+      "anchor": "no-korean-phone-number",
+      "group": "no-korean-phone-number",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#no-korean-phone-number>h3[1]",
+      "origin": "jsx",
+      "text": "Try CATCHTABLE GLOBAL",
+      "attrs": {},
+      "placeholders": {},
+      "hash": "4014655d30c59f5c9b2f8f1d9d13ba17641ea6fc0f05eab1a5c873f618dfa31d",
+      "translate": true,
+      "protect": [],
+      "firstPerson": false,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "no-korean-phone-number-p-2b5cf358",
+      "kind": "block",
+      "tag": "p",
+      "anchor": "no-korean-phone-number",
+      "group": "no-korean-phone-number",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#no-korean-phone-number>p[4]",
+      "origin": "jsx",
+      "text": "CATCHTABLE GLOBAL is designed for international visitors.",
+      "attrs": {},
+      "placeholders": {},
+      "hash": "2b5cf358aa8b96ec7d4ed3bea28bcf6abd380fc706b1f9a3c41206cc37c72b83",
+      "translate": true,
+      "protect": [],
+      "firstPerson": false,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "no-korean-phone-number-p-d8b2740d",
+      "kind": "block",
+      "tag": "p",
+      "anchor": "no-korean-phone-number",
+      "group": "no-korean-phone-number",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#no-korean-phone-number>p[5]",
+      "origin": "jsx",
+      "text": "According to the Korea Tourism Organization, you can register using Google, Apple, or email without a Korean phone number.",
+      "attrs": {},
+      "placeholders": {},
+      "hash": "d8b2740dd1102c85dea4c01983426e0bced886b9192455df47cf1ddd5312fcec",
+      "translate": true,
+      "protect": [],
+      "firstPerson": false,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "no-korean-phone-number-p-03c6e789",
+      "kind": "block",
+      "tag": "p",
+      "anchor": "no-korean-phone-number",
+      "group": "no-korean-phone-number",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#no-korean-phone-number>p[6]",
+      "origin": "jsx",
+      "text": "Depending on the restaurant, its guide describes three options: reservations, remote waiting, and on-site waiting.",
+      "attrs": {},
+      "placeholders": {},
+      "hash": "03c6e7892684ddaf40813b8e0b0429516ebd30079dde68f6c72ca6a0fc164847",
+      "translate": true,
+      "protect": [],
+      "firstPerson": false,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "no-korean-phone-number-p-52c2a3c3",
+      "kind": "block",
+      "tag": "p",
+      "anchor": "no-korean-phone-number",
+      "group": "no-korean-phone-number",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#no-korean-phone-number>p[7]",
+      "origin": "jsx",
+      "text": "Here's how to check:",
+      "attrs": {},
+      "placeholders": {},
+      "hash": "52c2a3c3ab2860601ac16e587bda51dff2c9a030662a56ac29eb5ace8e32c42c",
+      "translate": true,
+      "protect": [],
+      "firstPerson": false,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "no-korean-phone-number-li-ed168f97",
+      "kind": "block",
+      "tag": "li",
+      "anchor": "no-korean-phone-number",
+      "group": "no-korean-phone-number",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#no-korean-phone-number>ol[1]>li[1]",
+      "origin": "jsx",
+      "text": "Open CATCHTABLE GLOBAL and sign in.",
+      "attrs": {},
+      "placeholders": {},
+      "hash": "ed168f9755133e52044db1f69030ae96230b6812c642bbda02b439968fdb5ae5",
+      "translate": true,
+      "protect": [],
+      "firstPerson": false,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "no-korean-phone-number-li-ba6b8d6e",
+      "kind": "block",
+      "tag": "li",
+      "anchor": "no-korean-phone-number",
+      "group": "no-korean-phone-number",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#no-korean-phone-number>ol[1]>li[2]",
+      "origin": "jsx",
+      "text": "Search for the restaurant and open its detail page. Make sure it's the right branch.",
+      "attrs": {},
+      "placeholders": {},
+      "hash": "ba6b8d6eaa40f2945f9e93ac0c9789ac73a3a5e9780e6fb1bb35540744e846c0",
+      "translate": true,
+      "protect": [],
+      "firstPerson": false,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "no-korean-phone-number-li-fefcf6c4",
+      "kind": "block",
+      "tag": "li",
+      "anchor": "no-korean-phone-number",
+      "group": "no-korean-phone-number",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#no-korean-phone-number>ol[1]>li[3]",
+      "origin": "jsx",
+      "text": "Look for the \"Reserve\" or \"Join Remote Waitlist\" button at the bottom of the screen.",
+      "attrs": {},
+      "placeholders": {},
+      "hash": "fefcf6c40edb49745adba12b0260902c5df5b602777c2b1ac83d28ecb99b125c",
+      "translate": true,
+      "protect": [],
+      "firstPerson": false,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "no-korean-phone-number-li-1780315a",
+      "kind": "block",
+      "tag": "li",
+      "anchor": "no-korean-phone-number",
+      "group": "no-korean-phone-number",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#no-korean-phone-number>ol[1]>li[4]",
+      "origin": "jsx",
+      "text": "If you join the remote waitlist, the guide says you'll get a queue number by email and can track your place in the app.",
+      "attrs": {},
+      "placeholders": {},
+      "hash": "1780315a715c616feafbad6fd42f79ec34db3c9b7f68c13f11adcd21ef9a95ac",
+      "translate": true,
+      "protect": [],
+      "firstPerson": false,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "no-korean-phone-number-li-90d0470e",
+      "kind": "block",
+      "tag": "li",
+      "anchor": "no-korean-phone-number",
+      "group": "no-korean-phone-number",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#no-korean-phone-number>ol[1]>li[5]",
+      "origin": "jsx",
+      "text": "Arrive at the restaurant in time for your turn.",
+      "attrs": {},
+      "placeholders": {},
+      "hash": "90d0470ec4a72147193eaaff1427215d113dcc39094948f5c81f8d7bb3c37f0c",
+      "translate": true,
+      "protect": [],
+      "firstPerson": false,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "no-korean-phone-number-p-e0049873",
+      "kind": "block",
+      "tag": "p",
+      "anchor": "no-korean-phone-number",
+      "group": "no-korean-phone-number",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#no-korean-phone-number>p[8]",
+      "origin": "jsx",
+      "text": "Some restaurant reservations require a deposit, while CATCHTABLE GLOBAL's remote waitlist does not. Always check the conditions before confirming.",
+      "attrs": {},
+      "placeholders": {},
+      "hash": "e0049873ba1a857d36889c0bb2ea183fb5344d72613f58474911fc85f5aca1c7",
+      "translate": true,
+      "protect": [],
+      "firstPerson": false,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "no-korean-phone-number-p-01accf1e",
+      "kind": "block",
+      "tag": "p",
+      "anchor": "no-korean-phone-number",
+      "group": "no-korean-phone-number",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#no-korean-phone-number>p[9]",
+      "origin": "jsx",
+      "text": "Some restaurants only offer on-site waiting. In that case, the guide says you join the waitlist on the restaurant's tablet after you arrive.",
+      "attrs": {},
+      "placeholders": {},
+      "hash": "01accf1e07e889e12fe3a6f32842f92e2a5d09a69916027e5fbd63404d2a651d",
+      "translate": true,
+      "protect": [],
+      "firstPerson": false,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "no-korean-phone-number-p-07bf04c4",
+      "kind": "block",
+      "tag": "p",
+      "anchor": "no-korean-phone-number",
+      "group": "no-korean-phone-number",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#no-korean-phone-number>p[10]",
+      "origin": "jsx",
+      "text": "The guide doesn't explain how international visitors register on those tablets, and I've only used one with a Korean phone number. If you get stuck, ask a staff member.",
+      "attrs": {},
+      "placeholders": {},
+      "hash": "07bf04c4b5cc9e334b2060ea51455b703463c956632f38d126c9535c123fa27a",
+      "translate": true,
+      "protect": [],
+      "firstPerson": true,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "no-korean-phone-number-h3-1a8008ff",
+      "kind": "block",
+      "tag": "h3",
+      "anchor": "no-korean-phone-number",
+      "group": "no-korean-phone-number",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#no-korean-phone-number>h3[2]",
+      "origin": "jsx",
+      "text": "What if the restaurant uses another system?",
+      "attrs": {},
+      "placeholders": {},
+      "hash": "1a8008ffb20085caf5464fb59079ae01a54212be2b1e28ea5ef68d9f38d6cd98",
+      "translate": true,
+      "protect": [],
+      "firstPerson": false,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "no-korean-phone-number-p-5361f0e3",
+      "kind": "block",
+      "tag": "p",
+      "anchor": "no-korean-phone-number",
+      "group": "no-korean-phone-number",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#no-korean-phone-number>p[11]",
+      "origin": "jsx",
+      "text": "If a restaurant uses Tabling or asks for a Korean phone number you don't have, ask whether staff can register you another way.",
+      "attrs": {},
+      "placeholders": {},
+      "hash": "5361f0e3310ae3d476092f895cb14c97ea80f3efddb6d77aba4252fd93a53571",
+      "translate": true,
+      "protect": [],
+      "firstPerson": false,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "no-korean-phone-number-p-ca0960e5",
+      "kind": "block",
+      "tag": "p",
+      "anchor": "no-korean-phone-number",
+      "group": "no-korean-phone-number",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#no-korean-phone-number>p[12]",
+      "origin": "jsx",
+      "text": "There may be an on-site option, but it depends on the restaurant and its system.",
+      "attrs": {},
+      "placeholders": {},
+      "hash": "ca0960e54b499328170470567726300f4ed9f9effeb00f179a4493387e24144c",
+      "translate": true,
+      "protect": [],
+      "firstPerson": false,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "no-korean-phone-number-p-bb94c433",
+      "kind": "block",
+      "tag": "p",
+      "anchor": "no-korean-phone-number",
+      "group": "no-korean-phone-number",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#no-korean-phone-number>p[13]",
+      "origin": "jsx",
+      "text": "Don't enter a random phone number just to complete registration. You could miss your call or cause problems for another customer.",
+      "attrs": {},
+      "placeholders": {},
+      "hash": "bb94c433fc4e77d3ca833b3815120ed92a00d94a8a742efb93de0531e06b7695",
+      "translate": true,
+      "protect": [],
+      "firstPerson": false,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "no-korean-phone-number-p-571a97a4",
+      "kind": "block",
+      "tag": "p",
+      "anchor": "no-korean-phone-number",
+      "group": "no-korean-phone-number",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#no-korean-phone-number>p[14]",
+      "origin": "jsx",
+      "text": "And if a restaurant uses a handwritten waiting list, ask whether you can register with your name and party size.",
+      "attrs": {},
+      "placeholders": {},
+      "hash": "571a97a4633910ac0c2642938966c3dc85718a507d52bc2d39458ba76455c964",
+      "translate": true,
+      "protect": [],
+      "firstPerson": false,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "korean-phrases-h2-e1887aba",
+      "kind": "block",
+      "tag": "h2",
+      "anchor": "korean-phrases",
+      "group": "korean-phrases",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#korean-phrases>h2[1]",
+      "origin": "jsx",
+      "text": "7. Useful Korean Phrases for Restaurant Waiting",
+      "attrs": {},
+      "placeholders": {},
+      "hash": "e1887aba57f4d22243f822b190af581d17adef51cc722b4c1a7e31988ec93a6b",
+      "translate": true,
+      "protect": [],
+      "firstPerson": false,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "korean-phrases-p-bd4a0961",
+      "kind": "block",
+      "tag": "p",
+      "anchor": "korean-phrases",
+      "group": "korean-phrases",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#korean-phrases>p[1]",
+      "origin": "jsx",
+      "text": "These are short phrases you can show on your phone if you're unsure what to do.",
+      "attrs": {},
+      "placeholders": {},
+      "hash": "bd4a09611243a7a412c08795ffbf778f114adee1058b21781e75baab820e71be",
+      "translate": true,
+      "protect": [],
+      "firstPerson": false,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "korean-phrases-p-34030c79",
+      "kind": "block",
+      "tag": "p",
+      "anchor": "korean-phrases",
+      "group": "korean-phrases",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#korean-phrases>div[1]>p[1]",
+      "origin": "jsx",
+      "text": "{strong1}웨이팅은 어떻게 하면 되나요?{/strong1}How do I join the waiting list?",
+      "attrs": {},
+      "placeholders": {
+        "strong1": {
+          "tag": "strong",
+          "attrs": {
+            "lang": "ko",
+            "className": "block"
+          }
+        }
+      },
+      "hash": "3d4647100b966123ba949befec222dbe266a00164cc321952b0717cd70d7e119",
+      "translate": true,
+      "protect": [
+        "웨이팅은 어떻게 하면 되나요"
+      ],
+      "firstPerson": true,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "korean-phrases-p-570f9da2",
+      "kind": "block",
+      "tag": "p",
+      "anchor": "korean-phrases",
+      "group": "korean-phrases",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#korean-phrases>div[1]>p[2]",
+      "origin": "jsx",
+      "text": "{strong1}한국 전화번호가 없는데 대기할 수 있을까요?{/strong1}I don't have a Korean phone number. Can I still join the waitlist?",
+      "attrs": {},
+      "placeholders": {
+        "strong1": {
+          "tag": "strong",
+          "attrs": {
+            "lang": "ko",
+            "className": "block"
+          }
+        }
+      },
+      "hash": "ac95c503f0f3ac449f48f55194d951036eceb19edc8b4f6cfb2a985087fd672a",
+      "translate": true,
+      "protect": [
+        "한국 전화번호가 없는데 대기할 수 있을까요"
+      ],
+      "firstPerson": true,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "korean-phrases-p-62faecf8",
+      "kind": "block",
+      "tag": "p",
+      "anchor": "korean-phrases",
+      "group": "korean-phrases",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#korean-phrases>div[1]>p[3]",
+      "origin": "jsx",
+      "text": "{strong1}이름이랑 인원수 적으면 되나요?{/strong1}Should I write down my name and party size?",
+      "attrs": {},
+      "placeholders": {
+        "strong1": {
+          "tag": "strong",
+          "attrs": {
+            "lang": "ko",
+            "className": "block"
+          }
+        }
+      },
+      "hash": "27f3ddfc18c7c033a8499abafa3df35f4ee95724d4e5c0436865418d11230dce",
+      "translate": true,
+      "protect": [
+        "이름이랑 인원수 적으면 되나요"
+      ],
+      "firstPerson": true,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "korean-phrases-p-33e2efb5",
+      "kind": "block",
+      "tag": "p",
+      "anchor": "korean-phrases",
+      "group": "korean-phrases",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#korean-phrases>div[1]>p[4]",
+      "origin": "jsx",
+      "text": "{strong1}앞에 몇 팀 정도 남았나요?{/strong1}About how many groups are ahead of me?",
+      "attrs": {},
+      "placeholders": {
+        "strong1": {
+          "tag": "strong",
+          "attrs": {
+            "lang": "ko",
+            "className": "block"
+          }
+        }
+      },
+      "hash": "99d2a6e36b20c8b52f5a6f8cfef147a653b275b50a0f5461a0b3ea8ee8598ebd",
+      "translate": true,
+      "protect": [
+        "앞에 몇 팀 정도 남았나요"
+      ],
+      "firstPerson": true,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "korean-phrases-p-ff2d52f4",
+      "kind": "block",
+      "tag": "p",
+      "anchor": "korean-phrases",
+      "group": "korean-phrases",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#korean-phrases>div[1]>p[5]",
+      "origin": "jsx",
+      "text": "{strong1}차례가 되면 어떻게 알려주시나요?{/strong1}How will you let me know when it's my turn?",
+      "attrs": {},
+      "placeholders": {
+        "strong1": {
+          "tag": "strong",
+          "attrs": {
+            "lang": "ko",
+            "className": "block"
+          }
+        }
+      },
+      "hash": "22926f6676f7857aefcac49057cb655b2934e856a0fdf4bee251b53d12f01a49",
+      "translate": true,
+      "protect": [
+        "차례가 되면 어떻게 알려주시나요"
+      ],
+      "firstPerson": true,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "korean-phrases-p-89589b32",
+      "kind": "block",
+      "tag": "p",
+      "anchor": "korean-phrases",
+      "group": "korean-phrases",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#korean-phrases>p[2]",
+      "origin": "jsx",
+      "text": "A polite question is often more useful than guessing how a waiting system works.",
+      "attrs": {},
+      "placeholders": {},
+      "hash": "89589b32c9d1e23b77ba865fc1fbda7a79a3ffcb34fda089b8723279fa1d82cc",
+      "translate": true,
+      "protect": [],
+      "firstPerson": false,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "tips-h2-1ce5f1cd",
+      "kind": "block",
+      "tag": "h2",
+      "anchor": "tips",
+      "group": "tips",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#tips>h2[1]",
+      "origin": "jsx",
+      "text": "8. My Tips for Avoiding a Frustrating Wait",
+      "attrs": {},
+      "placeholders": {},
+      "hash": "1ce5f1cd82ff23715026289d8bf85a741468a16ef89c06b7f83d42eca57ec72c",
+      "translate": true,
+      "protect": [],
+      "firstPerson": false,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "tips-p-dc259b15",
+      "kind": "block",
+      "tag": "p",
+      "anchor": "tips",
+      "group": "tips",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#tips>p[1]",
+      "origin": "jsx",
+      "text": "After those three waiting experiences in Gangneung, here's what I'd tell a friend:",
+      "attrs": {},
+      "placeholders": {},
+      "hash": "dc259b159d5c88c66143db53077cfacf83d6b2f735d1c9f7d068e5537bd0fb2d",
+      "translate": true,
+      "protect": [],
+      "firstPerson": true,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "tips-li-1ff10e82",
+      "kind": "block",
+      "tag": "li",
+      "anchor": "tips",
+      "group": "tips",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#tips>ul[1]>li[1]",
+      "origin": "jsx",
+      "text": "{strong1}Check before visiting.{/strong1} Look at the restaurant's app listing or official social media for current instructions.",
+      "attrs": {},
+      "placeholders": {
+        "strong1": {
+          "tag": "strong",
+          "attrs": {}
+        }
+      },
+      "hash": "1ff10e82386e65be3224ef6c60a67c270418eb54c401eaca9ad68de9231d8e96",
+      "translate": true,
+      "protect": [],
+      "firstPerson": false,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "tips-li-ee4c515b",
+      "kind": "block",
+      "tag": "li",
+      "anchor": "tips",
+      "group": "tips",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#tips>ul[1]>li[2]",
+      "origin": "jsx",
+      "text": "{strong1}Understand what you're waiting for.{/strong1} Joining a table waitlist is different from waiting for an order after payment.",
+      "attrs": {},
+      "placeholders": {
+        "strong1": {
+          "tag": "strong",
+          "attrs": {}
+        }
+      },
+      "hash": "ee4c515b25d19839af87f4e3ad9d4c27964e426ce29a49b3073ae496503a61c2",
+      "translate": true,
+      "protect": [],
+      "firstPerson": false,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "tips-li-8582e18d",
+      "kind": "block",
+      "tag": "li",
+      "anchor": "tips",
+      "group": "tips",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#tips>ul[1]>li[3]",
+      "origin": "jsx",
+      "text": "{strong1}Don't rely completely on estimates.{/strong1} A predicted waiting time can change.",
+      "attrs": {},
+      "placeholders": {
+        "strong1": {
+          "tag": "strong",
+          "attrs": {}
+        }
+      },
+      "hash": "8582e18d5e16b9a6e843e24381099944cd17115263296ad3a0b52caa52738cea",
+      "translate": true,
+      "protect": [],
+      "firstPerson": false,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "tips-li-c63549ad",
+      "kind": "block",
+      "tag": "li",
+      "anchor": "tips",
+      "group": "tips",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#tips>ul[1]>li[4]",
+      "origin": "jsx",
+      "text": "{strong1}Ask about notifications.{/strong1} If you don't have a Korean phone number or KakaoTalk, make sure there's another way to know when it's your turn.",
+      "attrs": {},
+      "placeholders": {
+        "strong1": {
+          "tag": "strong",
+          "attrs": {}
+        }
+      },
+      "hash": "c63549ad65b7f8c9af163c369e2df793e0f9ba12be02df5c10c1608722d61b0d",
+      "translate": true,
+      "protect": [],
+      "firstPerson": false,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "tips-li-6ba95bbb",
+      "kind": "block",
+      "tag": "li",
+      "anchor": "tips",
+      "group": "tips",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#tips>ul[1]>li[5]",
+      "origin": "jsx",
+      "text": "{strong1}Stay nearby when necessary.{/strong1} This is especially important when staff call names instead of sending notifications.",
+      "attrs": {},
+      "placeholders": {
+        "strong1": {
+          "tag": "strong",
+          "attrs": {}
+        }
+      },
+      "hash": "6ba95bbbffead9de9249698d8676aee1598b420b98ead357daf70d5f04a8f656",
+      "translate": true,
+      "protect": [],
+      "firstPerson": false,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "tips-li-5ff20603",
+      "kind": "block",
+      "tag": "li",
+      "anchor": "tips",
+      "group": "tips",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#tips>ul[1]>li[6]",
+      "origin": "jsx",
+      "text": "{strong1}Leave room in your schedule.{/strong1} Popular food stops can take much longer than expected.",
+      "attrs": {},
+      "placeholders": {
+        "strong1": {
+          "tag": "strong",
+          "attrs": {}
+        }
+      },
+      "hash": "5ff20603b207fa84957e9c5005213632bdad295fb58c7be4ff63ca88eb626480",
+      "translate": true,
+      "protect": [],
+      "firstPerson": false,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "final-thoughts-h2-4c7ab442",
+      "kind": "block",
+      "tag": "h2",
+      "anchor": "final-thoughts",
+      "group": "final-thoughts",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#final-thoughts>h2[1]",
+      "origin": "jsx",
+      "text": "Final Thoughts: There's No Single Way to Wait in Korea",
+      "attrs": {},
+      "placeholders": {},
+      "hash": "4c7ab442ef470f50e4ae6772784fc2e2a36573e3682b57365d29b5dc46d7f9d8",
+      "translate": true,
+      "protect": [],
+      "firstPerson": false,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "final-thoughts-p-b62800fd",
+      "kind": "block",
+      "tag": "p",
+      "anchor": "final-thoughts",
+      "group": "final-thoughts",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#final-thoughts>p[1]",
+      "origin": "jsx",
+      "text": "At Donghwa Garden, I could follow my place in a digital queue.",
+      "attrs": {},
+      "placeholders": {},
+      "hash": "b62800fd20c47bfb47c7b4c1cb12d7d4f3a30654b5bee4eb7032f013c0232505",
+      "translate": true,
+      "protect": [],
+      "firstPerson": true,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "final-thoughts-p-6e0be38f",
+      "kind": "block",
+      "tag": "p",
+      "anchor": "final-thoughts",
+      "group": "final-thoughts",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#final-thoughts>p[2]",
+      "origin": "jsx",
+      "text": "At Toetmaru, I waited for a drink after ordering, without knowing exactly how much time was left.",
+      "attrs": {},
+      "placeholders": {},
+      "hash": "6e0be38f821b5d11fac7cea36c65badaa2551564c48c9e294bb89d05d04e1697",
+      "translate": true,
+      "protect": [],
+      "firstPerson": true,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "final-thoughts-p-d54cf218",
+      "kind": "block",
+      "tag": "p",
+      "anchor": "final-thoughts",
+      "group": "final-thoughts",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#final-thoughts>p[3]",
+      "origin": "jsx",
+      "text": "At Geumcheon Kalguksu, all I needed was my name and party size on a sheet of paper.",
+      "attrs": {},
+      "placeholders": {},
+      "hash": "d54cf21859b09e599538925f17013fd16f374941be83c5cdc0f8342bc3ad2bd1",
+      "translate": true,
+      "protect": [],
+      "firstPerson": true,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "final-thoughts-p-a77fd3fc",
+      "kind": "block",
+      "tag": "p",
+      "anchor": "final-thoughts",
+      "group": "final-thoughts",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#final-thoughts>p[4]",
+      "origin": "jsx",
+      "text": "Three places, three different experiences.",
+      "attrs": {},
+      "placeholders": {},
+      "hash": "a77fd3fc84f8cc5732315e1327704602447b904e694ebd040943f83f0be369c1",
+      "translate": true,
+      "protect": [],
+      "firstPerson": false,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "final-thoughts-p-8ea24c94",
+      "kind": "block",
+      "tag": "p",
+      "anchor": "final-thoughts",
+      "group": "final-thoughts",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#final-thoughts>p[5]",
+      "origin": "jsx",
+      "text": "If you're visiting Korea for the first time, remember this: {strong1}check the waiting method before assuming you need an app or a Korean phone number.{/strong1}",
+      "attrs": {},
+      "placeholders": {
+        "strong1": {
+          "tag": "strong",
+          "attrs": {}
+        }
+      },
+      "hash": "8ea24c94cdbe1ca48076dc9f6edff384aef293d020eafa75dde1537532d56a2e",
+      "translate": true,
+      "protect": [],
+      "firstPerson": false,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "final-thoughts-p-03aab313",
+      "kind": "block",
+      "tag": "p",
+      "anchor": "final-thoughts",
+      "group": "final-thoughts",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#final-thoughts>p[6]",
+      "origin": "jsx",
+      "text": "And if you're not sure what to do, ask.",
+      "attrs": {},
+      "placeholders": {},
+      "hash": "03aab3131353ecead1fbbd44be4c6257866f7984250dc06c578a4d7e1651e222",
+      "translate": true,
+      "protect": [],
+      "firstPerson": false,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "final-thoughts-p-1f9b1ab4",
+      "kind": "block",
+      "tag": "p",
+      "anchor": "final-thoughts",
+      "group": "final-thoughts",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#final-thoughts>p[7]",
+      "origin": "jsx",
+      "text": "Sometimes that's the easiest way to get one step closer to a good meal.",
+      "attrs": {},
+      "placeholders": {},
+      "hash": "1f9b1ab4f762eae0ab55db8af3ca2abf94ec95280f567feb46b1fa22b5dfcd5f",
+      "translate": true,
+      "protect": [],
+      "firstPerson": false,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "more-p-88625411",
+      "kind": "block",
+      "tag": "p",
+      "anchor": "more",
+      "group": "more",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#more>p[1]",
+      "origin": "jsx",
+      "text": "Personal experience: Gangneung, September 11–13, 2026. CATCHTABLE GLOBAL details checked against VISITKOREA's guide (last updated June 2026) on November 28, 2026. Waiting procedures and app features may change.",
+      "attrs": {},
+      "placeholders": {},
+      "hash": "88625411d2afa3b4047de5dfe357bb8d16b99be72efbf93c19bf56d56396f8c5",
+      "translate": true,
+      "protect": [],
+      "firstPerson": false,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "more-p-25cb62c9",
+      "kind": "block",
+      "tag": "p",
+      "anchor": "more",
+      "group": "more",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#more>p[2]",
+      "origin": "jsx",
+      "text": "{strong1}More from HAEMIL{/strong1}",
+      "attrs": {},
+      "placeholders": {
+        "strong1": {
+          "tag": "strong",
+          "attrs": {}
+        }
+      },
+      "hash": "25cb62c9a2441f18442b4f63173f0f48ba7edc933ff467cb56478c4803b49e26",
+      "translate": true,
+      "protect": [
+        "HAEMIL"
+      ],
+      "firstPerson": false,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "more-p-29f4d208",
+      "kind": "block",
+      "tag": "p",
+      "anchor": "more",
+      "group": "more",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#more>p[3]",
+      "origin": "jsx",
+      "text": "Read my {a1}real three-day Gangneung travel diary{/a1}, with food experiences, photos, and the long waits I encountered.",
+      "attrs": {},
+      "placeholders": {
+        "a1": {
+          "tag": "a",
+          "attrs": {
+            "href": "/travel/3-days-in-gangneung",
+            "className": "font-semibold text-[var(--text)] underline decoration-[var(--accent)] decoration-2 underline-offset-4",
+            "component": "Link"
+          }
+        }
+      },
+      "hash": "29f4d208de3d9df222ac55d0cfef2552e91aad638042022f3693370495c8e3af",
+      "translate": true,
+      "protect": [],
+      "firstPerson": true,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "more-p-24119454",
+      "kind": "block",
+      "tag": "p",
+      "anchor": "more",
+      "group": "more",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#more>p[4]",
+      "origin": "jsx",
+      "text": "For more everyday restaurant tips, see {a1}How to Order Food in Korea{/a1}. Once you're seated, {a2}What to Expect at a Korean Restaurant{/a2} covers banchan, calling staff, and paying.",
+      "attrs": {},
+      "placeholders": {
+        "a1": {
+          "tag": "a",
+          "attrs": {
+            "href": "/food/how-to-order-food-in-korea",
+            "className": "font-semibold text-[var(--text)] underline decoration-[var(--accent)] decoration-2 underline-offset-4",
+            "component": "Link"
+          }
+        },
+        "a2": {
+          "tag": "a",
+          "attrs": {
+            "href": "/food/how-to-order-at-a-korean-restaurant",
+            "className": "font-semibold text-[var(--text)] underline decoration-[var(--accent)] decoration-2 underline-offset-4",
+            "component": "Link"
+          }
+        }
+      },
+      "hash": "24119454bb2d8d12b059f06059fd084e8027f5cb68a9b1ce1de4f3cdd026997c",
+      "translate": true,
+      "protect": [],
+      "firstPerson": false,
+      "inArticle": true,
+      "needsReview": false
+    },
+    {
+      "id": "more-p-0f7bf4f5",
+      "kind": "block",
+      "tag": "p",
+      "anchor": "more",
+      "group": "more",
+      "path": "page>main[1]>div[1]>article[1]>div[1]>section#more>p[5]",
+      "origin": "jsx",
+      "text": "{strong1}Official reference:{/strong1} {a1}VISITKOREA (Korea Tourism Organization) — CATCHTABLE guide{/a1}.",
+      "attrs": {},
+      "placeholders": {
+        "strong1": {
+          "tag": "strong",
+          "attrs": {}
+        },
+        "a1": {
+          "tag": "a",
+          "attrs": {
+            "href": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=219&vcontsId=1590988",
+            "target": "_blank",
+            "rel": "noopener noreferrer",
+            "className": "font-semibold text-[var(--text)] underline decoration-[var(--accent)] decoration-2 underline-offset-4"
+          }
+        }
+      },
+      "hash": "0f7bf4f5a0c06a96d74b4d2aafbf4a882b095b01840f851b3014aa86e1520192",
+      "translate": true,
+      "protect": [],
+      "firstPerson": false,
+      "inArticle": true,
+      "needsReview": false
+    }
+  ],
+  "review": [
+    {
+      "line": 70,
+      "where": "page",
+      "reason": "attribute data is dynamic and was locked as an expression"
+    },
+    {
+      "line": 70,
+      "where": "page>JsonLd[1]",
+      "reason": "structured data (JSON-LD) must be generated per locale; its strings are not translated by this extractor"
+    }
+  ],
+  "structure": {
+    "fragment": true,
+    "children": [
+      {
+        "component": "JsonLd",
+        "attrs": {
+          "data": {
+            "dynamic": "structuredData"
+          }
+        },
+        "attributeUnits": {}
+      },
+      {
+        "element": "main",
+        "attrs": {
+          "className": "min-h-screen bg-[var(--bg)] text-[var(--text)]"
+        },
+        "attributeUnits": {},
+        "children": [
+          {
+            "element": "div",
+            "attrs": {
+              "className": "mx-auto flex w-full max-w-6xl flex-col gap-7 px-5 py-6 md:gap-10 md:px-8 md:py-8"
+            },
+            "attributeUnits": {},
+            "children": [
+              {
+                "component": "SiteHeader",
+                "attrs": {},
+                "attributeUnits": {}
+              },
+              {
+                "element": "article",
+                "attrs": {
+                  "className": "overflow-hidden rounded-[2rem] border border-[var(--border)] bg-[var(--surface)]"
+                },
+                "attributeUnits": {},
+                "children": [
+                  {
+                    "element": "header",
+                    "attrs": {
+                      "className": "border-b border-[var(--border)] px-6 py-9 md:px-12 md:py-14"
+                    },
+                    "attributeUnits": {},
+                    "children": [
+                      {
+                        "element": "a",
+                        "attrs": {
+                          "href": "/food",
+                          "className": "text-sm font-medium text-[var(--accent)] hover:underline"
+                        },
+                        "attributeUnits": {},
+                        "unit": "header-a-4caa539b"
+                      },
+                      {
+                        "element": "p",
+                        "attrs": {
+                          "className": "mt-8 text-xs font-semibold uppercase tracking-[0.22em] text-[var(--gold)]"
+                        },
+                        "attributeUnits": {},
+                        "unit": "header-p-fca56cd2"
+                      },
+                      {
+                        "element": "h1",
+                        "attrs": {
+                          "className": "mt-4 max-w-4xl text-4xl font-semibold leading-[1.12] tracking-tight md:text-6xl"
+                        },
+                        "attributeUnits": {},
+                        "unit": "header-h1-359af001"
+                      },
+                      {
+                        "element": "p",
+                        "attrs": {
+                          "className": "mt-6 text-sm text-[var(--muted)]"
+                        },
+                        "attributeUnits": {},
+                        "unit": "header-p-38087d60"
+                      }
+                    ]
+                  },
+                  {
+                    "element": "div",
+                    "attrs": {
+                      "className": "mx-auto max-w-3xl space-y-11 px-6 py-9 text-base leading-8 md:mx-0 md:max-w-[62rem] md:px-12 md:py-12 md:text-lg md:leading-9"
+                    },
+                    "attributeUnits": {},
+                    "children": [
+                      {
+                        "element": "section",
+                        "attrs": {
+                          "aria-label": "Introduction",
+                          "className": "space-y-5"
+                        },
+                        "attributeUnits": {
+                          "aria-label": "introduction-section-aria-label-0d0e8a7b"
+                        },
+                        "children": [
+                          {
+                            "element": "p",
+                            "attrs": {},
+                            "attributeUnits": {},
+                            "unit": "introduction-p-68e597e7"
+                          },
+                          {
+                            "element": "p",
+                            "attrs": {},
+                            "attributeUnits": {},
+                            "unit": "introduction-p-ac399fd7"
+                          },
+                          {
+                            "element": "p",
+                            "attrs": {},
+                            "attributeUnits": {},
+                            "unit": "introduction-p-8a777aff"
+                          },
+                          {
+                            "element": "p",
+                            "attrs": {},
+                            "attributeUnits": {},
+                            "unit": "introduction-p-8e0ded80"
+                          },
+                          {
+                            "element": "p",
+                            "attrs": {},
+                            "attributeUnits": {},
+                            "unit": "introduction-p-ec7d6ac7"
+                          }
+                        ]
+                      },
+                      {
+                        "element": "section",
+                        "attrs": {
+                          "id": "before-you-go",
+                          "className": "space-y-4 scroll-mt-24"
+                        },
+                        "attributeUnits": {},
+                        "children": [
+                          {
+                            "element": "h2",
+                            "attrs": {
+                              "className": "text-2xl font-semibold leading-tight md:text-3xl"
+                            },
+                            "attributeUnits": {},
+                            "unit": "before-you-go-h2-3987ed1c"
+                          },
+                          {
+                            "element": "p",
+                            "attrs": {},
+                            "attributeUnits": {},
+                            "unit": "before-you-go-p-577f4035"
+                          },
+                          {
+                            "element": "p",
+                            "attrs": {},
+                            "attributeUnits": {},
+                            "unit": "before-you-go-p-89a6fa3e"
+                          },
+                          {
+                            "element": "ul",
+                            "attrs": {
+                              "className": "list-disc space-y-2 pl-6"
+                            },
+                            "attributeUnits": {},
+                            "children": [
+                              {
+                                "element": "li",
+                                "attrs": {},
+                                "attributeUnits": {},
+                                "unit": "before-you-go-li-8afc6b8f"
+                              },
+                              {
+                                "element": "li",
+                                "attrs": {},
+                                "attributeUnits": {},
+                                "unit": "before-you-go-li-a23bd832"
+                              },
+                              {
+                                "element": "li",
+                                "attrs": {},
+                                "attributeUnits": {},
+                                "unit": "before-you-go-li-d78f5d2c"
+                              }
+                            ]
+                          },
+                          {
+                            "element": "p",
+                            "attrs": {},
+                            "attributeUnits": {},
+                            "unit": "before-you-go-p-6ae64ec7"
+                          },
+                          {
+                            "element": "p",
+                            "attrs": {},
+                            "attributeUnits": {},
+                            "unit": "before-you-go-p-7d49601f"
+                          }
+                        ]
+                      },
+                      {
+                        "element": "section",
+                        "attrs": {
+                          "id": "arriving",
+                          "className": "space-y-4 scroll-mt-24"
+                        },
+                        "attributeUnits": {},
+                        "children": [
+                          {
+                            "element": "h2",
+                            "attrs": {
+                              "className": "text-2xl font-semibold leading-tight md:text-3xl"
+                            },
+                            "attributeUnits": {},
+                            "unit": "arriving-h2-8e277584"
+                          },
+                          {
+                            "element": "p",
+                            "attrs": {},
+                            "attributeUnits": {},
+                            "unit": "arriving-p-cf71854d"
+                          },
+                          {
+                            "element": "h3",
+                            "attrs": {
+                              "className": "pt-2 text-xl font-semibold leading-snug md:text-2xl"
+                            },
+                            "attributeUnits": {},
+                            "unit": "arriving-h3-3e79b067"
+                          },
+                          {
+                            "element": "p",
+                            "attrs": {},
+                            "attributeUnits": {},
+                            "unit": "arriving-p-1226f1e8"
+                          },
+                          {
+                            "element": "p",
+                            "attrs": {},
+                            "attributeUnits": {},
+                            "unit": "arriving-p-7df71b8a"
+                          },
+                          {
+                            "element": "h3",
+                            "attrs": {
+                              "className": "pt-2 text-xl font-semibold leading-snug md:text-2xl"
+                            },
+                            "attributeUnits": {},
+                            "unit": "arriving-h3-3e4ac5e0"
+                          },
+                          {
+                            "element": "p",
+                            "attrs": {},
+                            "attributeUnits": {},
+                            "unit": "arriving-p-9a80f164"
+                          },
+                          {
+                            "element": "p",
+                            "attrs": {},
+                            "attributeUnits": {},
+                            "unit": "arriving-p-1739de76"
+                          },
+                          {
+                            "element": "h3",
+                            "attrs": {
+                              "className": "pt-2 text-xl font-semibold leading-snug md:text-2xl"
+                            },
+                            "attributeUnits": {},
+                            "unit": "arriving-h3-612222ae"
+                          },
+                          {
+                            "element": "p",
+                            "attrs": {},
+                            "attributeUnits": {},
+                            "unit": "arriving-p-12695cc0"
+                          },
+                          {
+                            "element": "h3",
+                            "attrs": {
+                              "className": "pt-2 text-xl font-semibold leading-snug md:text-2xl"
+                            },
+                            "attributeUnits": {},
+                            "unit": "arriving-h3-5400d102"
+                          },
+                          {
+                            "element": "p",
+                            "attrs": {},
+                            "attributeUnits": {},
+                            "unit": "arriving-p-4f097cd8"
+                          },
+                          {
+                            "element": "p",
+                            "attrs": {},
+                            "attributeUnits": {},
+                            "unit": "arriving-p-be6f17ea"
+                          },
+                          {
+                            "element": "p",
+                            "attrs": {},
+                            "attributeUnits": {},
+                            "unit": "arriving-p-9bc36535"
+                          },
+                          {
+                            "element": "p",
+                            "attrs": {},
+                            "attributeUnits": {},
+                            "unit": "arriving-p-23120795"
+                          }
+                        ]
+                      },
+                      {
+                        "element": "section",
+                        "attrs": {
+                          "id": "donghwa-garden",
+                          "className": "space-y-4 scroll-mt-24"
+                        },
+                        "attributeUnits": {},
+                        "children": [
+                          {
+                            "element": "h2",
+                            "attrs": {
+                              "className": "text-2xl font-semibold leading-tight md:text-3xl"
+                            },
+                            "attributeUnits": {},
+                            "unit": "donghwa-garden-h2-c848739d"
+                          },
+                          {
+                            "element": "p",
+                            "attrs": {},
+                            "attributeUnits": {},
+                            "unit": "donghwa-garden-p-5dda8bc0"
+                          },
+                          {
+                            "element": "p",
+                            "attrs": {},
+                            "attributeUnits": {},
+                            "unit": "donghwa-garden-p-2a519e61"
+                          },
+                          {
+                            "component": "ArticlePhoto",
+                            "attrs": {
+                              "src": "/images/travel/3-days-in-gangneung/donghwa-garden-storefront.webp",
+                              "alt": "The Donghwa Garden restaurant building in Gangneung, with its Korean sign.",
+                              "width": 900,
+                              "height": 1200
+                            },
+                            "attributeUnits": {
+                              "alt": "donghwa-garden-articlephoto-alt-f6b4511a"
+                            }
+                          },
+                          {
+                            "element": "p",
+                            "attrs": {},
+                            "attributeUnits": {},
+                            "unit": "donghwa-garden-p-ed28cf9a"
+                          },
+                          {
+                            "element": "p",
+                            "attrs": {},
+                            "attributeUnits": {},
+                            "unit": "donghwa-garden-p-3723c336"
+                          },
+                          {
+                            "element": "p",
+                            "attrs": {},
+                            "attributeUnits": {},
+                            "unit": "donghwa-garden-p-6124a2c9"
+                          },
+                          {
+                            "element": "p",
+                            "attrs": {},
+                            "attributeUnits": {},
+                            "unit": "donghwa-garden-p-16a3c533"
+                          },
+                          {
+                            "element": "p",
+                            "attrs": {},
+                            "attributeUnits": {},
+                            "unit": "donghwa-garden-p-4f4dfef2"
+                          },
+                          {
+                            "element": "p",
+                            "attrs": {},
+                            "attributeUnits": {},
+                            "unit": "donghwa-garden-p-4b845d51"
+                          },
+                          {
+                            "element": "p",
+                            "attrs": {},
+                            "attributeUnits": {},
+                            "unit": "donghwa-garden-p-24cfb96d"
+                          }
+                        ]
+                      },
+                      {
+                        "element": "section",
+                        "attrs": {
+                          "id": "toetmaru",
+                          "className": "space-y-4 scroll-mt-24"
+                        },
+                        "attributeUnits": {},
+                        "children": [
+                          {
+                            "element": "h2",
+                            "attrs": {
+                              "className": "text-2xl font-semibold leading-tight md:text-3xl"
+                            },
+                            "attributeUnits": {},
+                            "unit": "toetmaru-h2-ef59d955"
+                          },
+                          {
+                            "element": "p",
+                            "attrs": {},
+                            "attributeUnits": {},
+                            "unit": "toetmaru-p-f10b8a39"
+                          },
+                          {
+                            "element": "p",
+                            "attrs": {},
+                            "attributeUnits": {},
+                            "unit": "toetmaru-p-3ea27f9a"
+                          },
+                          {
+                            "element": "p",
+                            "attrs": {},
+                            "attributeUnits": {},
+                            "unit": "toetmaru-p-b317b675"
+                          },
+                          {
+                            "element": "p",
+                            "attrs": {},
+                            "attributeUnits": {},
+                            "unit": "toetmaru-p-59711a1d"
+                          },
+                          {
+                            "element": "p",
+                            "attrs": {},
+                            "attributeUnits": {},
+                            "unit": "toetmaru-p-90b5b05f"
+                          },
+                          {
+                            "element": "p",
+                            "attrs": {},
+                            "attributeUnits": {},
+                            "unit": "toetmaru-p-acad6d92"
+                          },
+                          {
+                            "element": "p",
+                            "attrs": {},
+                            "attributeUnits": {},
+                            "unit": "toetmaru-p-7b98d4bc"
+                          },
+                          {
+                            "element": "p",
+                            "attrs": {},
+                            "attributeUnits": {},
+                            "unit": "toetmaru-p-8d625af3"
+                          },
+                          {
+                            "element": "p",
+                            "attrs": {},
+                            "attributeUnits": {},
+                            "unit": "toetmaru-p-ab4b1436"
+                          },
+                          {
+                            "component": "ArticlePhoto",
+                            "attrs": {
+                              "src": "/images/travel/3-days-in-gangneung/toetmaru-black-sesame-coffee.webp",
+                              "alt": "Toetmaru's black sesame coffee in a takeaway cup, resting on a wooden log bench.",
+                              "width": 900,
+                              "height": 1200
+                            },
+                            "attributeUnits": {
+                              "alt": "toetmaru-articlephoto-alt-6747010a"
+                            }
+                          },
+                          {
+                            "element": "p",
+                            "attrs": {},
+                            "attributeUnits": {},
+                            "unit": "toetmaru-p-bce02204"
+                          },
+                          {
+                            "element": "p",
+                            "attrs": {},
+                            "attributeUnits": {},
+                            "unit": "toetmaru-p-7d50b994"
+                          }
+                        ]
+                      },
+                      {
+                        "element": "section",
+                        "attrs": {
+                          "id": "geumcheon-kalguksu",
+                          "className": "space-y-4 scroll-mt-24"
+                        },
+                        "attributeUnits": {},
+                        "children": [
+                          {
+                            "element": "h2",
+                            "attrs": {
+                              "className": "text-2xl font-semibold leading-tight md:text-3xl"
+                            },
+                            "attributeUnits": {},
+                            "unit": "geumcheon-kalguksu-h2-0d0bcd61"
+                          },
+                          {
+                            "element": "p",
+                            "attrs": {},
+                            "attributeUnits": {},
+                            "unit": "geumcheon-kalguksu-p-54cf93d8"
+                          },
+                          {
+                            "component": "ArticlePhoto",
+                            "attrs": {
+                              "src": "/images/travel/3-days-in-gangneung/geumcheon-jang-kalguksu.webp",
+                              "alt": "A bowl of jang kalguksu at Geumcheon Kalguksu, with egg, seaweed flakes, and sesame seeds in an orange-red broth.",
+                              "width": 900,
+                              "height": 1200
+                            },
+                            "attributeUnits": {
+                              "alt": "geumcheon-kalguksu-articlephoto-alt-11e2cf22"
+                            }
+                          },
+                          {
+                            "element": "p",
+                            "attrs": {},
+                            "attributeUnits": {},
+                            "unit": "geumcheon-kalguksu-p-cc836ec0"
+                          },
+                          {
+                            "element": "p",
+                            "attrs": {},
+                            "attributeUnits": {},
+                            "unit": "geumcheon-kalguksu-p-8f5cdea9"
+                          },
+                          {
+                            "element": "p",
+                            "attrs": {},
+                            "attributeUnits": {},
+                            "unit": "geumcheon-kalguksu-p-5c75b610"
+                          },
+                          {
+                            "element": "p",
+                            "attrs": {},
+                            "attributeUnits": {},
+                            "unit": "geumcheon-kalguksu-p-553ba2d0"
+                          },
+                          {
+                            "element": "p",
+                            "attrs": {},
+                            "attributeUnits": {},
+                            "unit": "geumcheon-kalguksu-p-03f34a8b"
+                          },
+                          {
+                            "element": "p",
+                            "attrs": {},
+                            "attributeUnits": {},
+                            "unit": "geumcheon-kalguksu-p-a425e23f"
+                          },
+                          {
+                            "element": "p",
+                            "attrs": {},
+                            "attributeUnits": {},
+                            "unit": "geumcheon-kalguksu-p-8f115932"
+                          },
+                          {
+                            "element": "p",
+                            "attrs": {},
+                            "attributeUnits": {},
+                            "unit": "geumcheon-kalguksu-p-96e8d924"
+                          }
+                        ]
+                      },
+                      {
+                        "element": "section",
+                        "attrs": {
+                          "id": "no-korean-phone-number",
+                          "className": "space-y-4 scroll-mt-24"
+                        },
+                        "attributeUnits": {},
+                        "children": [
+                          {
+                            "element": "h2",
+                            "attrs": {
+                              "className": "text-2xl font-semibold leading-tight md:text-3xl"
+                            },
+                            "attributeUnits": {},
+                            "unit": "no-korean-phone-number-h2-7161f49f"
+                          },
+                          {
+                            "element": "p",
+                            "attrs": {},
+                            "attributeUnits": {},
+                            "unit": "no-korean-phone-number-p-eb25efd6"
+                          },
+                          {
+                            "element": "p",
+                            "attrs": {},
+                            "attributeUnits": {},
+                            "unit": "no-korean-phone-number-p-245498df"
+                          },
+                          {
+                            "element": "p",
+                            "attrs": {},
+                            "attributeUnits": {},
+                            "unit": "no-korean-phone-number-p-33183cea"
+                          },
+                          {
+                            "element": "h3",
+                            "attrs": {
+                              "className": "pt-2 text-xl font-semibold leading-snug md:text-2xl"
+                            },
+                            "attributeUnits": {},
+                            "unit": "no-korean-phone-number-h3-4014655d"
+                          },
+                          {
+                            "element": "p",
+                            "attrs": {},
+                            "attributeUnits": {},
+                            "unit": "no-korean-phone-number-p-2b5cf358"
+                          },
+                          {
+                            "element": "p",
+                            "attrs": {},
+                            "attributeUnits": {},
+                            "unit": "no-korean-phone-number-p-d8b2740d"
+                          },
+                          {
+                            "element": "p",
+                            "attrs": {},
+                            "attributeUnits": {},
+                            "unit": "no-korean-phone-number-p-03c6e789"
+                          },
+                          {
+                            "element": "p",
+                            "attrs": {},
+                            "attributeUnits": {},
+                            "unit": "no-korean-phone-number-p-52c2a3c3"
+                          },
+                          {
+                            "element": "ol",
+                            "attrs": {
+                              "className": "list-decimal space-y-2 pl-6"
+                            },
+                            "attributeUnits": {},
+                            "children": [
+                              {
+                                "element": "li",
+                                "attrs": {},
+                                "attributeUnits": {},
+                                "unit": "no-korean-phone-number-li-ed168f97"
+                              },
+                              {
+                                "element": "li",
+                                "attrs": {},
+                                "attributeUnits": {},
+                                "unit": "no-korean-phone-number-li-ba6b8d6e"
+                              },
+                              {
+                                "element": "li",
+                                "attrs": {},
+                                "attributeUnits": {},
+                                "unit": "no-korean-phone-number-li-fefcf6c4"
+                              },
+                              {
+                                "element": "li",
+                                "attrs": {},
+                                "attributeUnits": {},
+                                "unit": "no-korean-phone-number-li-1780315a"
+                              },
+                              {
+                                "element": "li",
+                                "attrs": {},
+                                "attributeUnits": {},
+                                "unit": "no-korean-phone-number-li-90d0470e"
+                              }
+                            ]
+                          },
+                          {
+                            "element": "p",
+                            "attrs": {},
+                            "attributeUnits": {},
+                            "unit": "no-korean-phone-number-p-e0049873"
+                          },
+                          {
+                            "element": "p",
+                            "attrs": {},
+                            "attributeUnits": {},
+                            "unit": "no-korean-phone-number-p-01accf1e"
+                          },
+                          {
+                            "element": "p",
+                            "attrs": {},
+                            "attributeUnits": {},
+                            "unit": "no-korean-phone-number-p-07bf04c4"
+                          },
+                          {
+                            "element": "h3",
+                            "attrs": {
+                              "className": "pt-2 text-xl font-semibold leading-snug md:text-2xl"
+                            },
+                            "attributeUnits": {},
+                            "unit": "no-korean-phone-number-h3-1a8008ff"
+                          },
+                          {
+                            "element": "p",
+                            "attrs": {},
+                            "attributeUnits": {},
+                            "unit": "no-korean-phone-number-p-5361f0e3"
+                          },
+                          {
+                            "element": "p",
+                            "attrs": {},
+                            "attributeUnits": {},
+                            "unit": "no-korean-phone-number-p-ca0960e5"
+                          },
+                          {
+                            "element": "p",
+                            "attrs": {},
+                            "attributeUnits": {},
+                            "unit": "no-korean-phone-number-p-bb94c433"
+                          },
+                          {
+                            "element": "p",
+                            "attrs": {},
+                            "attributeUnits": {},
+                            "unit": "no-korean-phone-number-p-571a97a4"
+                          }
+                        ]
+                      },
+                      {
+                        "element": "section",
+                        "attrs": {
+                          "id": "korean-phrases",
+                          "className": "space-y-4 scroll-mt-24"
+                        },
+                        "attributeUnits": {},
+                        "children": [
+                          {
+                            "element": "h2",
+                            "attrs": {
+                              "className": "text-2xl font-semibold leading-tight md:text-3xl"
+                            },
+                            "attributeUnits": {},
+                            "unit": "korean-phrases-h2-e1887aba"
+                          },
+                          {
+                            "element": "p",
+                            "attrs": {},
+                            "attributeUnits": {},
+                            "unit": "korean-phrases-p-bd4a0961"
+                          },
+                          {
+                            "element": "div",
+                            "attrs": {
+                              "className": "space-y-5"
+                            },
+                            "attributeUnits": {},
+                            "children": [
+                              {
+                                "element": "p",
+                                "attrs": {},
+                                "attributeUnits": {},
+                                "unit": "korean-phrases-p-34030c79"
+                              },
+                              {
+                                "element": "p",
+                                "attrs": {},
+                                "attributeUnits": {},
+                                "unit": "korean-phrases-p-570f9da2"
+                              },
+                              {
+                                "element": "p",
+                                "attrs": {},
+                                "attributeUnits": {},
+                                "unit": "korean-phrases-p-62faecf8"
+                              },
+                              {
+                                "element": "p",
+                                "attrs": {},
+                                "attributeUnits": {},
+                                "unit": "korean-phrases-p-33e2efb5"
+                              },
+                              {
+                                "element": "p",
+                                "attrs": {},
+                                "attributeUnits": {},
+                                "unit": "korean-phrases-p-ff2d52f4"
+                              }
+                            ]
+                          },
+                          {
+                            "element": "p",
+                            "attrs": {},
+                            "attributeUnits": {},
+                            "unit": "korean-phrases-p-89589b32"
+                          }
+                        ]
+                      },
+                      {
+                        "element": "section",
+                        "attrs": {
+                          "id": "tips",
+                          "className": "space-y-4 scroll-mt-24"
+                        },
+                        "attributeUnits": {},
+                        "children": [
+                          {
+                            "element": "h2",
+                            "attrs": {
+                              "className": "text-2xl font-semibold leading-tight md:text-3xl"
+                            },
+                            "attributeUnits": {},
+                            "unit": "tips-h2-1ce5f1cd"
+                          },
+                          {
+                            "element": "p",
+                            "attrs": {},
+                            "attributeUnits": {},
+                            "unit": "tips-p-dc259b15"
+                          },
+                          {
+                            "element": "ul",
+                            "attrs": {
+                              "className": "list-disc space-y-2 pl-6"
+                            },
+                            "attributeUnits": {},
+                            "children": [
+                              {
+                                "element": "li",
+                                "attrs": {},
+                                "attributeUnits": {},
+                                "unit": "tips-li-1ff10e82"
+                              },
+                              {
+                                "element": "li",
+                                "attrs": {},
+                                "attributeUnits": {},
+                                "unit": "tips-li-ee4c515b"
+                              },
+                              {
+                                "element": "li",
+                                "attrs": {},
+                                "attributeUnits": {},
+                                "unit": "tips-li-8582e18d"
+                              },
+                              {
+                                "element": "li",
+                                "attrs": {},
+                                "attributeUnits": {},
+                                "unit": "tips-li-c63549ad"
+                              },
+                              {
+                                "element": "li",
+                                "attrs": {},
+                                "attributeUnits": {},
+                                "unit": "tips-li-6ba95bbb"
+                              },
+                              {
+                                "element": "li",
+                                "attrs": {},
+                                "attributeUnits": {},
+                                "unit": "tips-li-5ff20603"
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "element": "section",
+                        "attrs": {
+                          "id": "final-thoughts",
+                          "className": "space-y-4 scroll-mt-24"
+                        },
+                        "attributeUnits": {},
+                        "children": [
+                          {
+                            "element": "h2",
+                            "attrs": {
+                              "className": "text-2xl font-semibold leading-tight md:text-3xl"
+                            },
+                            "attributeUnits": {},
+                            "unit": "final-thoughts-h2-4c7ab442"
+                          },
+                          {
+                            "element": "p",
+                            "attrs": {},
+                            "attributeUnits": {},
+                            "unit": "final-thoughts-p-b62800fd"
+                          },
+                          {
+                            "element": "p",
+                            "attrs": {},
+                            "attributeUnits": {},
+                            "unit": "final-thoughts-p-6e0be38f"
+                          },
+                          {
+                            "element": "p",
+                            "attrs": {},
+                            "attributeUnits": {},
+                            "unit": "final-thoughts-p-d54cf218"
+                          },
+                          {
+                            "element": "p",
+                            "attrs": {},
+                            "attributeUnits": {},
+                            "unit": "final-thoughts-p-a77fd3fc"
+                          },
+                          {
+                            "element": "p",
+                            "attrs": {},
+                            "attributeUnits": {},
+                            "unit": "final-thoughts-p-8ea24c94"
+                          },
+                          {
+                            "element": "p",
+                            "attrs": {},
+                            "attributeUnits": {},
+                            "unit": "final-thoughts-p-03aab313"
+                          },
+                          {
+                            "element": "p",
+                            "attrs": {},
+                            "attributeUnits": {},
+                            "unit": "final-thoughts-p-1f9b1ab4"
+                          }
+                        ]
+                      },
+                      {
+                        "element": "section",
+                        "attrs": {
+                          "id": "more",
+                          "className": "space-y-4 border-t border-[var(--border)] pt-9 scroll-mt-24"
+                        },
+                        "attributeUnits": {},
+                        "children": [
+                          {
+                            "element": "p",
+                            "attrs": {
+                              "className": "text-sm italic leading-7 text-[var(--muted)] md:text-base"
+                            },
+                            "attributeUnits": {},
+                            "unit": "more-p-88625411"
+                          },
+                          {
+                            "element": "p",
+                            "attrs": {},
+                            "attributeUnits": {},
+                            "unit": "more-p-25cb62c9"
+                          },
+                          {
+                            "element": "p",
+                            "attrs": {},
+                            "attributeUnits": {},
+                            "unit": "more-p-29f4d208"
+                          },
+                          {
+                            "element": "p",
+                            "attrs": {},
+                            "attributeUnits": {},
+                            "unit": "more-p-24119454"
+                          },
+                          {
+                            "element": "p",
+                            "attrs": {},
+                            "attributeUnits": {},
+                            "unit": "more-p-0f7bf4f5"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

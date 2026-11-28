@@ -392,28 +392,23 @@ export default function HowRestaurantWaitlistsWorkInKoreaPage() {
                 <p>These are short phrases you can show on your phone if you&apos;re unsure what to do.</p>
                 <div className="space-y-5">
                   <p>
-                    <strong lang="ko">웨이팅은 어떻게 하면 되나요?</strong>
-                    <br />
+                    <strong lang="ko" className="block">웨이팅은 어떻게 하면 되나요?</strong>
                     How do I join the waiting list?
                   </p>
                   <p>
-                    <strong lang="ko">한국 전화번호가 없는데 대기할 수 있을까요?</strong>
-                    <br />
+                    <strong lang="ko" className="block">한국 전화번호가 없는데 대기할 수 있을까요?</strong>
                     I don&apos;t have a Korean phone number. Can I still join the waitlist?
                   </p>
                   <p>
-                    <strong lang="ko">이름이랑 인원수 적으면 되나요?</strong>
-                    <br />
+                    <strong lang="ko" className="block">이름이랑 인원수 적으면 되나요?</strong>
                     Should I write down my name and party size?
                   </p>
                   <p>
-                    <strong lang="ko">앞에 몇 팀 정도 남았나요?</strong>
-                    <br />
+                    <strong lang="ko" className="block">앞에 몇 팀 정도 남았나요?</strong>
                     About how many groups are ahead of me?
                   </p>
                   <p>
-                    <strong lang="ko">차례가 되면 어떻게 알려주시나요?</strong>
-                    <br />
+                    <strong lang="ko" className="block">차례가 되면 어떻게 알려주시나요?</strong>
                     How will you let me know when it&apos;s my turn?
                   </p>
                 </div>

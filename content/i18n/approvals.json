@@ -63,6 +63,24 @@
       "translationSha256": "sha256:646dbb59f517552b85e0b429d4fa97aab742c68b586169d591e4391090db5007",
       "approvedBy": "HAEMIL site owner (AI 3-stage review; 3 link units re-reviewed by Claude in Cowork only, no independent stage 3 for them; no native-speaker review)",
       "approvedAt": "2026-11-21T19:15:57+09:00"
+    },
+    {
+      "kind": "quality",
+      "locale": "ja",
+      "sourcePath": "/food/how-restaurant-waitlists-work-in-korea",
+      "sourceSha256": "sha256:85de43fa3eb5475971cbabb19675da31d7f927556e69727b105cb9dac6ac82cf",
+      "translationSha256": "sha256:e5682757ec903571c53993742f117be3299e2f1d82e5a0290fc9a1f68a5c73e9",
+      "approvedBy": "HAEMIL site owner (AI 3-stage review: Claude stages 1-2 in Cowork, then ChatGPT GPT-6 independent review run by the owner; no native-speaker review)",
+      "approvedAt": "2026-11-29T01:10:39+09:00"
+    },
+    {
+      "kind": "production",
+      "locale": "ja",
+      "sourcePath": "/food/how-restaurant-waitlists-work-in-korea",
+      "sourceSha256": "sha256:85de43fa3eb5475971cbabb19675da31d7f927556e69727b105cb9dac6ac82cf",
+      "translationSha256": "sha256:e5682757ec903571c53993742f117be3299e2f1d82e5a0290fc9a1f68a5c73e9",
+      "approvedBy": "HAEMIL site owner (AI 3-stage review: Claude stages 1-2 in Cowork, then ChatGPT GPT-6 independent review run by the owner; no native-speaker review)",
+      "approvedAt": "2026-11-29T01:10:39+09:00"
     }
   ]
 }
