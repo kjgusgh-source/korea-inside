@@ -257,13 +257,14 @@ function renderText(unit: SourceUnit, text: string, ctx: Context): ReactNode {
       const inner = walk(node.children, key);
       if (def.tag === "a") return renderLink(def.attrs, inner, key, ctx);
       const className = adjustClassName(typeof def.attrs.className === "string" ? def.attrs.className : undefined, ctx.typography);
+      // A language code is kept on span and strong placeholders (e.g. Korean phrases); anything else is dropped.
+      const lang = typeof def.attrs.lang === "string" && LANG_CODE.test(def.attrs.lang) ? def.attrs.lang : undefined;
       if (def.tag === "span") {
-        const lang = typeof def.attrs.lang === "string" && LANG_CODE.test(def.attrs.lang) ? def.attrs.lang : undefined;
         return <span key={key} className={className} lang={lang}>{inner}</span>;
       }
       return def.tag === "em"
         ? <em key={key} className={joinClassNames(className, ctx.typography.emphasisClassName)}>{inner}</em>
-        : <strong key={key} className={className}>{inner}</strong>;
+        : <strong key={key} className={className} lang={lang}>{inner}</strong>;
     });
   return walk(nodes, unit.id);
 }

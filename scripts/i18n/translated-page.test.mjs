@@ -174,3 +174,45 @@ test('other imported components and raw img elements are still rejected', () => 
   rejects((s) => { photoOf(s).component = 'TripPhoto'; }, /component not supported: TripPhoto/);
   rejects((s) => { const n = photoOf(s); delete n.component; n.element = 'img'; }, /element not allowed: img/);
 });
+
+// Restaurant waitlists guide: Korean phrases in strong placeholders keep lang="ko".
+const WAITLIST = 'food/how-restaurant-waitlists-work-in-korea.json';
+const WAITLIST_SOURCE = readJson(`content/translations/source/${WAITLIST}`);
+const WAITLIST_JA = readJson(`content/translations/ja/${WAITLIST}`);
+const PHRASE_UNITS = [
+  'korean-phrases-p-34030c79',
+  'korean-phrases-p-570f9da2',
+  'korean-phrases-p-62faecf8',
+  'korean-phrases-p-33e2efb5',
+  'korean-phrases-p-ff2d52f4',
+];
+const phraseParts = (translation, id) => {
+  const [, korean, japanese] = translation.units.find((u) => u.id === id).text.match(/^\{strong1\}(.+)\{\/strong1\}(.+)$/);
+  return { korean, japanese };
+};
+const escapeHtml = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#x27;');
+
+test('Restaurant waitlists (ja): the 5 Korean phrases render as <strong lang="ko">, each followed by its Japanese line, in source order', () => {
+  const html = renderToStaticMarkup(createElement(TranslatedPage, { prepared: prepareTranslation(WAITLIST_SOURCE, WAITLIST_JA, OPTIONS) }));
+  let last = -1;
+  for (const id of PHRASE_UNITS) {
+    const { korean, japanese } = phraseParts(WAITLIST_JA, id);
+    const expected = `<strong class="block" lang="ko">${escapeHtml(korean)}</strong>${escapeHtml(japanese)}`;
+    const at = html.indexOf(expected);
+    assert.ok(at > last, `${id}: Korean phrase with lang="ko", then the Japanese line, after the previous phrase`);
+    last = at;
+  }
+  assert.equal((html.match(/<strong class="block" lang="ko">/g) ?? []).length, 5);
+  assert.ok(html.includes('<span lang="ko">동화가든</span>'), 'span placeholders keep lang="ko"');
+});
+
+test('strong placeholders: an invalid lang value is not rendered; className and text stay', () => {
+  for (const bad of ['KO', 'ko_KR', 'ko" onclick="x', 'javascript:alert(1)', '', 42]) {
+    const source = clone(WAITLIST_SOURCE);
+    source.units.find((u) => u.id === PHRASE_UNITS[0]).placeholders.strong1.attrs.lang = bad;
+    const html = renderToStaticMarkup(createElement(TranslatedPage, { prepared: prepareTranslation(source, WAITLIST_JA, OPTIONS) }));
+    const { korean } = phraseParts(WAITLIST_JA, PHRASE_UNITS[0]);
+    assert.ok(html.includes(`<strong class="block">${escapeHtml(korean)}</strong>`), `lang ${JSON.stringify(bad)} is dropped`);
+    assert.doesNotMatch(html, /onclick|javascript:/);
+  }
+});
