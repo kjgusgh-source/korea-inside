@@ -66,6 +66,13 @@ const relatedGuides = [
     href: "/food/how-to-order-food-in-korea",
   },
   {
+    label: "Food guide",
+    title: "How restaurant waitlists work in Korea",
+    description:
+      "How Korean restaurant waitlists actually work: waiting tablets, paper lists, café order waits, and what to do without a Korean phone number.",
+    href: "/food/how-restaurant-waitlists-work-in-korea",
+  },
+  {
     label: "Travel guide",
     title: "Korea etiquette tips for tourists",
     description:
