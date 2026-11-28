@@ -25,6 +25,13 @@ const quickAnswer = [
 const relatedGuides = [
   {
     label: "Food guide",
+    title: "How restaurant waitlists work in Korea",
+    description:
+      "How Korean restaurant waitlists actually work: waiting tablets, paper lists, café order waits, and what to do without a Korean phone number.",
+    href: "/food/how-restaurant-waitlists-work-in-korea",
+  },
+  {
+    label: "Food guide",
     title: "What to eat in Korea for the first time",
     description:
       "A friendly food guide for first-time Korea visitors, with Korean BBQ, gimbap, tteokbokki, soups, fried chicken, convenience stores, cafes, and realistic local tips.",
