@@ -6,6 +6,16 @@ import { getPostsByCategory } from "../../lib/posts";
 
 const STANDALONE_FOOD_GUIDES = [
   {
+    id: "how-restaurant-waitlists-work-in-korea",
+    category: "food",
+    categoryLabel: "Food guide",
+    title: "How Restaurant Waitlists Work in Korea",
+    description:
+      "How Korean restaurant waitlists actually work: waiting tablets, paper lists, café order waits, and what to do without a Korean phone number.",
+    href: "/food/how-restaurant-waitlists-work-in-korea",
+    readingTime: "8 min read",
+  },
+  {
     id: "what-is-buldak",
     category: "food",
     categoryLabel: "Food guide",
