@@ -196,6 +196,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.7,
     },
     {
+      url: `${baseUrl}/food/how-restaurant-waitlists-work-in-korea`,
+      changeFrequency: "monthly",
+      priority: 0.7,
+    },
+    {
       url: `${baseUrl}/food/korean-soups-and-stews-guide-first-time`,
       changeFrequency: "monthly",
       priority: 0.7,
