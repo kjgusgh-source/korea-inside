@@ -1,0 +1,616 @@
+{
+  "schemaVersion": 2,
+  "sourcePath": "/food/how-restaurant-waitlists-work-in-korea",
+  "sourceLocale": "en",
+  "locale": "ja",
+  "status": "draft",
+  "glossaryVersion": "0.3.0-ja-pilot",
+  "draftedBy": "AI draft in a Cowork session (no paid translation API). Not reviewed by a native speaker.",
+  "units": [
+    {
+      "id": "meta-title-9bf6c097",
+      "sourceHash": "9bf6c09729248053ef3ffb86e9d7694f02bd1df4855c61310cce8c3882e8199b",
+      "text": "韓国の飲食店の順番待ちのしくみ：アプリ、タブレット、紙の記入リスト"
+    },
+    {
+      "id": "meta-description-f3675e6a",
+      "sourceHash": "f3675e6a7f9e47ac4480f4c4be986d2015cb65957f9f870bbde6339b0396f18b",
+      "text": "韓国の飲食店の順番待ちは実際どうなっているのか。順番待ち用のタブレット、紙の記入リスト、カフェで注文後に待つケース、そして韓国の電話番号がないときにどうするかを紹介します。"
+    },
+    {
+      "id": "header-a-4caa539b",
+      "sourceHash": "4caa539b198df5094059f1a30171b7dca9a4c19244fa6aef92b1c6e4394484a0",
+      "text": "← フードガイドに戻る"
+    },
+    {
+      "id": "header-p-fca56cd2",
+      "sourceHash": "fca56cd2d3ae40a07f1d1fd5f3b4b257238a751ded8d2a5ad635b29d07e02988",
+      "text": "フードガイド"
+    },
+    {
+      "id": "header-h1-359af001",
+      "sourceHash": "359af00141bc766282bb44dced52be61f67329b8bd23c5556c84993a8d984957",
+      "text": "韓国の飲食店の順番待ちのしくみ：アプリ、タブレット、紙の記入リスト"
+    },
+    {
+      "id": "header-p-38087d60",
+      "sourceHash": "38087d60a3222ea4567ad77ba22992e07b13ab2c1c3f68945cfcd40f820d1ae5",
+      "text": "8分で読めます"
+    },
+    {
+      "id": "introduction-section-aria-label-0d0e8a7b",
+      "sourceHash": "0d0e8a7b489fe3c8c26c632a37d695a61619d1ddcd766a10b6bb727dc3e17032",
+      "text": "はじめに"
+    },
+    {
+      "id": "introduction-p-68e597e7",
+      "sourceHash": "68e597e7d153ae5e3bfabc875ad35cac8ffb305c5cd138675b8fa045720c5a0e",
+      "text": "韓国の人気店に、おいしいごはんを楽しみにして着いたとします。店の外には人がいますが、席を待っているのか、注文した料理を受け取りに来たのか、ただその辺にいるだけなのか、見ただけではわかりません。"
+    },
+    {
+      "id": "introduction-p-ac399fd7",
+      "sourceHash": "ac399fd74909b31955b85fafdec0e9dc5a195d1f2f36f254810d13ae9c8a5e1f",
+      "text": "列に並ぶべき？タブレットを探す？それともスタッフに聞く？"
+    },
+    {
+      "id": "introduction-p-8a777aff",
+      "sourceHash": "8a777aff9f57c29427b4a2adc891fe4f523b2d28a234a3d2c021e3a69a692c45",
+      "text": "ややこしいのは、{strong1}韓国の飲食店が、どこも同じやり方で順番待ちを受け付けているわけではない{/strong1}ということです。"
+    },
+    {
+      "id": "introduction-p-8e0ded80",
+      "sourceHash": "8e0ded8017d3d04a4bfd3c16320b4f3e622089754d336690661d22b4da7017d5",
+      "text": "2026年9月に江陵（カンヌン）を3日間旅行したとき、私は3種類の「待ち」を経験しました。デジタルの順番待ちリスト、列に並んだあとにドリンクができるまで長く待つケース、そして手書きの順番待ちリストです。"
+    },
+    {
+      "id": "introduction-p-ec7d6ac7",
+      "sourceHash": "ec7d6ac7b24e7bc031c865aafffa18a5d750d75a1ec58df103b5a2c03f4d18a3",
+      "text": "それぞれがどんなしくみだったのか、そして初めて韓国を訪れる人に私がすすめたいことをまとめました。"
+    },
+    {
+      "id": "before-you-go-h2-3987ed1c",
+      "sourceHash": "3987ed1cec3da05dbe1c60c7abda9ab9b2a2586afb5c07a31299ad8f3de66147",
+      "text": "1. 行く前に：お店の順番待ちの方法を確認する"
+    },
+    {
+      "id": "before-you-go-p-577f4035",
+      "sourceHash": "577f40351e418be59ae064819cbdad1be543bf7cb43c42a3857c6dea3837176d",
+      "text": "どうしても行きたいお店があるなら、ホテルを出る前にそのお店の順番待ちの方法を確認しておきましょう。"
+    },
+    {
+      "id": "before-you-go-p-89a6fa3e",
+      "sourceHash": "89a6fa3ebcc3dde50369a2259968d21b62faaa3c9102eb8ccb1a7bd595daae28",
+      "text": "確認しておきたいのは、たとえば次のようなところです。"
+    },
+    {
+      "id": "before-you-go-li-8afc6b8f",
+      "sourceHash": "8afc6b8f594efe1c346f869eaac116f803cf943d69c0e3a5da0ce75a93113a4e",
+      "text": "{strong1}CATCHTABLE：{/strong1}一部の飲食店が予約や順番待ちに使っている韓国のアプリです。海外からの旅行者は、旅行者向けに作られたバージョンの{strong2}CATCHTABLE GLOBAL{/strong2}を使えます（詳しくは後ほど）。"
+    },
+    {
+      "id": "before-you-go-li-a23bd832",
+      "sourceHash": "a23bd832f5e18660a8d56ec8e9dd82abdb01a455b744538aa8b52afce10b7580",
+      "text": "{strong1}Tabling（{span1}테이블링{/span1}）：{/strong1}飲食店の順番待ちや予約に使われている、韓国のもうひとつのサービスです。登録の条件や使える機能は異なることがあります。"
+    },
+    {
+      "id": "before-you-go-li-d78f5d2c",
+      "sourceHash": "d78f5d2c4d161fb963b17fc6fb2db73e0afb151f10f4e3010e616d6ac28897f7",
+      "text": "{strong1}お店の公式Instagram：{/strong1}順番待ちの案内や営業時間、お知らせを載せているお店もあります。"
+    },
+    {
+      "id": "before-you-go-p-6ae64ec7",
+      "sourceHash": "6ae64ec7a7c2020b2e2f495c9ed8098b883bda24154c3a22369dc289fb3d2651",
+      "text": "ネットで何も見つからなくても、心配はいりません。今でも順番待ちをすべてその場で受け付けているお店もあります。"
+    },
+    {
+      "id": "before-you-go-p-7d49601f",
+      "sourceHash": "7d49601f14463e708178321dc7af57fab7a8b6d12b54888d156378ff6db116e3",
+      "text": "大切なのは、どのお店も同じアプリを使っていると思い込まないことです。"
+    },
+    {
+      "id": "arriving-h2-8e277584",
+      "sourceHash": "8e277584c627a3b233693e088902e07f82eaf2bab7d8058899bcbef367d099c9",
+      "text": "2. お店に着いたら：どこを見ればいい？"
+    },
+    {
+      "id": "arriving-p-cf71854d",
+      "sourceHash": "cf71854d0da77235eaf41d95b089d283008dcefd9337e4e82e86659cb3cac4a2",
+      "text": "お店に着いたら、まず入口のまわりを見てみましょう。"
+    },
+    {
+      "id": "arriving-h3-3e79b067",
+      "sourceHash": "3e79b06760dbf6a84ba3bdde60ef535a2a787f13459d50dad571aaa87214a70a",
+      "text": "タブレットや順番待ちの端末がある場合"
+    },
+    {
+      "id": "arriving-p-1226f1e8",
+      "sourceHash": "1226f1e8d37bdd251f4a04921c5eeb988494a7539a04803b7b8cc868b1fbd2e2",
+      "text": "デジタルの順番待ちシステムを使っているのかもしれません。人数、電話番号、そのほかの情報を入力する必要があるかどうか確認しましょう。"
+    },
+    {
+      "id": "arriving-p-7df71b8a",
+      "sourceHash": "7df71b8a053dcde5a016b7d8aafb431e54ef732c71889989baf24c9cbac8b2f6",
+      "text": "登録する前に、自分の順番が来たことをどうやって知ることになるのか、把握しておきましょう。"
+    },
+    {
+      "id": "arriving-h3-3e4ac5e0",
+      "sourceHash": "3e4ac5e00d90c3ed4b4af294ce7c6c11cc5db58813ac477395d42afa455ccce9",
+      "text": "ノートや記入用の紙がある場合"
+    },
+    {
+      "id": "arriving-p-9a80f164",
+      "sourceHash": "9a80f16449d83b2d36ce09797a2993cb5440850249d83c12c3f13a595a49c959",
+      "text": "名前と人数を書く欄がないか探してみましょう。"
+    },
+    {
+      "id": "arriving-p-1739de76",
+      "sourceHash": "1739de76096eaca46efc21e83eabb0efdca82bb566811aeb0ded06bea15dd25f",
+      "text": "シンプルな手書きのリストを使っていて、席が空くとスタッフがお客さんを呼ぶお店もあります。"
+    },
+    {
+      "id": "arriving-h3-612222ae",
+      "sourceHash": "612222ae0399aa53cdb162928e5b551372cb7785ebe82be208c259f8918386f0",
+      "text": "外に列ができている場合"
+    },
+    {
+      "id": "arriving-p-12695cc0",
+      "sourceHash": "12695cc09b3cd0588b04735a42ee17f16443c55d614392afbbf591011bc84205",
+      "text": "何の列なのかを確かめましょう。登録のため、入店のため、あるいは注文のために並んでいるのかもしれません。"
+    },
+    {
+      "id": "arriving-h3-5400d102",
+      "sourceHash": "5400d102d7e5b442ceabb2a64643562af1801accf22d4aa9701326f4b286b0ba",
+      "text": "順番待ちの案内が見当たらない場合"
+    },
+    {
+      "id": "arriving-p-4f097cd8",
+      "sourceHash": "4f097cd8dd0fe0d2b309188edd5061c2f2365de615e46f4fd892c42d595be79e",
+      "text": "スタッフに聞いてみましょう。"
+    },
+    {
+      "id": "arriving-p-be6f17ea",
+      "sourceHash": "be6f17ea4f4e99c61571a5c2450c468d05aa95de6c040ed667ef6db410aa5bff",
+      "text": "空いている席があるように見えても、すぐに座れると思い込まないでください。順番待ちのリストがあったり、予約席だったりするかもしれません。"
+    },
+    {
+      "id": "arriving-p-9bc36535",
+      "sourceHash": "9bc36535f0113770e7bc85353c9a6befe548dce2a06b4ea8d9c0e512407ba477",
+      "text": "記入用の紙が入口に出ておらず、スタッフに頼んで出してもらう必要があったお店にも出会ったことがあります。"
+    },
+    {
+      "id": "arriving-p-23120795",
+      "sourceHash": "23120795b0ae78faebee2063ecf618cadd8128d43fa9f8b8a6acab78686d2eea",
+      "text": "ひとこと聞くだけで、ずいぶん迷わずに済むこともあります。"
+    },
+    {
+      "id": "donghwa-garden-h2-c848739d",
+      "sourceHash": "c848739d9b1184239441995a7024ac3ddaf51679e03d8a183d20aee1239e7185",
+      "text": "3. Donghwa Garden：タブレットで登録して、自分の順番を確認する"
+    },
+    {
+      "id": "donghwa-garden-p-5dda8bc0",
+      "sourceHash": "5dda8bc06a00f6e9671375725a434ce83e8665e47dfa4d59b9b4ca5509850117",
+      "text": "江陵旅行の待ち時間の中でも特に印象に残っているのが、辛いチャンポンスンドゥブで知られるDonghwa Garden（{span1}동화가든{/span1}）です。"
+    },
+    {
+      "id": "donghwa-garden-p-2a519e61",
+      "sourceHash": "2a519e61f034f602654f0a99998cf32964b60d719d72b8824abc1b68b2e63f5f",
+      "text": "あんなに混んでいるとは思ってもいませんでした。"
+    },
+    {
+      "id": "donghwa-garden-articlephoto-alt-f6b4511a",
+      "sourceHash": "f6b4511a59a3de5c0ec445c5d14d73c3368208bf4f40bd87dae55eb4b8c8392d",
+      "text": "江陵のDonghwa Gardenの建物。韓国語の看板がかかっています。"
+    },
+    {
+      "id": "donghwa-garden-p-ed28cf9a",
+      "sourceHash": "ed28cf9a7fc7cf6ea3cff91703bccc66a886a949ce4c75b314456ccb83ae9a52",
+      "text": "私は店の外にある3台のタブレットのうち1台で登録し、韓国の電話番号を入力しました。順番待ちの登録はCATCHTABLEアプリと連動していて、アプリとカカオトーク（KakaoTalk）の両方で通知が届きました。"
+    },
+    {
+      "id": "donghwa-garden-p-3723c336",
+      "sourceHash": "3723c336dcbe33ca06c5021144cd096be4307bef6454b4162955610c2c71103f",
+      "text": "便利だったのは、自分より前に何組待っているかと、予想待ち時間を確認できたことです。"
+    },
+    {
+      "id": "donghwa-garden-p-6124a2c9",
+      "sourceHash": "6124a2c908a195d6caf89497f988cfdb01c8c58af57ba4a1ee8c1072fbbd61a1",
+      "text": "2時間ずっと同じ場所に立っている代わりに、周辺を歩き回ったり、店の外の待合スペースでしばらく座ったりして過ごしました。"
+    },
+    {
+      "id": "donghwa-garden-p-16a3c533",
+      "sourceHash": "16a3c533444c9ae3321c95dbf9fbeb1e4b7fd7e6c57aa23f07c958974787d88b",
+      "text": "{strong1}待ち時間は全部で2時間ほどでした。{/strong1}"
+    },
+    {
+      "id": "donghwa-garden-p-4f4dfef2",
+      "sourceHash": "4f4dfef2488db7267fa8ac6ef4499d8c2762fad7736b48065115d789413b7bf2",
+      "text": "予想待ち時間は予定を立てるのに役立ちましたが、あくまで目安で、その時間に必ず席に案内されるわけではありません。"
+    },
+    {
+      "id": "donghwa-garden-p-4b845d51",
+      "sourceHash": "4b845d5145cb02440e258e674ee17474b2e7e8c8573837002c6042b373c473bf",
+      "text": "私からのアドバイス：デジタルの順番待ちに登録したら、自分の順番をこまめに確認して、いつ戻ればいいかはお店の案内に従いましょう。"
+    },
+    {
+      "id": "donghwa-garden-p-24cfb96d",
+      "sourceHash": "24cfb96df0612cdd1aee7336991823594a2db8f80c939a92c9561eadb44346c9",
+      "text": "大事なことをひとつ。私は韓国の電話番号を使いました。Donghwa Gardenの店頭のタブレットで海外の電話番号が使えるか、CATCHTABLE GLOBALに対応しているかは試していません。"
+    },
+    {
+      "id": "toetmaru-h2-ef59d955",
+      "sourceHash": "ef59d95596bc39566b2856f545d160a523e43dd63c8ba392babdfe42ca97d503",
+      "text": "4. Toetmaru：列が短くても、待ち時間が短いとは限らない"
+    },
+    {
+      "id": "toetmaru-p-f10b8a39",
+      "sourceHash": "f10b8a3945f771b095494aa39d168fe4f6586ad9278f730f4b8e829031a1f89d",
+      "text": "黒ごまコーヒーで有名なカフェ、Toetmaru（{span1}툇마루{/span1}）では、また違う経験をしました。"
+    },
+    {
+      "id": "toetmaru-p-3ea27f9a",
+      "sourceHash": "3ea27f9af1f314e7daf6b21251685c28ce0eba2439dfcff678fb0951afac70e2",
+      "text": "着いたとき、カフェの前には人が並んでいました。その日はリモートでの順番待ちが使えなかったので、私も列に並びました。"
+    },
+    {
+      "id": "toetmaru-p-b317b675",
+      "sourceHash": "b317b675f471f92324a00dfdbda3bc4c25c3efde887845ea016200c9e306c74d",
+      "text": "列はそれほど長く見えなかったので、そんなに時間はかからないだろうと思っていました。"
+    },
+    {
+      "id": "toetmaru-p-59711a1d",
+      "sourceHash": "59711a1d6cfe33a492624d9950a41952acfac344f676bbe7711485ad618ffeca",
+      "text": "ところが、カウンターまで進んで注文と支払いを済ませると、コーヒーができるまで30〜40分ほどかかるとスタッフに言われました。"
+    },
+    {
+      "id": "toetmaru-p-90b5b05f",
+      "sourceHash": "90b5b05f2846e98e30b88dfac47c2b6ec4b6b12bb93144dd50a6943e49b0d133",
+      "text": "注文するときに電話番号を入力し、ドリンクができるとカカオトークで通知が届きました。"
+    },
+    {
+      "id": "toetmaru-p-acad6d92",
+      "sourceHash": "acad6d92705205324288b479cfdb0de916388d4eec324630e4def1e0a0888140",
+      "text": "CATCHTABLEで待った飲食店とは違い、リアルタイムの残り時間や、前に何件の注文があるかは見られませんでした。"
+    },
+    {
+      "id": "toetmaru-p-7b98d4bc",
+      "sourceHash": "7b98d4bc0aa7c090d9eec5d238c99649a7b6b67de81bf8bfcd87921489a5f5e5",
+      "text": "少しのあいだ近くを歩いてみましたが、コーヒーがいつできるのかはっきりわからず落ち着かなかったので、カフェの近くにいることにしました。"
+    },
+    {
+      "id": "toetmaru-p-8d625af3",
+      "sourceHash": "8d625af35705ecac48f6586155fba225ae01112aa2bc748abe64a4675f87db0e",
+      "text": "結局、コーヒーができたのは注文してから30分ほどあとでした。列に並んでいた時間も含めると、全部で1時間ほど待ったことになります。"
+    },
+    {
+      "id": "toetmaru-p-ab4b1436",
+      "sourceHash": "ab4b1436a30c7a521b3c4598b677bbba2efadce67149275b02502b83e589b3b8",
+      "text": "ようやくコーヒーを受け取ったときには空いている席が見つからず、テイクアウトにしました。"
+    },
+    {
+      "id": "toetmaru-articlephoto-alt-6747010a",
+      "sourceHash": "6747010a70e476820c8fb07e62adfa0869417fd589791d65d2d4e393465c2953",
+      "text": "丸太のベンチに置かれた、テイクアウトカップに入ったToetmaruの黒ごまコーヒー。"
+    },
+    {
+      "id": "toetmaru-p-bce02204",
+      "sourceHash": "bce022049cc6c74402b53e57f12ccd4160af6e13bfbc2bb56e4d367d00c3ffd8",
+      "text": "{strong1}わかったこと：{/strong1}注文の列が短くても、料理や飲み物をすぐに受け取れるとは限りません。"
+    },
+    {
+      "id": "toetmaru-p-7d50b994",
+      "sourceHash": "7d50b994cee6c05af11c006df7a2142b5d777267871b5a07520a9c807fb41295",
+      "text": "それから、席が空くのを待つことと、支払いを済ませた注文ができあがるのを待つことは別のものだと覚えておきましょう。"
+    },
+    {
+      "id": "geumcheon-kalguksu-h2-0d0bcd61",
+      "sourceHash": "0d0bcd61a30507737242c7073a8d2e5a7e08cf59ca9b8da8a13e29a4b415115e",
+      "text": "5. Geumcheon Kalguksu：紙のリストに名前を書く"
+    },
+    {
+      "id": "geumcheon-kalguksu-p-54cf93d8",
+      "sourceHash": "54cf93d8aa8742969d70aef3ccaffc93e99aa496601acb3f77db99b3ee8ef198",
+      "text": "私が出会った中でいちばんシンプルな順番待ちの方法だったのは、辛いチャンカルグクスを食べに行ったGeumcheon Kalguksu（{span1}금천칼국수{/span1}）です。"
+    },
+    {
+      "id": "geumcheon-kalguksu-articlephoto-alt-11e2cf22",
+      "sourceHash": "11e2cf224d16dcffe788cd85c7721fcf36a2ed1042ca2f0bca20c9ecdd82c952",
+      "text": "Geumcheon Kalguksuのチャンカルグクス。オレンジがかった赤いスープに卵、刻み海苔、ごまが入っています。"
+    },
+    {
+      "id": "geumcheon-kalguksu-p-cc836ec0",
+      "sourceHash": "cc836ec09cff0d60b84c879e532a4a0998860879b4a4bd0f4d2894c1ad27f009",
+      "text": "入口に順番待ちの記入表がありました。"
+    },
+    {
+      "id": "geumcheon-kalguksu-p-8f5cdea9",
+      "sourceHash": "8f5cdea9f2a819233de90948d4696b83258aa300da1e5e86f3e608a8aed7f257",
+      "text": "私は名前と人数を書きました。電話番号は必要ありませんでした。"
+    },
+    {
+      "id": "geumcheon-kalguksu-p-5c75b610",
+      "sourceHash": "5c75b610c1259a0709dcffd8c4dc33e78e9579bd3cbcb272f532b816493e18ea",
+      "text": "スタッフがときどき、リストに書いた人がまだ近くにいるか確認していて、順番が来ると名前を呼んでいました。"
+    },
+    {
+      "id": "geumcheon-kalguksu-p-553ba2d0",
+      "sourceHash": "553ba2d0f213387c51429297b6104c355d82139beb471dd4f1cfe62d1950ab79",
+      "text": "待ち時間は20分ほどでした。"
+    },
+    {
+      "id": "geumcheon-kalguksu-p-03f34a8b",
+      "sourceHash": "03f34a8b5c0544c2aacc2fe8e2e5fd262d6c1aa376911f9647cb07554fdd59c8",
+      "text": "シンプルで手軽なところが気に入りました。アプリを開く必要も、アカウントを作る必要も、スマホの通知を待つ必要もありませんでした。"
+    },
+    {
+      "id": "geumcheon-kalguksu-p-a425e23f",
+      "sourceHash": "a425e23f6384319fb81d1d58ae8388ffe613035dc62fec8a71b5ca60e0c6ec21",
+      "text": "ただし、名前を呼ばれたときに聞こえるくらい近くにいる必要がありました。"
+    },
+    {
+      "id": "geumcheon-kalguksu-p-8f115932",
+      "sourceHash": "8f115932bb89334a91988a3874c5d77127affe74bfb15a18c01be66f7a5f038d",
+      "text": "韓国の電話番号を持たずに訪れる人には、このような方法のほうが使いやすいかもしれません。"
+    },
+    {
+      "id": "geumcheon-kalguksu-p-96e8d924",
+      "sourceHash": "96e8d924cd25d36bbbb0fdd8ae39aab5a763b1bad512c98209df5638c83418aa",
+      "text": "とはいえ、どのお店でも英語で書いた名前を受け付けてくれるとは限らず、ルールも同じとは限りません。わからないときはスタッフに聞いてみてください。"
+    },
+    {
+      "id": "no-korean-phone-number-h2-7161f49f",
+      "sourceHash": "7161f49f82dae395256afd239644adb59752838882b1fe0dd466a3a0a4e0f668",
+      "text": "6. 韓国の電話番号がない場合は？"
+    },
+    {
+      "id": "no-korean-phone-number-p-eb25efd6",
+      "sourceHash": "eb25efd6ce7d9e06a2550c1f4d46c979a8f45ea3da15c575ca60eb481fa3a618",
+      "text": "海外からの旅行者にとって、これはいちばん気になる点のひとつです。"
+    },
+    {
+      "id": "no-korean-phone-number-p-245498df",
+      "sourceHash": "245498dfbe4a5dd3607a2a4af3e2a5f2099aadf8e6b38cd8109a6a5ec86cc019",
+      "text": "韓国の順番待ちシステムの中には、韓国の電話番号を求めるものがあります。特に、韓国のメッセージサービスで通知を送る場合です。"
+    },
+    {
+      "id": "no-korean-phone-number-p-33183cea",
+      "sourceHash": "33183ceae496f30fbcbffb4adb196d4f81c1f7efa9696cbbe7458a3ec0b88e6b",
+      "text": "でも、{strong1}どの飲食店の順番待ちでも、必ず韓国の電話番号が必要というわけではありません。{/strong1}"
+    },
+    {
+      "id": "no-korean-phone-number-h3-4014655d",
+      "sourceHash": "4014655d30c59f5c9b2f8f1d9d13ba17641ea6fc0f05eab1a5c873f618dfa31d",
+      "text": "CATCHTABLE GLOBALを使ってみる"
+    },
+    {
+      "id": "no-korean-phone-number-p-2b5cf358",
+      "sourceHash": "2b5cf358aa8b96ec7d4ed3bea28bcf6abd380fc706b1f9a3c41206cc37c72b83",
+      "text": "CATCHTABLE GLOBALは、海外からの旅行者向けに作られています。"
+    },
+    {
+      "id": "no-korean-phone-number-p-d8b2740d",
+      "sourceHash": "d8b2740dd1102c85dea4c01983426e0bced886b9192455df47cf1ddd5312fcec",
+      "text": "Korea Tourism Organizationによると、韓国の電話番号がなくても、Google、Apple、またはメールアドレスで登録できます。"
+    },
+    {
+      "id": "no-korean-phone-number-p-03c6e789",
+      "sourceHash": "03c6e7892684ddaf40813b8e0b0429516ebd30079dde68f6c72ca6a0fc164847",
+      "text": "お店によって異なりますが、Korea Tourism Organizationのガイドでは、予約、リモートでの順番待ち、店頭での順番待ちの3つの方法が紹介されています。"
+    },
+    {
+      "id": "no-korean-phone-number-p-52c2a3c3",
+      "sourceHash": "52c2a3c3ab2860601ac16e587bda51dff2c9a030662a56ac29eb5ace8e32c42c",
+      "text": "確認のしかたは次のとおりです。"
+    },
+    {
+      "id": "no-korean-phone-number-li-ed168f97",
+      "sourceHash": "ed168f9755133e52044db1f69030ae96230b6812c642bbda02b439968fdb5ae5",
+      "text": "CATCHTABLE GLOBALを開いて、ログインします。"
+    },
+    {
+      "id": "no-korean-phone-number-li-ba6b8d6e",
+      "sourceHash": "ba6b8d6eaa40f2945f9e93ac0c9789ac73a3a5e9780e6fb1bb35540744e846c0",
+      "text": "お店を検索して、詳細ページを開きます。正しい支店かどうかも確認しましょう。"
+    },
+    {
+      "id": "no-korean-phone-number-li-fefcf6c4",
+      "sourceHash": "fefcf6c40edb49745adba12b0260902c5df5b602777c2b1ac83d28ecb99b125c",
+      "text": "画面下部にある「Reserve」または「Join Remote Waitlist」のボタンを探します。"
+    },
+    {
+      "id": "no-korean-phone-number-li-1780315a",
+      "sourceHash": "1780315a715c616feafbad6fd42f79ec34db3c9b7f68c13f11adcd21ef9a95ac",
+      "text": "リモートの順番待ちに登録すると、メールで順番待ちの番号が届き、アプリで自分の順番を確認できるとガイドには書かれています。"
+    },
+    {
+      "id": "no-korean-phone-number-li-90d0470e",
+      "sourceHash": "90d0470ec4a72147193eaaff1427215d113dcc39094948f5c81f8d7bb3c37f0c",
+      "text": "自分の順番に間に合うようにお店へ行きます。"
+    },
+    {
+      "id": "no-korean-phone-number-p-e0049873",
+      "sourceHash": "e0049873ba1a857d36889c0bb2ea183fb5344d72613f58474911fc85f5aca1c7",
+      "text": "予約の中には予約金（デポジット）が必要なものもありますが、CATCHTABLE GLOBALのリモートの順番待ちには必要ありません。確定する前に、必ず条件を確認しましょう。"
+    },
+    {
+      "id": "no-korean-phone-number-p-01accf1e",
+      "sourceHash": "01accf1e07e889e12fe3a6f32842f92e2a5d09a69916027e5fbd63404d2a651d",
+      "text": "店頭での順番待ちしか受け付けていないお店もあります。その場合は、到着してからお店のタブレットで順番待ちに登録するとガイドには書かれています。"
+    },
+    {
+      "id": "no-korean-phone-number-p-07bf04c4",
+      "sourceHash": "07bf04c4b5cc9e334b2060ea51455b703463c956632f38d126c9535c123fa27a",
+      "text": "海外からの旅行者がそのタブレットでどう登録すればいいかはガイドに説明がなく、私も韓国の電話番号で使ったことしかありません。困ったときはスタッフに聞いてみてください。"
+    },
+    {
+      "id": "no-korean-phone-number-h3-1a8008ff",
+      "sourceHash": "1a8008ffb20085caf5464fb59079ae01a54212be2b1e28ea5ef68d9f38d6cd98",
+      "text": "お店が別のシステムを使っている場合は？"
+    },
+    {
+      "id": "no-korean-phone-number-p-5361f0e3",
+      "sourceHash": "5361f0e3310ae3d476092f895cb14c97ea80f3efddb6d77aba4252fd93a53571",
+      "text": "お店がTablingを使っていたり、持っていない韓国の電話番号を求められたりしたら、ほかの方法で登録してもらえないかスタッフに聞いてみましょう。"
+    },
+    {
+      "id": "no-korean-phone-number-p-ca0960e5",
+      "sourceHash": "ca0960e54b499328170470567726300f4ed9f9effeb00f179a4493387e24144c",
+      "text": "その場で登録できる方法があるかもしれませんが、お店やシステムによって異なります。"
+    },
+    {
+      "id": "no-korean-phone-number-p-bb94c433",
+      "sourceHash": "bb94c433fc4e77d3ca833b3815120ed92a00d94a8a742efb93de0531e06b7695",
+      "text": "登録を済ませるためだけに、適当な電話番号を入力するのはやめましょう。呼び出しを見逃したり、ほかのお客さんに迷惑をかけたりするおそれがあります。"
+    },
+    {
+      "id": "no-korean-phone-number-p-571a97a4",
+      "sourceHash": "571a97a4633910ac0c2642938966c3dc85718a507d52bc2d39458ba76455c964",
+      "text": "また、手書きの順番待ちリストを使っているお店なら、名前と人数で登録できるか聞いてみましょう。"
+    },
+    {
+      "id": "korean-phrases-h2-e1887aba",
+      "sourceHash": "e1887aba57f4d22243f822b190af581d17adef51cc722b4c1a7e31988ec93a6b",
+      "text": "7. 順番待ちで使える韓国語フレーズ"
+    },
+    {
+      "id": "korean-phrases-p-bd4a0961",
+      "sourceHash": "bd4a09611243a7a412c08795ffbf778f114adee1058b21781e75baab820e71be",
+      "text": "どうすればいいかわからないときに、スマホの画面で見せられる短いフレーズです。"
+    },
+    {
+      "id": "korean-phrases-p-34030c79",
+      "sourceHash": "3d4647100b966123ba949befec222dbe266a00164cc321952b0717cd70d7e119",
+      "text": "{strong1}웨이팅은 어떻게 하면 되나요?{/strong1}順番待ちにはどうやって登録すればいいですか？"
+    },
+    {
+      "id": "korean-phrases-p-570f9da2",
+      "sourceHash": "ac95c503f0f3ac449f48f55194d951036eceb19edc8b4f6cfb2a985087fd672a",
+      "text": "{strong1}한국 전화번호가 없는데 대기할 수 있을까요?{/strong1}韓国の電話番号を持っていないのですが、順番待ちに登録できますか？"
+    },
+    {
+      "id": "korean-phrases-p-62faecf8",
+      "sourceHash": "27f3ddfc18c7c033a8499abafa3df35f4ee95724d4e5c0436865418d11230dce",
+      "text": "{strong1}이름이랑 인원수 적으면 되나요?{/strong1}名前と人数を書けばいいですか？"
+    },
+    {
+      "id": "korean-phrases-p-33e2efb5",
+      "sourceHash": "99d2a6e36b20c8b52f5a6f8cfef147a653b275b50a0f5461a0b3ea8ee8598ebd",
+      "text": "{strong1}앞에 몇 팀 정도 남았나요?{/strong1}前にあと何組くらい待っていますか？"
+    },
+    {
+      "id": "korean-phrases-p-ff2d52f4",
+      "sourceHash": "22926f6676f7857aefcac49057cb655b2934e856a0fdf4bee251b53d12f01a49",
+      "text": "{strong1}차례가 되면 어떻게 알려주시나요?{/strong1}順番が来たら、どうやって知らせてもらえますか？"
+    },
+    {
+      "id": "korean-phrases-p-89589b32",
+      "sourceHash": "89589b32c9d1e23b77ba865fc1fbda7a79a3ffcb34fda089b8723279fa1d82cc",
+      "text": "順番待ちのしくみをあれこれ推測するより、ていねいに聞いてみるほうが役に立つことはよくあります。"
+    },
+    {
+      "id": "tips-h2-1ce5f1cd",
+      "sourceHash": "1ce5f1cd82ff23715026289d8bf85a741468a16ef89c06b7f83d42eca57ec72c",
+      "text": "8. 待ち時間でイライラしないための私のアドバイス"
+    },
+    {
+      "id": "tips-p-dc259b15",
+      "sourceHash": "dc259b159d5c88c66143db53077cfacf83d6b2f735d1c9f7d068e5537bd0fb2d",
+      "text": "江陵でのこの3つの「待ち」の経験から、友人に伝えたいのはこんなことです。"
+    },
+    {
+      "id": "tips-li-1ff10e82",
+      "sourceHash": "1ff10e82386e65be3224ef6c60a67c270418eb54c401eaca9ad68de9231d8e96",
+      "text": "{strong1}行く前に確認する。{/strong1}最新の案内は、お店のアプリのページや公式SNSで確認しましょう。"
+    },
+    {
+      "id": "tips-li-ee4c515b",
+      "sourceHash": "ee4c515b25d19839af87f4e3ad9d4c27964e426ce29a49b3073ae496503a61c2",
+      "text": "{strong1}何を待っているのかを理解する。{/strong1}席の順番待ちに登録することと、支払いのあとに注文の品を待つことは違います。"
+    },
+    {
+      "id": "tips-li-8582e18d",
+      "sourceHash": "8582e18d5e16b9a6e843e24381099944cd17115263296ad3a0b52caa52738cea",
+      "text": "{strong1}予想時間を頼りにしすぎない。{/strong1}予想待ち時間は変わることがあります。"
+    },
+    {
+      "id": "tips-li-c63549ad",
+      "sourceHash": "c63549ad65b7f8c9af163c369e2df793e0f9ba12be02df5c10c1608722d61b0d",
+      "text": "{strong1}通知について聞いておく。{/strong1}韓国の電話番号やカカオトークがない場合は、自分の順番が来たことを知るほかの方法があるか確認しましょう。"
+    },
+    {
+      "id": "tips-li-6ba95bbb",
+      "sourceHash": "6ba95bbbffead9de9249698d8676aee1598b420b98ead357daf70d5f04a8f656",
+      "text": "{strong1}必要なときは近くにいる。{/strong1}通知を送るのではなく、スタッフが名前を呼ぶお店では特に大切です。"
+    },
+    {
+      "id": "tips-li-5ff20603",
+      "sourceHash": "5ff20603b207fa84957e9c5005213632bdad295fb58c7be4ff63ca88eb626480",
+      "text": "{strong1}予定に余裕を持たせる。{/strong1}人気のお店では、思っていたよりずっと時間がかかることがあります。"
+    },
+    {
+      "id": "final-thoughts-h2-4c7ab442",
+      "sourceHash": "4c7ab442ef470f50e4ae6772784fc2e2a36573e3682b57365d29b5dc46d7f9d8",
+      "text": "おわりに：韓国の順番待ちに決まった方法はない"
+    },
+    {
+      "id": "final-thoughts-p-b62800fd",
+      "sourceHash": "b62800fd20c47bfb47c7b4c1cb12d7d4f3a30654b5bee4eb7032f013c0232505",
+      "text": "Donghwa Gardenでは、デジタルの順番待ちで自分の順番を追うことができました。"
+    },
+    {
+      "id": "final-thoughts-p-6e0be38f",
+      "sourceHash": "6e0be38f821b5d11fac7cea36c65badaa2551564c48c9e294bb89d05d04e1697",
+      "text": "Toetmaruでは、注文したあと、残り時間がはっきりわからないままドリンクを待ちました。"
+    },
+    {
+      "id": "final-thoughts-p-d54cf218",
+      "sourceHash": "d54cf21859b09e599538925f17013fd16f374941be83c5cdc0f8342bc3ad2bd1",
+      "text": "Geumcheon Kalguksuでは、紙に名前と人数を書くだけで済みました。"
+    },
+    {
+      "id": "final-thoughts-p-a77fd3fc",
+      "sourceHash": "a77fd3fc84f8cc5732315e1327704602447b904e694ebd040943f83f0be369c1",
+      "text": "3つのお店で、3つの違う経験でした。"
+    },
+    {
+      "id": "final-thoughts-p-8ea24c94",
+      "sourceHash": "8ea24c94cdbe1ca48076dc9f6edff384aef293d020eafa75dde1537532d56a2e",
+      "text": "初めて韓国を訪れるなら、これだけは覚えておいてください。{strong1}アプリや韓国の電話番号が必要だと思い込む前に、順番待ちの方法を確認すること。{/strong1}"
+    },
+    {
+      "id": "final-thoughts-p-03aab313",
+      "sourceHash": "03aab3131353ecead1fbbd44be4c6257866f7984250dc06c578a4d7e1651e222",
+      "text": "そして、どうすればいいかわからなければ、聞いてみましょう。"
+    },
+    {
+      "id": "final-thoughts-p-1f9b1ab4",
+      "sourceHash": "1f9b1ab4f762eae0ab55db8af3ca2abf94ec95280f567feb46b1fa22b5dfcd5f",
+      "text": "それが、おいしいごはんに一歩近づくいちばん簡単な方法だったりします。"
+    },
+    {
+      "id": "more-p-88625411",
+      "sourceHash": "88625411d2afa3b4047de5dfe357bb8d16b99be72efbf93c19bf56d56396f8c5",
+      "text": "実体験：江陵、2026年9月11〜13日。CATCHTABLE GLOBALの情報は、2026年11月28日にVISITKOREAのガイド（2026年6月最終更新）と照らし合わせて確認しました。順番待ちの方法やアプリの機能は変わることがあります。"
+    },
+    {
+      "id": "more-p-25cb62c9",
+      "sourceHash": "25cb62c9a2441f18442b4f63173f0f48ba7edc933ff467cb56478c4803b49e26",
+      "text": "{strong1}HAEMILのほかの記事{/strong1}"
+    },
+    {
+      "id": "more-p-29f4d208",
+      "sourceHash": "29f4d208de3d9df222ac55d0cfef2552e91aad638042022f3693370495c8e3af",
+      "text": "食べ物の体験や写真、そして私が経験した長い待ち時間をまとめた{a1}江陵3日間のリアルな旅行記{/a1}も、ぜひ読んでみてください。"
+    },
+    {
+      "id": "more-p-24119454",
+      "sourceHash": "24119454bb2d8d12b059f06059fd084e8027f5cb68a9b1ce1de4f3cdd026997c",
+      "text": "飲食店でのちょっとしたコツをもっと知りたいときは、{a1}韓国での料理の注文のしかた{/a1}をご覧ください。席に着いてからのことは、{a2}韓国の飲食店で知っておきたいこと{/a2}で、おかず、スタッフの呼び方、支払いについて紹介しています。"
+    },
+    {
+      "id": "more-p-0f7bf4f5",
+      "sourceHash": "0f7bf4f5a0c06a96d74b4d2aafbf4a882b095b01840f851b3014aa86e1520192",
+      "text": "{strong1}公式情報：{/strong1}{a1}VISITKOREA（Korea Tourism Organization）— CATCHTABLEガイド{/a1}。"
+    }
+  ]
+}
