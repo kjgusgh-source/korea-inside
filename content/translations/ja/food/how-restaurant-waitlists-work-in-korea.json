@@ -10,7 +10,7 @@
     {
       "id": "meta-title-9bf6c097",
       "sourceHash": "9bf6c09729248053ef3ffb86e9d7694f02bd1df4855c61310cce8c3882e8199b",
-      "text": "韓国の飲食店の順番待ちのしくみ：アプリ、タブレット、紙の記入リスト"
+      "text": "韓国の飲食店の順番待ちのしくみ：アプリ・タブレット・手書きのリスト"
     },
     {
       "id": "meta-description-f3675e6a",
@@ -30,7 +30,7 @@
     {
       "id": "header-h1-359af001",
       "sourceHash": "359af00141bc766282bb44dced52be61f67329b8bd23c5556c84993a8d984957",
-      "text": "韓国の飲食店の順番待ちのしくみ：アプリ、タブレット、紙の記入リスト"
+      "text": "韓国の飲食店の順番待ちのしくみ：アプリ・タブレット・手書きのリスト"
     },
     {
       "id": "header-p-38087d60",
@@ -390,12 +390,12 @@
     {
       "id": "no-korean-phone-number-p-d8b2740d",
       "sourceHash": "d8b2740dd1102c85dea4c01983426e0bced886b9192455df47cf1ddd5312fcec",
-      "text": "Korea Tourism Organizationによると、韓国の電話番号がなくても、Google、Apple、またはメールアドレスで登録できます。"
+      "text": "韓国観光公社によると、韓国の電話番号がなくても、Google、Apple、またはメールアドレスで登録できます。"
     },
     {
       "id": "no-korean-phone-number-p-03c6e789",
       "sourceHash": "03c6e7892684ddaf40813b8e0b0429516ebd30079dde68f6c72ca6a0fc164847",
-      "text": "お店によって異なりますが、Korea Tourism Organizationのガイドでは、予約、リモートでの順番待ち、店頭での順番待ちの3つの方法が紹介されています。"
+      "text": "お店によって異なりますが、韓国観光公社のガイドでは、予約、リモートでの順番待ち、店頭での順番待ちの3つの方法が紹介されています。"
     },
     {
       "id": "no-korean-phone-number-p-52c2a3c3",
@@ -415,7 +415,7 @@
     {
       "id": "no-korean-phone-number-li-fefcf6c4",
       "sourceHash": "fefcf6c40edb49745adba12b0260902c5df5b602777c2b1ac83d28ecb99b125c",
-      "text": "画面下部にある「Reserve」または「Join Remote Waitlist」のボタンを探します。"
+      "text": "画面下部で「予約」または「順番待ち」のボタンを確認しましょう。遠隔で順番待ちをする場合は、案内に従って「遠隔で順番待ちを登録する」を選びます。英語表示では「Reserve」「Join Remote Waitlist」と案内されています。"
     },
     {
       "id": "no-korean-phone-number-li-1780315a",
@@ -610,7 +610,7 @@
     {
       "id": "more-p-0f7bf4f5",
       "sourceHash": "0f7bf4f5a0c06a96d74b4d2aafbf4a882b095b01840f851b3014aa86e1520192",
-      "text": "{strong1}公式情報：{/strong1}{a1}VISITKOREA（Korea Tourism Organization）— CATCHTABLEガイド{/a1}。"
+      "text": "{strong1}公式情報：{/strong1}{a1}VISITKOREA（韓国観光公社）— CATCHTABLEガイド{/a1}。"
     }
   ]
 }
