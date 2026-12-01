@@ -17,6 +17,12 @@ const manrope = Manrope({
   display: "swap",
 });
 
+// GA4 loads only on the Vercel Production deployment. Local runs (next dev or
+// a local next build/start, where VERCEL_ENV is not set) and Vercel Preview
+// (VERCEL_ENV=preview) do not load it, so they no longer send events to the
+// production GA4 property.
+const loadAnalytics = process.env.VERCEL_ENV === "production";
+
 export const metadata: Metadata = {
   metadataBase: new URL("https://haemilkorea.com"),
   title: {
@@ -71,7 +77,7 @@ export default function RootLayout({
   {children}
   <SiteFooter />
 
-  <GoogleAnalytics gaId="G-S0KL42RWE7" />
+  {loadAnalytics && <GoogleAnalytics gaId="G-S0KL42RWE7" />}
       </body>
     </HtmlRoot>
   );
