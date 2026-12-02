@@ -66,6 +66,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.7,
     },
     {
+      url: `${baseUrl}/travel/how-to-book-ktx-tickets-in-korea`,
+      changeFrequency: "monthly",
+      priority: 0.7,
+    },
+    {
       url: `${baseUrl}/travel/naver-map-kakaomap-korea-travel-guide`,
       changeFrequency: "monthly",
       priority: 0.7,
