@@ -194,7 +194,7 @@ export default function HomePopularTabs() {
       </div>
 
       <div
-        className={`-mx-5 mt-6 flex snap-x snap-mandatory gap-4 overflow-x-auto px-5 pb-2 transition-opacity duration-200 [scrollbar-width:thin] sm:mx-0 sm:grid sm:min-h-[320px] sm:grid-cols-2 sm:overflow-visible sm:px-0 sm:pb-0 lg:grid-cols-3 ${
+        className={`-mx-5 mt-6 flex snap-x snap-mandatory scroll-px-5 gap-4 overflow-x-auto px-5 pb-2 transition-opacity duration-200 [scrollbar-width:thin] sm:mx-0 sm:scroll-px-0 sm:grid sm:min-h-[320px] sm:grid-cols-2 sm:overflow-visible sm:px-0 sm:pb-0 lg:grid-cols-3 ${
           visible ? "opacity-100" : "opacity-0"
         }`}
       >
