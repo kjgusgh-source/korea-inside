@@ -1,6 +1,25 @@
 import { getKpopGuideArticles } from "./kpopGuideArticles";
 import { getPublishedMemberGuides } from "./publishedGuides";
 import { getAllPosts } from "./posts";
+import { getKpopGroups } from "./kpopData";
+import { getKpopSoloArtists } from "./kpopSoloArtists";
+import {
+  STANDALONE_DRAMA_GUIDES,
+  STANDALONE_FOOD_GUIDES,
+  STANDALONE_TRAVEL_GUIDES,
+} from "./standaloneGuides";
+
+// Hub pages that are content in their own right. Title and description are
+// the page's own metadata (app/travel/seoul/page.tsx).
+const CONTENT_HUBS = [
+  {
+    title: "Seoul Travel Guides",
+    description:
+      "Map-friendly HAEMIL guides for understanding Seoul by area, mood, and local movement.",
+    href: "/travel/seoul",
+    category: "Travel guide",
+  },
+];
 
 export type SearchItem = {
   title: string;
@@ -83,7 +102,86 @@ export function getSearchIndex(): SearchItem[] {
     })
   );
 
-  return [...kpopGuides, ...memberGuides, ...culturePosts];
+  // Pages added below come after the original sources, so results that
+  // score the same keep their previous order.
+  const kpopGroups: SearchItem[] = getKpopGroups().map((group) => ({
+    title: group.name,
+    description: group.description,
+    href: `/kpop/${group.id}`,
+    category: "K-pop group",
+    keywords: [
+      group.name,
+      group.id,
+      group.description,
+      ...group.starterTags,
+      ...group.members.map((member) => member.name),
+      "kpop",
+      "k-pop",
+      "group",
+    ],
+  }));
+
+  // Only solo artists with their own profile page (the same rule as the
+  // sitemap); the others link to a spotlight already listed in kpopGuides.
+  const soloArtists: SearchItem[] = getKpopSoloArtists()
+    .filter((artist) => artist.href === `/kpop/${artist.id}`)
+    .map((artist) => ({
+      title: artist.name,
+      description: artist.description,
+      href: artist.href,
+      category: "K-pop solo artist",
+      keywords: [
+        artist.name,
+        artist.id,
+        artist.note,
+        artist.description,
+        ...artist.tags,
+        "kpop",
+        "k-pop",
+        "solo",
+      ],
+    }));
+
+  const standaloneGuides: SearchItem[] = [
+    ...STANDALONE_TRAVEL_GUIDES,
+    ...STANDALONE_FOOD_GUIDES,
+    ...STANDALONE_DRAMA_GUIDES,
+  ].map((guide) => ({
+    title: guide.title,
+    description: guide.description,
+    href: guide.href,
+    category: guide.categoryLabel,
+    keywords: [
+      guide.title,
+      guide.description,
+      guide.categoryLabel,
+      guide.category,
+      guide.href,
+    ],
+  }));
+
+  const contentHubs: SearchItem[] = CONTENT_HUBS.map((hub) => ({
+    ...hub,
+    keywords: [hub.title, hub.description, hub.category, hub.href],
+  }));
+
+  const items = [
+    ...kpopGuides,
+    ...memberGuides,
+    ...culturePosts,
+    ...kpopGroups,
+    ...soloArtists,
+    ...standaloneGuides,
+    ...contentHubs,
+  ];
+
+  // One result per page.
+  const seen = new Set<string>();
+  return items.filter((item) => {
+    if (seen.has(item.href)) return false;
+    seen.add(item.href);
+    return true;
+  });
 }
 
 export function searchItems(query: string) {
