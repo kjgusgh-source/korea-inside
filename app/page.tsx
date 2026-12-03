@@ -9,7 +9,7 @@ import IdolRequestForm from "../components/IdolRequestForm";
 import BackToTopButton from "../components/BackToTopButton";
 import SectionReveal from "../components/SectionReveal";
 import LightRays from "../components/LightRays";
-import { getAllPosts } from "../lib/posts";
+import { formatPublishedDate, getRecentlyPublished } from "../lib/recentlyPublished";
 
 export const metadata: Metadata = {
   alternates: {
@@ -28,8 +28,8 @@ export const metadata: Metadata = {
 };
 
 export default function Home() {
-  const posts = getAllPosts();
-  const latestPosts = posts.slice(0, 4);
+  // Newest first, by verified publication time (see lib/recentlyPublished.ts).
+  const recentArticles = getRecentlyPublished(4);
 
   return (
     <main className="home-page relative isolate min-h-screen overflow-hidden bg-[var(--bg)] text-[var(--text)]">
@@ -98,14 +98,14 @@ export default function Home() {
         <section id="latest" className="border-t border-[var(--border)] py-8 md:py-14">
           <SectionReveal>
             <h2 className="mb-8 text-2xl font-semibold md:text-3xl">
-              Latest notes
+              Recently published
             </h2>
 
             <div className="divide-y divide-[var(--border)] border-t border-[var(--border)]">
-              {latestPosts.map((post, index) => (
+              {recentArticles.map((article, index) => (
                 <Link
-                  key={post.id}
-                  href={`/${post.categorySlug}/${post.slug}`}
+                  key={article.href}
+                  href={article.href}
                   className="group flex flex-col gap-2 py-6 transition md:flex-row md:items-baseline md:gap-8 md:py-7"
                 >
                   <span className="font-mono text-sm text-[var(--muted)] md:w-10 md:shrink-0">
@@ -115,17 +115,25 @@ export default function Home() {
                   <div className="min-w-0 flex-1">
                     <div className="mb-2 flex flex-wrap items-center gap-3 text-sm">
                       <span className="text-[var(--accent)]">
-                        {post.categoryLabel}
+                        {article.label}
                       </span>
-                      <span className="text-[var(--muted)]">{post.readingTime}</span>
+                      <time
+                        dateTime={article.publishedAt}
+                        className="text-[var(--muted)]"
+                      >
+                        {formatPublishedDate(article.publishedAt)}
+                      </time>
+                      {article.readingTime && (
+                        <span className="text-[var(--muted)]">{article.readingTime}</span>
+                      )}
                     </div>
 
                     <h3 className="text-2xl font-semibold leading-tight transition group-hover:text-[var(--accent)]">
-                      {post.title}
+                      {article.title}
                     </h3>
 
                     <p className="mt-2 line-clamp-2 max-w-2xl leading-7 text-[var(--muted)] md:line-clamp-none">
-                      {post.description}
+                      {article.description}
                     </p>
                   </div>
                 </Link>

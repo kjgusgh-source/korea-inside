@@ -2,70 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import SiteHeader from "../../components/SiteHeader";
 import { getPostsByCategory } from "../../lib/posts";
-
-const STANDALONE_DRAMA_GUIDES = [
-  {
-    id: "what-is-a-sageuk-in-kdramas",
-    category: "dramas",
-    categoryLabel: "K-drama guide",
-    title: "What Is a Sageuk in K-dramas?",
-    description:
-      "A friendly guide to sageuk, the Korean historical drama genre — how jeongtong, fusion, and faction sageuk differ, and the details that often confuse first-time viewers.",
-    href: "/dramas/what-is-a-sageuk-in-kdramas",
-    readingTime: "5 min read",
-  },
-  {
-    id: "why-itaewon-class-is-a-good-first-kdrama",
-    category: "dramas",
-    categoryLabel: "K-drama guide",
-    title: "Why Itaewon Class Is a Good First K-drama",
-    description:
-      "A local-friendly guide to the 2020 JTBC hit, from Itaewon and DanBam to youth ambition, unfair power, and why the drama stayed memorable.",
-    href: "/dramas/why-itaewon-class-is-a-good-first-kdrama",
-    readingTime: "7 min read",
-  },
-  {
-    id: "why-teach-you-a-lesson-is-a-good-first-kdrama",
-    category: "dramas",
-    categoryLabel: "K-drama guide",
-    title: "Why Teach You a Lesson Is a Good First K-drama",
-    description:
-      "An honest guide to Netflix's most-watched K-drama of 2026, its ERPB inspectors, the school-violence premise behind it, and who this intense show is really for.",
-    href: "/dramas/why-teach-you-a-lesson-is-a-good-first-kdrama",
-    readingTime: "8 min read",
-  },
-  {
-    id: "what-is-second-lead-syndrome-in-kdramas",
-    category: "dramas",
-    categoryLabel: "K-drama guide",
-    title: "What Is Second Lead Syndrome in K-Dramas?",
-    description:
-      "A friendly guide to second lead syndrome: what the term means, why viewers end up rooting for the second lead, and how it compares to Korea's own word for the same feeling.",
-    href: "/dramas/what-is-second-lead-syndrome-in-kdramas",
-    readingTime: "5 min read",
-  },
-  {
-    id: "what-is-makjang",
-    category: "dramas",
-    categoryLabel: "K-drama guide",
-    title: "What Is Makjang? K-Drama's Wildest Genre, Explained",
-    description:
-      "A friendly guide to makjang (막장), the K-drama genre built on secret identities, revenge, and affairs, from its coal-mine origins to The Penthouse and the daytime classic Temptation of Wife.",
-    href: "/dramas/what-is-makjang",
-    readingTime: "6 min read",
-  },
-  {
-    id: "what-is-a-chaebol",
-    category: "dramas",
-    categoryLabel: "K-drama guide",
-    title:
-      "What Is a Chaebol? The K-Drama Word Behind So Many Rich Family Romances, Explained",
-    description:
-      "A friendly guide to chaebol (재벌), the real Korean business term behind many of K-drama's rich-family romances, from King the Land and Crash Landing on You to Queen of Tears, and how it differs from a Western conglomerate.",
-    href: "/dramas/what-is-a-chaebol",
-    readingTime: "7 min read",
-  },
-];
+import { STANDALONE_DRAMA_GUIDES } from "../../lib/standaloneGuides";
 
 export const metadata: Metadata = {
   title: "Drama & Film",
