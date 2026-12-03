@@ -166,6 +166,16 @@ const STANDALONE_TRAVEL_GUIDES = [
     readingTime: "6 min read",
   },
   {
+    id: "how-to-book-ktx-tickets-in-korea",
+    category: "travel",
+    categoryLabel: "Travel guide",
+    title: "How to Book KTX Tickets in Korea as a Foreign Visitor",
+    description:
+      "Booking KTX on KORAIL's official English site without a membership: picking the right Seoul station, booking two months ahead, overseas cards, and checking your ticket.",
+    href: "/travel/how-to-book-ktx-tickets-in-korea",
+    readingTime: "7 min read",
+  },
+  {
     id: "naver-map-kakaomap-korea-travel-guide",
     category: "travel",
     categoryLabel: "Travel guide",
