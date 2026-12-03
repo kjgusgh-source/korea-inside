@@ -124,12 +124,11 @@ const DRAMA_ITEMS: PopularItem[] = [
     youtubeThumbnailId: "67fnZvwVamM",
   },
   {
-    // Thumbnail: the official trailer embedded on that guide.
-    id: "teach-you-a-lesson-guide",
-    title: "Why Teach You a Lesson Is a Good First K-drama",
+    id: "seoul-feels-like-a-kdrama",
+    title: "Why Seoul Feels Like a K-drama",
     categoryLabel: "Drama",
-    href: "/dramas/why-teach-you-a-lesson-is-a-good-first-kdrama",
-    youtubeThumbnailId: "LdezlX84py0",
+    href: "/dramas/why-seoul-feels-like-a-kdrama",
+    imageSrc: "/images/home/travel-seoul-alley.jpg",
   },
 ];
 
