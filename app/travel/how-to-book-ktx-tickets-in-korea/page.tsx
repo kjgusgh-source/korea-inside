@@ -36,7 +36,7 @@ const readyChecklist = [
   },
   {
     title: "A password you'll remember.",
-    text: "KORAIL asks for it when you book as a non-member, and you'll need the same email and password to look up your ticket later. I'd write both down somewhere other than your inbox.",
+    text: "KORAIL asks for it when you book as a non-member, and you'll need the same email and password to look up your ticket later. Keep your booking email and password somewhere secure, such as a password manager, so you can retrieve your ticket later.",
   },
   {
     title: "A card that works for overseas online payments.",
