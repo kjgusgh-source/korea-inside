@@ -184,9 +184,10 @@ export default function TravelPage() {
                   href={`#${section.id}`}
                   className="inline-flex items-center gap-2 rounded-full border border-[var(--border)] bg-[var(--surface)] px-4 py-2 text-sm font-semibold text-[var(--text)] transition hover:border-[var(--accent)] hover:text-[var(--accent)]"
                 >
-                  {section.title}
+                  {section.title}{" "}
                   <span className="text-xs font-medium text-[var(--muted)]">
                     {section.count}
+                    <span className="sr-only"> guides</span>
                   </span>
                 </a>
               </li>
