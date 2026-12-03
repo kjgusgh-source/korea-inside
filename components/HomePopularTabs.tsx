@@ -124,11 +124,11 @@ const DRAMA_ITEMS: PopularItem[] = [
     youtubeThumbnailId: "67fnZvwVamM",
   },
   {
-    id: "our-beloved-summer",
-    title: "Our Beloved Summer",
+    id: "seoul-feels-like-a-kdrama",
+    title: "Why Seoul Feels Like a K-drama",
     categoryLabel: "Drama",
-    href: "/dramas",
-    youtubeThumbnailId: "5Jtu4pAH0B0",
+    href: "/dramas/why-seoul-feels-like-a-kdrama",
+    imageSrc: "/images/home/travel-seoul-alley.jpg",
   },
 ];
 
@@ -168,7 +168,7 @@ export default function HomePopularTabs() {
     <div>
       <div
         role="tablist"
-        aria-label="Filter popular content by category"
+        aria-label="Filter guides by topic"
         className="flex flex-wrap gap-2"
       >
         {TABS.map((tab) => {
@@ -194,7 +194,7 @@ export default function HomePopularTabs() {
       </div>
 
       <div
-        className={`mt-6 grid min-h-[320px] gap-4 transition-opacity duration-200 sm:grid-cols-2 lg:grid-cols-3 ${
+        className={`-mx-5 mt-6 flex snap-x snap-mandatory scroll-px-5 gap-4 overflow-x-auto px-5 pb-2 transition-opacity duration-200 [scrollbar-width:thin] sm:mx-0 sm:scroll-px-0 sm:grid sm:min-h-[320px] sm:grid-cols-2 sm:overflow-visible sm:px-0 sm:pb-0 lg:grid-cols-3 ${
           visible ? "opacity-100" : "opacity-0"
         }`}
       >
@@ -205,7 +205,7 @@ export default function HomePopularTabs() {
             <Link
               key={item.id}
               href={item.href}
-              className="group flex h-full flex-col overflow-hidden rounded-2xl border border-[var(--border)] bg-[var(--card)] transition duration-200 hover:-translate-y-0.5 hover:shadow-md"
+              className="group flex h-full w-[78%] shrink-0 snap-start flex-col overflow-hidden rounded-2xl border border-[var(--border)] bg-[var(--card)] transition duration-200 hover:-translate-y-0.5 hover:shadow-md sm:w-auto"
             >
               {hasImage && (
                 <div className="relative aspect-video w-full overflow-hidden">

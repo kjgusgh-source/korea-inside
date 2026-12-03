@@ -5,6 +5,7 @@ import HomeHero from "../components/HomeHero";
 import HomeCarousel from "../components/HomeCarousel";
 import HomeExploreGrid from "../components/HomeExploreGrid";
 import HomePopularTabs from "../components/HomePopularTabs";
+import HomeTripPlanner from "../components/HomeTripPlanner";
 import IdolRequestForm from "../components/IdolRequestForm";
 import BackToTopButton from "../components/BackToTopButton";
 import SectionReveal from "../components/SectionReveal";
@@ -59,7 +60,7 @@ export default function Home() {
 
         <HomeHero />
 
-        <section className="py-8 md:py-14">
+        <section className="py-8 md:py-12">
           <SectionReveal variant="preview">
             <p className="max-w-2xl text-base leading-7 text-[var(--muted)]">
               Not a textbook. Not a tourist brochure. HAEMIL shares the small
@@ -67,17 +68,7 @@ export default function Home() {
               culture.
             </p>
 
-            <h2 className="mb-6 mt-6 text-2xl font-semibold md:text-3xl">
-              Korea right now
-            </h2>
-
-            <HomeCarousel />
-          </SectionReveal>
-        </section>
-
-        <section className="border-t border-[var(--border)] py-8 md:py-14">
-          <SectionReveal>
-            <h2 className="mb-8 text-2xl font-semibold md:text-3xl">
+            <h2 className="mb-8 mt-6 text-2xl font-semibold md:text-3xl">
               Explore by interest
             </h2>
 
@@ -85,11 +76,49 @@ export default function Home() {
           </SectionReveal>
         </section>
 
+        <section
+          aria-labelledby="planning-a-trip-title"
+          className="border-t border-[var(--border)] py-8 md:py-14"
+        >
+          <SectionReveal>
+            <p className="text-xs font-semibold uppercase tracking-[0.25em] text-[var(--gold)]">
+              Planning a trip?
+            </p>
+
+            <h2
+              id="planning-a-trip-title"
+              className="mb-6 mt-3 text-2xl font-semibold md:text-3xl"
+            >
+              Practical guides for your first Korea trip
+            </h2>
+
+            <HomeTripPlanner />
+          </SectionReveal>
+        </section>
+
         <section className="border-t border-[var(--border)] py-8 md:py-14">
           <SectionReveal>
-            <h2 className="mb-6 text-2xl font-semibold md:text-3xl">
-              Popular with HAEMIL readers
+            <h2 className="text-2xl font-semibold md:text-3xl">
+              Editor&apos;s picks
             </h2>
+
+            <p className="mb-6 mt-2 text-sm leading-6 text-[var(--muted)]">
+              K-pop stages, food, places, and dramas chosen by HAEMIL.
+            </p>
+
+            <HomeCarousel />
+          </SectionReveal>
+        </section>
+
+        <section className="border-t border-[var(--border)] py-8 md:py-14">
+          <SectionReveal>
+            <h2 className="text-2xl font-semibold md:text-3xl">
+              Browse guides by topic
+            </h2>
+
+            <p className="mb-6 mt-2 text-sm leading-6 text-[var(--muted)]">
+              Choose a topic to find hand-picked stories and guides.
+            </p>
 
             <HomePopularTabs />
           </SectionReveal>
