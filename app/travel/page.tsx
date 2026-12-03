@@ -4,7 +4,7 @@ import Image from "next/image";
 import SiteHeader from "../../components/SiteHeader";
 import { getPostsByCategory } from "../../lib/posts";
 import { STANDALONE_TRAVEL_GUIDES } from "../../lib/standaloneGuides";
-import { TRAVEL_HUB_SECTIONS } from "../../lib/travelHubSections";
+import { FEATURED_STORIES, layoutTravelHub } from "../../lib/travelHubSections";
 
 export const metadata: Metadata = {
   title: "Travel in Korea",
@@ -63,6 +63,60 @@ function TravelGuideCard({ guide }: { guide: TravelGuide }) {
   );
 }
 
+function FeaturedStoryCard({ guide }: { guide: TravelGuide }) {
+  const story = FEATURED_STORIES[guide.href];
+
+  return (
+    <div className={`mt-6 grid overflow-hidden rounded-[1.75rem] border border-[var(--border)] bg-[var(--surface)] shadow-lg shadow-[var(--shadow)] ${story?.image ? "md:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)]" : ""}`}>
+      {story?.image && (
+        <div className="relative aspect-[3/2] w-full md:aspect-auto md:min-h-[300px]">
+          <Image
+            src={story.image.src}
+            alt={story.image.alt}
+            fill
+            sizes="(max-width: 767px) 100vw, 480px"
+            className="object-cover"
+          />
+        </div>
+      )}
+
+      <div className="flex flex-col p-5 md:p-8">
+        <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-sm">
+          <span style={{ color: getPostAccent(guide.category) }}>
+            {guide.categoryLabel}
+          </span>
+          <span className="text-[var(--muted)]">{guide.readingTime}</span>
+        </div>
+
+        <h3 className="mt-3 text-2xl font-semibold leading-tight md:text-3xl">
+          <Link
+            href={guide.href}
+            className="transition hover:text-[var(--accent)]"
+          >
+            {guide.title}
+          </Link>
+        </h3>
+
+        <p className="mt-3 leading-7 text-[var(--muted)]">
+          {guide.description}
+        </p>
+
+        {story && story.links.length > 0 && (
+          <ul className="mt-5 flex flex-col gap-2 text-sm font-semibold">
+            {story.links.map((link) => (
+              <li key={link.href}>
+                <Link href={link.href} className="text-[var(--accent)]">
+                  {link.label}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        )}
+      </div>
+    </div>
+  );
+}
+
 export default function TravelPage() {
   const travelPosts = getPostsByCategory("travel");
   const travelGuides: TravelGuide[] = [
@@ -88,33 +142,7 @@ export default function TravelPage() {
 
   // Each guide is shown once, in the section listed in lib/travelHubSections.ts.
   // Guides that are not placed there still appear under "More travel guides".
-  const guidesByHref = new Map<string, TravelGuide>(
-    travelGuides.map((guide) => [guide.href, guide])
-  );
-  const placed = new Set<string>();
-  const sections = TRAVEL_HUB_SECTIONS.map((section) => {
-    const groups = section.groups
-      .map((group) => ({
-        title: group.title,
-        guides: group.hrefs.flatMap((href) => {
-          const guide = guidesByHref.get(href);
-          if (!guide || placed.has(href)) return [];
-          placed.add(href);
-          return [guide];
-        }),
-      }))
-      .filter((group) => group.guides.length > 0);
-
-    return {
-      ...section,
-      groups,
-      count: groups.reduce((total, group) => total + group.guides.length, 0),
-    };
-  }).filter((section) => section.count > 0);
-  const storyGuide = sections
-    .find((section) => section.id === "real-travel-stories")
-    ?.groups[0]?.guides[0];
-  const unplacedGuides = travelGuides.filter((guide) => !placed.has(guide.href));
+  const { sections, unplaced: unplacedGuides } = layoutTravelHub(travelGuides);
 
   return (
     <main className="min-h-screen bg-[var(--bg)] text-[var(--text)]">
@@ -217,102 +245,44 @@ export default function TravelPage() {
               {section.description}
             </p>
 
-            {section.id === "real-travel-stories" && storyGuide ? (
-              <div className="mt-6 grid overflow-hidden rounded-[1.75rem] border border-[var(--border)] bg-[var(--surface)] shadow-lg shadow-[var(--shadow)] md:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)]">
-                <div className="relative aspect-[3/2] w-full md:aspect-auto md:min-h-[300px]">
-                  <Image
-                    src="/images/travel/3-days-in-gangneung/gangmun-beach-cover.webp"
-                    alt="Gangmun Beach in Gangneung under a cloudy sky, with waves rolling onto the sand, a small rock offshore, and a seagull overhead."
-                    fill
-                    sizes="(max-width: 767px) 100vw, 480px"
-                    className="object-cover"
-                  />
-                </div>
+            {section.featured && <FeaturedStoryCard guide={section.featured} />}
 
-                <div className="flex flex-col p-5 md:p-8">
-                  <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-sm">
-                    <span style={{ color: getPostAccent(storyGuide.category) }}>
-                      {storyGuide.categoryLabel}
-                    </span>
-                    <span className="text-[var(--muted)]">{storyGuide.readingTime}</span>
-                  </div>
+            {section.groups.map((group) => (
+              <div key={group.title} className="mt-8">
+                <h3 className="mb-3 text-xs font-semibold uppercase tracking-[0.2em] text-[var(--celadon)] md:text-sm">
+                  {group.title}
+                </h3>
 
-                  <h3 className="mt-3 text-2xl font-semibold leading-tight md:text-3xl">
+                <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+                  {section.id === "places-to-go" && group.title === "Seoul" && (
                     <Link
-                      href={storyGuide.href}
-                      className="transition hover:text-[var(--accent)]"
+                      href="/travel/seoul"
+                      className="group flex h-full flex-col rounded-[1.25rem] border border-[var(--border)] bg-[var(--surface)] p-4 shadow-md shadow-[var(--shadow)] transition hover:-translate-y-0.5 md:p-5"
                     >
-                      {storyGuide.title}
+                      <span className="text-xs font-semibold uppercase tracking-[0.2em] text-[var(--gold)]">
+                        Seoul area guides
+                      </span>
+                      <h4 className="mt-2 text-lg font-semibold leading-snug transition group-hover:text-[var(--accent)] md:text-xl">
+                        Not sure where to start in Seoul?
+                      </h4>
+                      <p className="mt-2 text-sm leading-6 text-[var(--muted)]">
+                        Start with HAEMIL’s Seoul area hub. Choose the side of
+                        the city that fits your mood: old streets, young
+                        neighborhoods, cafe streets, shopping, night views, or
+                        riverside walks.
+                      </p>
+                      <span className="mt-3 text-sm font-semibold text-[var(--accent)]">
+                        Explore Seoul guides →
+                      </span>
                     </Link>
-                  </h3>
+                  )}
 
-                  <p className="mt-3 leading-7 text-[var(--muted)]">
-                    {storyGuide.description}
-                  </p>
-
-                  <ul className="mt-5 flex flex-col gap-2 text-sm font-semibold">
-                    <li>
-                      <Link href={storyGuide.href} className="text-[var(--accent)]">
-                        Read the trip diary →
-                      </Link>
-                    </li>
-                    <li>
-                      <Link
-                        href="/travel/how-to-book-ktx-tickets-in-korea"
-                        className="text-[var(--accent)]"
-                      >
-                        Taking the same train? How to book KTX tickets →
-                      </Link>
-                    </li>
-                    <li>
-                      <Link
-                        href="/travel/gangneung-travel-guide-first-time"
-                        className="text-[var(--accent)]"
-                      >
-                        Planning your own visit? Gangneung travel guide →
-                      </Link>
-                    </li>
-                  </ul>
+                  {group.guides.map((guide) => (
+                    <TravelGuideCard key={guide.href} guide={guide} />
+                  ))}
                 </div>
               </div>
-            ) : (
-              section.groups.map((group) => (
-                <div key={group.title} className="mt-8">
-                  <h3 className="mb-3 text-xs font-semibold uppercase tracking-[0.2em] text-[var(--celadon)] md:text-sm">
-                    {group.title}
-                  </h3>
-
-                  <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-                    {section.id === "places-to-go" && group.title === "Seoul" && (
-                      <Link
-                        href="/travel/seoul"
-                        className="group flex h-full flex-col rounded-[1.25rem] border border-[var(--border)] bg-[var(--surface)] p-4 shadow-md shadow-[var(--shadow)] transition hover:-translate-y-0.5 md:p-5"
-                      >
-                        <span className="text-xs font-semibold uppercase tracking-[0.2em] text-[var(--gold)]">
-                          Seoul area guides
-                        </span>
-                        <h4 className="mt-2 text-lg font-semibold leading-snug transition group-hover:text-[var(--accent)] md:text-xl">
-                          Not sure where to start in Seoul?
-                        </h4>
-                        <p className="mt-2 text-sm leading-6 text-[var(--muted)]">
-                          Start with HAEMIL’s Seoul area hub. Choose the side of
-                          the city that fits your mood: old streets, young
-                          neighborhoods, cafe streets, shopping, night views, or
-                          riverside walks.
-                        </p>
-                        <span className="mt-3 text-sm font-semibold text-[var(--accent)]">
-                          Explore Seoul guides →
-                        </span>
-                      </Link>
-                    )}
-
-                    {group.guides.map((guide) => (
-                      <TravelGuideCard key={guide.href} guide={guide} />
-                    ))}
-                  </div>
-                </div>
-              ))
-            )}
+            ))}
 
             <a
               href="#travel-sections"

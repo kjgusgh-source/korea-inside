@@ -113,11 +113,11 @@ export default function Home() {
         <section className="border-t border-[var(--border)] py-8 md:py-14">
           <SectionReveal>
             <h2 className="text-2xl font-semibold md:text-3xl">
-              Picked by HAEMIL
+              Browse guides by topic
             </h2>
 
             <p className="mb-6 mt-2 text-sm leading-6 text-[var(--muted)]">
-              Hand-picked by topic, not ranked by traffic.
+              Choose a topic to find hand-picked stories and guides.
             </p>
 
             <HomePopularTabs />

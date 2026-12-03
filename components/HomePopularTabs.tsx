@@ -124,11 +124,12 @@ const DRAMA_ITEMS: PopularItem[] = [
     youtubeThumbnailId: "67fnZvwVamM",
   },
   {
-    id: "our-beloved-summer",
-    title: "Our Beloved Summer",
+    // Thumbnail: the official trailer embedded on that guide.
+    id: "teach-you-a-lesson-guide",
+    title: "Why Teach You a Lesson Is a Good First K-drama",
     categoryLabel: "Drama",
-    href: "/dramas",
-    youtubeThumbnailId: "5Jtu4pAH0B0",
+    href: "/dramas/why-teach-you-a-lesson-is-a-good-first-kdrama",
+    youtubeThumbnailId: "LdezlX84py0",
   },
 ];
 
@@ -168,7 +169,7 @@ export default function HomePopularTabs() {
     <div>
       <div
         role="tablist"
-        aria-label="Filter HAEMIL picks by topic"
+        aria-label="Filter guides by topic"
         className="flex flex-wrap gap-2"
       >
         {TABS.map((tab) => {

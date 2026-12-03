@@ -134,3 +134,89 @@ export const TRAVEL_HUB_SECTIONS: TravelHubSection[] = [
     ],
   },
 ];
+
+// The first guide in "Real travel stories" is shown as a large story card.
+// Photo and follow-up links per story; a story without an entry gets a card
+// without them.
+export const FEATURED_SECTION_ID = "real-travel-stories";
+
+export const FEATURED_STORIES: Record<
+  string,
+  {
+    image?: { src: string; alt: string };
+    links: { label: string; href: string }[];
+  }
+> = {
+  "/travel/3-days-in-gangneung": {
+    image: {
+      src: "/images/travel/3-days-in-gangneung/gangmun-beach-cover.webp",
+      alt: "Gangmun Beach in Gangneung under a cloudy sky, with waves rolling onto the sand, a small rock offshore, and a seagull overhead.",
+    },
+    links: [
+      { label: "Read the trip diary →", href: "/travel/3-days-in-gangneung" },
+      {
+        label: "Taking the same train? How to book KTX tickets →",
+        href: "/travel/how-to-book-ktx-tickets-in-korea",
+      },
+      {
+        label: "Planning your own visit? Gangneung travel guide →",
+        href: "/travel/gangneung-travel-guide-first-time",
+      },
+    ],
+  },
+};
+
+export type TravelHubLayoutSection<T> = Omit<TravelHubSection, "groups"> & {
+  featured?: T;
+  groups: { title: string; guides: T[] }[];
+  count: number;
+};
+
+/**
+ * Places every guide exactly once: in the first section and group that lists
+ * it, in the listed order. In "Real travel stories" the first story becomes
+ * `featured` and any further stories stay in their groups as regular cards.
+ * Guides that no section lists are returned as `unplaced`.
+ */
+export function layoutTravelHub<T extends { href: string }>(
+  guides: T[],
+  sections: TravelHubSection[] = TRAVEL_HUB_SECTIONS
+): { sections: TravelHubLayoutSection<T>[]; unplaced: T[] } {
+  const guidesByHref = new Map(guides.map((guide) => [guide.href, guide]));
+  const placed = new Set<string>();
+
+  const laidOut = sections
+    .map((section) => {
+      const groups = section.groups.map((group) => ({
+        title: group.title,
+        guides: group.hrefs.flatMap((href) => {
+          const guide = guidesByHref.get(href);
+          if (!guide || placed.has(href)) return [];
+          placed.add(href);
+          return [guide];
+        }),
+      }));
+
+      let featured: T | undefined;
+      if (section.id === FEATURED_SECTION_ID) {
+        featured = groups.find((group) => group.guides.length > 0)?.guides.shift();
+      }
+
+      const nonEmptyGroups = groups.filter((group) => group.guides.length > 0);
+
+      return {
+        ...section,
+        featured,
+        groups: nonEmptyGroups,
+        count:
+          (featured ? 1 : 0) +
+          nonEmptyGroups.reduce((total, group) => total + group.guides.length, 0),
+      };
+    })
+    .filter((section) => section.count > 0);
+
+  return {
+    sections: laidOut,
+    unplaced: guides.filter((guide) => !placed.has(guide.href)),
+  };
+}
