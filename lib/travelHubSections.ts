@@ -62,6 +62,7 @@ export const TRAVEL_HUB_SECTIONS: TravelHubSection[] = [
           "/travel/luggage-storage-in-seoul-first-time",
           "/travel/how-to-use-subway-lockers-in-seoul",
           "/travel/is-korea-expensive-to-visit-first-time",
+          "/travel/korea-tax-refund-guide-for-tourists",
         ],
       },
       {

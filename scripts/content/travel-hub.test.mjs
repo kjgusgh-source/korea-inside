@@ -75,9 +75,9 @@ test('sections only place existing travel guides', () => {
   assert.deepEqual(unknown, []);
 });
 
-test('the hub keeps all 36 travel guides', () => {
-  assert.equal(new Set(travelGuideHrefs).size, 36);
-  assert.equal(placedHrefs.length, 36);
+test('the hub keeps all 37 travel guides', () => {
+  assert.equal(new Set(travelGuideHrefs).size, 37);
+  assert.equal(placedHrefs.length, 37);
 });
 
 test('section ids are unique anchors and the real travel story is first', () => {
@@ -102,13 +102,13 @@ const renderedHrefs = (layout) => [
 test('the hub renders every travel guide exactly once, in the listed order', () => {
   const layout = layoutTravelHub(guides);
   const rendered = renderedHrefs(layout);
-  assert.equal(rendered.length, 36);
-  assert.equal(new Set(rendered).size, 36);
+  assert.equal(rendered.length, 37);
+  assert.equal(new Set(rendered).size, 37);
   assert.deepEqual(layout.unplaced, []);
   assert.deepEqual(rendered, placedHrefs);
   assert.deepEqual(
     layout.sections.map((section) => [section.id, section.count]),
-    [['real-travel-stories', 1], ['travel-essentials', 16], ['plan-your-trip', 7], ['places-to-go', 12]]
+    [['real-travel-stories', 1], ['travel-essentials', 17], ['plan-your-trip', 7], ['places-to-go', 12]]
   );
 });
 
@@ -134,8 +134,8 @@ test('a second real travel story is shown as a regular card, not dropped', () =>
   assert.deepEqual(story.groups.flatMap((group) => group.guides.map((guide) => guide.href)), [second]);
   assert.equal(story.count, 2);
   const rendered = renderedHrefs(layout);
-  assert.equal(rendered.length, 36);
-  assert.equal(new Set(rendered).size, 36);
+  assert.equal(rendered.length, 37);
+  assert.equal(new Set(rendered).size, 37);
 });
 
 test('a guide listed twice is rendered once, and an unlisted guide is not lost', () => {
