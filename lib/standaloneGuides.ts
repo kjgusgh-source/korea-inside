@@ -174,6 +174,16 @@ export const STANDALONE_TRAVEL_GUIDES = [
     readingTime: "7 min read",
   },
   {
+    id: "korea-tax-refund-guide-for-tourists",
+    category: "travel",
+    categoryLabel: "Travel guide",
+    title: "Korea Tax Refund Guide for Tourists: From Shopping to the Airport",
+    description:
+      "Learn how tax refunds work in Korea: who qualifies, immediate refunds, refund slips, Incheon Airport steps, checked baggage, and current limits.",
+    href: "/travel/korea-tax-refund-guide-for-tourists",
+    readingTime: "9 min read",
+  },
+  {
     id: "naver-map-kakaomap-korea-travel-guide",
     category: "travel",
     categoryLabel: "Travel guide",
