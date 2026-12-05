@@ -20,6 +20,7 @@ import {
  * appear in "Recently published" on the home page.
  */
 export const ARTICLE_PUBLISHED_AT: Record<string, string> = {
+  "/travel/korea-tax-refund-guide-for-tourists": "2026-12-06T08:32:00+09:00",
   "/travel/how-to-book-ktx-tickets-in-korea": "2026-12-03T14:14:04+09:00",
   "/food/how-restaurant-waitlists-work-in-korea": "2026-11-28T23:59:17+09:00",
   "/travel/3-days-in-gangneung": "2026-11-01T22:26:04+09:00",
@@ -167,11 +168,6 @@ export const ARTICLES_WITHOUT_VERIFIED_DATE: readonly string[] = [
   "/memes/form-is-crazy",
   "/memes/lucky-vicky",
   "/nightlife/seoul-after-midnight",
-  // Not on Production yet: added in this change, so it has no Production
-  // deployment time. After the merge, move it to ARTICLE_PUBLISHED_AT with
-  // the success time of the Production deployment that publishes it, and
-  // remove it from this list.
-  "/travel/korea-tax-refund-guide-for-tourists",
 ];
 
 export type Article = {
