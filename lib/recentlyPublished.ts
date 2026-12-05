@@ -167,6 +167,11 @@ export const ARTICLES_WITHOUT_VERIFIED_DATE: readonly string[] = [
   "/memes/form-is-crazy",
   "/memes/lucky-vicky",
   "/nightlife/seoul-after-midnight",
+  // Not on Production yet: added in this change, so it has no Production
+  // deployment time. After the merge, move it to ARTICLE_PUBLISHED_AT with
+  // the success time of the Production deployment that publishes it, and
+  // remove it from this list.
+  "/travel/korea-tax-refund-guide-for-tourists",
 ];
 
 export type Article = {

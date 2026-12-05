@@ -115,6 +115,19 @@ test('travel, food, and K-pop searches find the right pages', () => {
   assert.ok(hrefsFor('seoul').includes('/travel/seoul'));
 });
 
+test('the tax refund guide is found by tax refund searches', () => {
+  const guide = '/travel/korea-tax-refund-guide-for-tourists';
+  assert.equal(hrefsFor('tax refund')[0], guide);
+  assert.equal(hrefsFor('tax free')[0], guide);
+  assert.equal(hrefsFor('airport refund')[0], guide);
+});
+
+test('the sitemap lists each URL once', () => {
+  const urls = sitemap().map((entry) => entry.url);
+  const duplicates = urls.filter((url, i) => urls.indexOf(url) !== i);
+  assert.deepEqual(duplicates, []);
+});
+
 test('every article has a verified publication time or is listed as unverified', () => {
   const articles = getArticles().map((article) => article.href);
   const unverified = new Set(ARTICLES_WITHOUT_VERIFIED_DATE);
