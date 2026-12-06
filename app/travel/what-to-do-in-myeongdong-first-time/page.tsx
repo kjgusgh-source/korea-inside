@@ -251,7 +251,14 @@ export default function WhatToDoInMyeongdongFirstTimePage() {
                 You can find skincare, sheet masks, makeup, sunscreen, lip
                 products, cleansers, and beauty tools. Some stores focus on
                 tourists, and some products may be promoted heavily — browse first,
-                compare prices, check whether tax refund is available, and if a
+                compare prices,{" "}
+                <Link
+                  href="/travel/korea-tax-refund-guide-for-tourists"
+                  className="font-semibold text-[var(--text)] underline decoration-[var(--accent)] decoration-2 underline-offset-4"
+                >
+                  check whether tax refund is available
+                </Link>
+                , and if a
                 staff member recommends many items at once, it is okay to smile
                 and take your time. Myeongdong is convenient for beauty shopping,
                 but convenience is not the same as always cheapest; if you enjoy

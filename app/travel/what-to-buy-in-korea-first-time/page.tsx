@@ -296,6 +296,19 @@ export default function WhatToBuyInKoreaFirstTimePage() {
                   mid-trip or near the end — that avoids carrying bags all over
                   Seoul and regretting early purchases.
                 </p>
+
+                <p>
+                  Shopping at stores marked “Tax Free” or “Tax Refund”? Bring
+                  your passport — eligible visitors can often get part of the
+                  tax back. HAEMIL’s{" "}
+                  <Link
+                    href="/travel/korea-tax-refund-guide-for-tourists"
+                    className="font-semibold text-[var(--text)] underline decoration-[var(--accent)] decoration-2 underline-offset-4"
+                  >
+                    Korea tax refund guide
+                  </Link>{" "}
+                  explains how it works at checkout and at the airport.
+                </p>
               </div>
 
               <div className="space-y-4">
