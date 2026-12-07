@@ -5,6 +5,15 @@ export type KpopMemberProfileFact = {
   value: string;
 };
 
+// Optional reference list rendered at the end of a member page. Only members
+// with verified facts that need attribution set this; pages without it render
+// exactly as before.
+export type KpopMemberSource = {
+  label: string;
+  href: string;
+  detail?: string;
+};
+
 export type KpopMember = {
   id: string;
   name: string;
@@ -25,6 +34,7 @@ export type KpopMember = {
   };
   culturalContext?: string;
   relatedMediaIds?: string[];
+  sources?: KpopMemberSource[];
 };
 
 export type KpopGroup = {
@@ -359,45 +369,52 @@ export const KPOP_GROUPS: KpopGroup[] = [
         watchTitle: "What to notice in a Leeseo fancam",
         contextTitle: "How fans read visual image with Leeseo",
         intro:
-          "Leeseo is a good IVE member to start with if you are learning K-pop through small details. Some new fans search her as “Lee Seo IVE,” but her stage name is usually written as Leeseo. On HAEMIL, this page uses Leeseo because that is the spelling most K-pop fans will recognize. The reason she works well as an entry point is not only that she is young or easy to remember. It is that her page connects several words new fans keep seeing: maknae, fancam, ending fairy, and visual.",
+          "Leeseo (이서) is the youngest member of IVE. She was born in 2007 and debuted with the group on December 1, 2021, at 14. Some new fans search her as “Lee Seo IVE,” but her stage name is usually written as one word: Leeseo. Fans have watched her grow up on stage, which makes her an easy member to follow from IVE’s first single to now — and her fancams below are a good place to start.",
         profileFacts: [
           {
             label: "Stage name",
             value: "Leeseo / 이서.",
           },
           {
+            label: "Birth name",
+            value: "Lee Hyun-seo / 이현서.",
+          },
+          {
+            label: "Born",
+            value: "February 21, 2007.",
+          },
+          {
+            label: "Group",
+            value: "IVE, a six-member girl group.",
+          },
+          {
+            label: "Agency",
+            value: "Starship Entertainment.",
+          },
+          {
+            label: "Group debut",
+            value: "December 1, 2021, with the single album ELEVEN.",
+          },
+          {
+            label: "Place in IVE",
+            value: "The youngest member (maknae).",
+          },
+          {
+            label: "TV",
+            value:
+              "Co-host of SBS’s music show Inkigayo, April 2024 – December 7, 2025.",
+          },
+          {
             label: "Search note",
             value:
               "Some English users search “Lee Seo IVE,” but K-pop fans usually write her stage name as Leeseo.",
           },
-          {
-            label: "Group",
-            value: "IVE.",
-          },
-          {
-            label: "Fan context",
-            value: "Often discussed as IVE’s maknae.",
-          },
-          {
-            label: "Good entry point",
-            value: "Fancams, ending fairy moments, and visual-image talk.",
-          },
-          {
-            label: "Watch for",
-            value:
-              "Expression changes, camera timing, styling, and how her stage image changes by era.",
-          },
-          {
-            label: "Important",
-            value: "Do not read “visual” as a simple beauty ranking.",
-          },
         ],
         whyFansLike: [
-          "Leeseo is often talked about as IVE’s maknae, the youngest member. In K-pop, maknae does not simply mean “the youngest person in the group.” It can shape how fans read a member’s image. People notice growth, confidence, small changes in stage style, and the way the youngest member fits beside older members.",
+          "Leeseo debuted at 14 — Korea JoongAng Daily noted at the time (December 2021) that she was one of the youngest idols in mainstream K-pop. That shapes how fans talk about her: instead of judging one stage, they tend to compare eras and notice how her stage presence has changed since IVE’s first single.",
           "IVE’s image is polished, confident, and very camera-aware. Inside that kind of group, Leeseo often gives beginners a clear way to see how a young idol grows into a strong stage image without losing the feeling of being the maknae.",
           "A full-group IVE stage shows the whole formation, the choreography, and the group mood. A Leeseo fancam narrows the view. You can notice her expression changes, where she looks into the camera, how she handles quieter seconds, and how her styling changes the feeling of the same song. That is often how a new fan suddenly understands one member.",
-          "An ending fairy is the short camera moment at the end of a K-pop stage. It can look simple, but fans notice timing, breathing, eye contact, and expression control. For a younger idol, those few seconds can be especially interesting because you can see the balance between fresh energy and practiced stage awareness.",
-          "Leeseo is also useful for understanding how fans talk about “visual” in K-pop. This does not mean ranking members by looks. It means noticing how styling, facial impression, camera presence, and public image work together.",
+          "She also became a familiar face outside IVE’s own stages. From April 2024 until her final episode on December 7, 2025, she co-hosted SBS’s weekly music show Inkigayo, introducing other artists’ performances as well as appearing with IVE.",
         ],
         watchPoints: [
           "Start with one fancam on this page — a music-show clip, a softer year-end stage, a festival setting, or a tour focus angle. You do not need to watch all of them like homework.",
@@ -413,13 +430,41 @@ export const KPOP_GROUPS: KpopGroup[] = [
             "막내 is a normal Korean word for the youngest person in a family, team, or friend group. In K-pop, it often affects how fans read a member’s image, growth, and place in the group dynamic — not just age. With Leeseo, the word helps explain why fans watch her development over time and why her stage mood can feel fresh inside IVE’s polished image.",
         },
         culturalContext:
-          "With Leeseo, visual talk often connects to her age image too. She debuted young, so fans do not only look at one stage and stop there. They compare eras. They notice when her expressions become sharper, when her styling feels more mature, or when a fancam shows a different side from the group’s main concept. That is a very K-pop way of watching. You are not only asking, “Is this a good performance?” You are also asking, “What changed?” “What kind of image is this comeback giving her?” “Why did this clip make people look twice?” That is why Leeseo is a useful member page for beginners. She helps you understand IVE, but she also helps you understand how K-pop fans watch idols over time. Start with one fancam, then read the maknae guide, then the ending fairy guide, then come back and watch another clip. The page will make more sense the second time.",
+          "Because Leeseo debuted so young, fans rarely judge her by a single stage. They compare eras — when her expressions got sharper, when her styling started to feel more mature, when a fancam showed a side the group’s main concept didn’t. That is a very K-pop way of watching: not only “Was this a good performance?” but “What changed?” Start with one fancam below, then come back for another clip.",
         relatedMediaIds: [
           "leeseo-ive-fancam",
           "leeseo-ive-lion-heart-fancam",
           "leeseo-ive-rebel-heart-music-core-fancam",
           "leeseo-ive-love-dive-hanchedae-fancam",
           "leeseo-ive-love-dive-newark-focus",
+        ],
+        sources: [
+          {
+            label: "IVE official website, member and group profiles",
+            href: "https://ive-official.com/profile/",
+            detail: "birth date, agency, debut date, discography",
+          },
+          {
+            label: "Starship Entertainment statement, via Star News",
+            href: "https://www.starnewskorea.com/music/2025/11/05/2025110515415160736",
+            detail: "November 5, 2025; birth name; in Korean",
+          },
+          {
+            label:
+              "Korea JoongAng Daily, “With idols debuting as young as 14, experts say it’s time for action”",
+            href: "https://www.koreajoongangdaily.com/entertainment/with-idols-debuting-as-young-as-14-experts-say-its-time-for-action/10665130",
+            detail: "December 7, 2021",
+          },
+          {
+            label: "Sports Chosun, report on Inkigayo’s new MCs",
+            href: "https://www.chosun.com/entertainments/broadcast/2024/04/04/GPLA47BHDQ7LOFUDO2KDWIVFWU/",
+            detail: "April 4, 2024; in Korean",
+          },
+          {
+            label: "JTBC News, report on Leeseo’s final Inkigayo episode",
+            href: "https://news.jtbc.co.kr/article/NB12274268",
+            detail: "December 8, 2025; in Korean",
+          },
         ],
       },
     ],

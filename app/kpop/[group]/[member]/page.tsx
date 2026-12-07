@@ -411,6 +411,30 @@ const structuredData = [
             </div>
           )}
         </section>
+
+        {member.sources && member.sources.length > 0 && (
+          <section className="mt-10 rounded-[2rem] border border-[var(--border)] bg-[var(--card)] p-6 shadow-sm md:p-8">
+            <h2 className="text-2xl font-semibold">
+              Sources &amp; further reading
+            </h2>
+
+            <ul className="mt-4 list-disc space-y-2 pl-6 text-sm leading-7 text-[var(--muted)]">
+              {member.sources.map((source) => (
+                <li key={source.href}>
+                  <a
+                    href={source.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="underline underline-offset-4"
+                  >
+                    {source.label}
+                  </a>
+                  {source.detail ? ` — ${source.detail}` : null}
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
       </section>
       <RelatedKpopGuideLinks memberId={member.id} />
       <MoreKpopGuides currentGroupId={group.id} currentMemberId={member.id} />
