@@ -369,7 +369,7 @@ export const KPOP_GROUPS: KpopGroup[] = [
         watchTitle: "What to notice in a Leeseo fancam",
         contextTitle: "How fans read visual image with Leeseo",
         intro:
-          "Leeseo (이서) is the youngest member of IVE. She was born in 2007 and debuted with the group on December 1, 2021, at 14. Some new fans search her as “Lee Seo IVE,” but her stage name is usually written as one word: Leeseo. Fans have watched her grow up on stage, which makes her an easy member to follow from IVE’s first single to now — and her fancams below are a good place to start.",
+          "Leeseo (이서) is the youngest member of IVE. She was born in 2007 and debuted with the group on December 1, 2021, at 14. Some new fans search her as “Lee Seo IVE,” but her stage name is usually written as one word: Leeseo. Fans have watched her grow up on stage, which makes her an easy member to follow from IVE’s first single to now. Her fancams offer a closer look at how her performances have changed over time.",
         profileFacts: [
           {
             label: "Stage name",
