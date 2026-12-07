@@ -131,8 +131,10 @@ export default function WhatIsAPhotocardPage() {
               printed photo of one member tucked inside, you already met a
               photocard. Fans call it a PC, or 포카 (poca) when they are
               writing in Korean fan chatter. The confusing part is not the
-              card itself — it is figuring out how PC, POB, and 포카 fit
-              together, since they get used almost interchangeably online.
+              card itself — it is figuring out where all the other cards
+              come from: pre-order benefits, lucky draws, event cards, and the
+              trading market. This guide walks through each one, plus what to
+              check before you trade.
             </p>
 
             <div className="mt-8 grid gap-4 md:grid-cols-3">
@@ -143,7 +145,7 @@ export default function WhatIsAPhotocardPage() {
                 <p className="mt-2 text-2xl font-semibold">포토카드</p>
                 <p className="mt-2 text-sm leading-6 text-[var(--muted)]">
                   potokadeu — a small printed photo of one member,
-                  usually about the size of a standard trading card.
+                  usually close to credit-card size.
                 </p>
               </div>
 
@@ -183,7 +185,8 @@ export default function WhatIsAPhotocardPage() {
 
               <p className="mt-5 text-base leading-8 text-[var(--muted)]">
                 A photocard is a small printed photo of one member from the
-                group, roughly the size of a standard trading card. It comes
+                group, usually close to the size of a credit card, though the
+                exact size can differ by product. It comes
                 packaged inside the album, and which member you get is left
                 to chance — the card is sealed in before the album ever
                 reaches a store shelf or warehouse.
@@ -196,6 +199,24 @@ export default function WhatIsAPhotocardPage() {
                 members. For a new fan, that is often the first moment
                 K-pop&apos;s collecting culture becomes real instead of
                 theoretical.
+              </p>
+
+              <p className="mt-4 text-base leading-8 text-[var(--muted)]">
+                Before you buy, check the store page for what is actually
+                inside: which version you are getting, how many cards come with
+                it, and whether they are random. It helps to decide in advance
+                how many copies you are comfortable buying for one card. In a
+                Korea Consumer Agency study published in 2023 (survey conducted
+                in 2022), the 194 respondents whose albums came with random
+                items said they had bought the same album 4.1 times on average
+                to get the item they wanted — and if the card you want is your{" "}
+                <Link
+                  href="/kpop/what-does-bias-mean"
+                  className="font-semibold text-[var(--text)] underline decoration-[var(--accent)] decoration-2 underline-offset-4"
+                >
+                  bias
+                </Link>
+                , it is easy to keep going.
               </p>
             </div>
 
@@ -228,6 +249,43 @@ export default function WhatIsAPhotocardPage() {
                 </li>
                 <li>
                   <span className="font-semibold text-[var(--text)]">
+                    Album inclusion:
+                  </span>{" "}
+                  a card that comes inside the album itself. The album or store
+                  page usually lists how many cards are inside and whether they
+                  are random.
+                </li>
+                <li>
+                  <span className="font-semibold text-[var(--text)]">
+                    미공개 포토카드 (unreleased photocard):
+                  </span>{" "}
+                  a phrase Korean store listings use for store-exclusive cards
+                  with photos that are not in the regular album.
+                </li>
+                <li>
+                  <span className="font-semibold text-[var(--text)]">
+                    LD (lucky draw):
+                  </span>{" "}
+                  a store event where buying an album gives you a draw for an
+                  extra card. The cards are limited.
+                </li>
+                <li>
+                  <span className="font-semibold text-[var(--text)]">
+                    RANDOM vs. SET:
+                  </span>{" "}
+                  on store pages, RANDOM usually means you get one version or
+                  card picked at random; SET means you get every version
+                  listed.
+                </li>
+                <li>
+                  <span className="font-semibold text-[var(--text)]">
+                    WTS / WTB / WTT:
+                  </span>{" "}
+                  want to sell, want to buy, want to trade — abbreviations fans
+                  use in trading posts.
+                </li>
+                <li>
+                  <span className="font-semibold text-[var(--text)]">
                     Why it matters:
                   </span>{" "}
                   mixing these up is the easiest way to order the wrong thing
@@ -257,13 +315,158 @@ export default function WhatIsAPhotocardPage() {
             </p>
 
             <p className="mt-4 max-w-3xl text-base leading-8 text-[var(--muted)]">
-              That store-exclusive structure is also why POB tends to
-              disappear fast. It is only offered while pre-orders are open at
-              that particular seller, so once regular sales start, that
-              specific version is generally no longer available through the
-              store itself. Fans who missed the pre-order window are left
+              The conditions are different for each store and each event, so
+              read the notice before you order. A store might give one card
+              per album, one random card out of several designs, or cards only
+              while supplies last or only with the first pressing. Once that
+              window or that stock is gone, the store usually cannot give you
+              that version anymore — which is why fans who missed it end up
               looking for it secondhand.
             </p>
+          </section>
+
+          <section className="rounded-[2rem] border border-[var(--border)] bg-[var(--surface)] p-6 md:p-8">
+            <p className="text-sm font-semibold uppercase tracking-[0.25em] text-[var(--gold)]">
+              Two more kinds of cards
+            </p>
+
+            <h2 className="mt-3 text-3xl font-semibold">
+              Lucky draws and fan event cards
+            </h2>
+
+            <p className="mt-5 max-w-3xl text-base leading-8 text-[var(--muted)]">
+              <span className="font-semibold text-[var(--text)]">
+                Lucky draws.
+              </span>{" "}
+              Some record stores run lucky draw events around a release:
+              buying an album at that store gives you a draw for an extra card,
+              often one you cannot get from other stores. Quantities are
+              limited, so check the store&apos;s event page for how many draws
+              you get per album and when it ends.
+            </p>
+
+            <p className="mt-4 max-w-3xl text-base leading-8 text-[var(--muted)]">
+              <span className="font-semibold text-[var(--text)]">
+                Event cards.
+              </span>{" "}
+              Some cards only go to people who take part in fan events, such
+              as fansign raffles, so they are among the hardest to find later.
+            </p>
+
+            <p className="mt-4 max-w-3xl text-base leading-8 text-[var(--muted)]">
+              The cards you might pick up at a{" "}
+              <Link
+                href="/kpop/kpop-birthday-cafes-korea"
+                className="font-semibold text-[var(--text)] underline decoration-[var(--accent)] decoration-2 underline-offset-4"
+              >
+                fan-run birthday café
+              </Link>{" "}
+              are something else again — they come with the café event, not
+              with an album.
+            </p>
+          </section>
+
+          <section className="rounded-[2rem] border border-[var(--border)] bg-[var(--surface)] p-6 md:p-8">
+            <p className="text-sm font-semibold uppercase tracking-[0.25em] text-[var(--gold)]">
+              Getting the card you want
+            </p>
+
+            <h2 className="mt-3 text-3xl font-semibold">
+              Album, POB, lucky draw — or a trade
+            </h2>
+
+            <ol className="mt-5 max-w-3xl list-decimal space-y-4 pl-6 text-base leading-8 text-[var(--muted)]">
+              <li>
+                <span className="font-semibold text-[var(--text)]">
+                  Buy the album and accept the random part.
+                </span>{" "}
+                Check the store page first, as above.
+              </li>
+              <li>
+                <span className="font-semibold text-[var(--text)]">
+                  For a specific POB, order from that store and read its
+                  notice.
+                </span>{" "}
+                Pre-orders open before a{" "}
+                <Link
+                  href="/kpop/what-does-comeback-mean-in-kpop"
+                  className="font-semibold text-[var(--text)] underline decoration-[var(--accent)] decoration-2 underline-offset-4"
+                >
+                  comeback
+                </Link>{" "}
+                release. Some shops post notices in English — Weverse Shop,
+                for example, lists pre-order gifts in its notices.
+              </li>
+              <li>
+                <span className="font-semibold text-[var(--text)]">
+                  For a lucky draw, check the event page
+                </span>{" "}
+                for the number of draws per album and the end date.
+              </li>
+              <li>
+                <span className="font-semibold text-[var(--text)]">
+                  If you missed all of that, trading is the realistic option.
+                </span>{" "}
+                Read the next section before you pay anyone.
+              </li>
+            </ol>
+          </section>
+
+          <section className="rounded-[2rem] border border-[var(--border)] bg-[var(--surface)] p-6 md:p-8">
+            <p className="text-sm font-semibold uppercase tracking-[0.25em] text-[var(--gold)]">
+              Before you buy or trade secondhand
+            </p>
+
+            <h2 className="mt-3 text-3xl font-semibold">
+              Trading safely: fakes and scams
+            </h2>
+
+            <p className="mt-5 max-w-3xl text-base leading-8 text-[var(--muted)]">
+              There is no easy way to prove a card is real. Official
+              photocards generally do not carry a hologram or authenticity
+              mark, so a good copy can be hard to spot in a photo.
+            </p>
+
+            <p className="mt-4 max-w-3xl text-base leading-8 text-[var(--muted)]">
+              Fakes turn up in large numbers. Korea Customs caught more than
+              1.2 million counterfeit photocards between 2023 and August 2025,
+              according to customs data released by a National Assembly member
+              and reported by Korea JoongAng Daily (October 2025). Separately,
+              in an April 2025 raid announced that September, trademark police
+              seized about 19,000 counterfeit K-pop goods, including
+              photocards, from a supplier accused of selling to shops in
+              Myeongdong (Yonhap News).
+            </p>
+
+            <p className="mt-4 max-w-3xl text-base leading-8 text-[var(--muted)]">
+              Scams happen too, and overseas fans are not left out. In one case
+              reported by The Hankyoreh (January 2023), police in Seoul referred
+              a man to prosecutors for taking nearly 300 million won from people
+              who paid for &ldquo;unreleased&rdquo; photocards he never sent;
+              22 of the 49 victims were foreigners. The same report noted that
+              fans living abroad can struggle to report a scam to Korean police
+              without someone in Korea to help and proof of payment.
+            </p>
+
+            <p className="mt-4 max-w-3xl text-base leading-8 text-[var(--muted)]">
+              A few checks help:
+            </p>
+
+            <ul className="mt-3 max-w-3xl list-disc space-y-3 pl-6 text-base leading-8 text-[var(--muted)]">
+              <li>
+                Ask the seller for a photo of the card next to a note with your
+                username and the date.
+              </li>
+              <li>
+                When trading in Korea, look up the seller&apos;s phone or
+                account number in a fraud-report database before sending
+                money.
+              </li>
+              <li>
+                Be careful about paying a stranger in full upfront, and keep
+                records of every payment and message.
+              </li>
+            </ul>
           </section>
 
           <section className="rounded-[2rem] border border-[var(--border)] bg-[var(--surface)] p-6 md:p-8">
@@ -301,6 +504,76 @@ export default function WhatIsAPhotocardPage() {
                 Open K-pop glossary →
               </Link>
             </div>
+          </section>
+
+          <section className="rounded-[2rem] border border-[var(--border)] bg-[var(--surface)] p-6 md:p-8">
+            <h2 className="text-2xl font-semibold">
+              Sources &amp; further reading
+            </h2>
+
+            <ul className="mt-4 max-w-3xl list-disc space-y-2 pl-6 text-sm leading-7 text-[var(--muted)]">
+              <li>
+                <a
+                  href="https://clik.nanet.go.kr/clikr-collection/policyinfo/207/1037/2023/CLIKC7288010907822154_attach_1.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="underline underline-offset-4"
+                >
+                  Korea Consumer Agency, 2023 report on fandom marketing
+                  consumer issues (팬덤 마케팅 소비자문제 실태조사)
+                </a>
+                , via the National Assembly Library (in Korean)
+              </li>
+              <li>
+                <a
+                  href="https://www.koreajoongangdaily.com/business/the-k-pop-photo-card-frenzy-comes-with-a-catch-heres-how-not-to-get-scammed/11174241"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="underline underline-offset-4"
+                >
+                  {
+                    "Korea JoongAng Daily, “The K-pop photo card frenzy comes with a catch. Here's how not to get scammed.”"
+                  }
+                </a>
+                , October 15, 2025
+              </li>
+              <li>
+                <a
+                  href="https://www.yna.co.kr/view/AKR20250923147900005"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="underline underline-offset-4"
+                >
+                  Yonhap News, report on counterfeit K-pop goods seized by
+                  trademark police
+                </a>
+                , September 2025 (in Korean)
+              </li>
+              <li>
+                <a
+                  href="https://www.hani.co.kr/arti/society/society_general/1075210.html"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="underline underline-offset-4"
+                >
+                  The Hankyoreh, report on photocard fraud involving overseas
+                  fans
+                </a>
+                , January 11, 2023 (in Korean)
+              </li>
+              <li>
+                <a
+                  href="https://kbthink.com/fraud/photo-card.html"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="underline underline-offset-4"
+                >
+                  KB Think, guide to photocard trading fraud
+                </a>
+                {" "}
+                (in Korean)
+              </li>
+            </ul>
           </section>
 
           <section className="rounded-[2rem] border border-[var(--border)] bg-[var(--surface)] p-6 md:p-8">
