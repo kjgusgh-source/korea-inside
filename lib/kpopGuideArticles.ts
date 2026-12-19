@@ -217,13 +217,6 @@ export type KpopGuideArticle = {
       label: "K-pop culture guide",
     },
     {
-      title: "Who Is tripleS?",
-      description:
-        "A friendly first guide to tripleS, the big unit-based girl group that becomes easier when you start with one member, one unit, or one fancam.",
-      href: "/kpop/who-is-triples",
-      label: "Girl group guide",
-    },
-    {
       title: "Who Is CORTIS?",
       description:
         "A friendly first guide to CORTIS, the new BIGHIT MUSIC boy group that K-pop fans are starting to watch.",

@@ -18,6 +18,13 @@ const nextConfig: NextConfig = {
         destination: "https://haemilkorea.com/:path",
         statusCode: 301,
       },
+      {
+        // The "Who Is tripleS?" guide was merged into the tripleS group page
+        // (lib/triplesGroupHub.ts). Send the old guide URL there in one hop.
+        source: "/kpop/who-is-triples",
+        destination: "/kpop/triples",
+        statusCode: 301,
+      },
     ];
   },
 };
