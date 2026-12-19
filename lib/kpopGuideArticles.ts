@@ -7,6 +7,13 @@ export type KpopGuideArticle = {
   
   export const kpopGuideArticles: KpopGuideArticle[] = [
   {
+    title: "BESTie's \"Love Options\": How a 2013 K-pop Song Won Music Bank in 2026",
+    description:
+      "BESTie's 2013 song \"Love Options\" went viral in 2026, reunited the group, and topped Music Bank's K-Chart. Here's how it happened, with dates.",
+    href: "/kpop/bestie-love-options-2026-revival",
+    label: "K-pop culture guide",
+  },
+  {
     title: "K-pop Concert ID Check in Korea: Passport & Ticket Tips",
     description:
       "Going to a K-pop concert in Korea? Learn how ticket name matching, passport checks, presale verification, and venue pickup work before you go.",
