@@ -26,7 +26,7 @@ export const triplesGroupHub = {
     {
       label: "Member codes",
       value:
-        "Members are also known by codes such as S4 or S24. Kim ChaeYeon, for example, is S4.",
+        "Members are also known by codes from S1 to S24. Kim ChaeYeon, for example, is S4.",
     },
     {
       label: "Fandom name",
@@ -50,12 +50,12 @@ export const triplesGroupHub = {
     },
     {
       eyebrow: "Where to start",
-      heading: "An easy first step: Kim ChaeYeon",
+      heading: "One place to start: Kim ChaeYeon",
       paragraphs: [
-        "Starting with a list of 24 names is hard. Starting with one face is much easier, and for many HAEMIL readers that face is Kim ChaeYeon.",
-        "Many Korean viewers knew ChaeYeon before tripleS. She grew up on screen as a child actress and on BoNiHaNi, the after-school children’s TV show many Koreans remember. So when she appears in a tripleS close-up fancam, it can feel a little like seeing someone familiar.",
-        "Watch her “Baby Flower” facecam first, then read her member guide. Once one member feels familiar, a unit song or a full-group stage is easier to follow, and other members start to stand out on their own.",
-        "There is no correct order, though. If a unit song or another member catches your attention first, that is a fine place to begin too.",
+        "Starting with one member can make a 24-member group easier to explore. Kim ChaeYeon (S4) is one place to begin.",
+        "Before tripleS, ChaeYeon was one of the two hosts of BoNiHaNi, EBS’s long-running live children’s show. EBS named her as a current host in its press release for the show’s 4,000th episode in 2019.",
+        "On HAEMIL, you can watch her “Baby Flower” facecam first, then read her member guide. Once one member feels familiar, a unit song or a full-group stage can be easier to follow.",
+        "There is no set order, though. If a unit song or another member catches your attention first, that is a fine place to begin too.",
       ],
     },
   ],
@@ -79,6 +79,11 @@ export const triplesGroupHub = {
     },
   ],
   sources: [
+    {
+      label: "tripleS Japan official website, member profiles",
+      href: "https://www.triples-official.jp/profile/",
+      detail: "24 members, S1 to S24; Kim ChaeYeon is S4",
+    },
     {
       label: "MODHAUS, “Cosmo : the Gate” on the App Store",
       href: "https://apps.apple.com/us/app/cosmo-the-gate/id1617337069",
@@ -104,6 +109,11 @@ export const triplesGroupHub = {
       href: "https://m.etnews.com/20240408000118",
       detail:
         "April 8, 2024; Gravity, “Girls Never Die,” fandom name WAV; in Korean",
+    },
+    {
+      label: "EBS press release on BoNiHaNi’s 4,000th episode",
+      href: "https://about.ebs.co.kr/board/bbs?boardId=31&boardTypeId=1&cmd=view&no=9&option=respond&pageNo=3&postId=10005766794&searchCondition=title&searchKeyword=",
+      detail: "December 1, 2019; Kim ChaeYeon as a current host; in Korean",
     },
   ],
 };
