@@ -270,7 +270,7 @@ export default function SantaKarinaAespa2026FancamsPage() {
               </section>
 
               <section id="dress-and-follow-ups" className="space-y-4 scroll-mt-24">
-                <h2 className={h2Class}>The dress, and the Christmas content that followed</h2>
+                <h2 className={h2Class}>The dress, and aespa&apos;s other Christmas content</h2>
                 <p>
                   The dress was custom-made for Karina by KATHY Atelier, a Vietnamese designer brand.
                   It wasn&apos;t originally for sale, but after the fan meeting the brand opened
@@ -304,8 +304,9 @@ export default function SantaKarinaAespa2026FancamsPage() {
               <section id="fancam-culture" className="space-y-4 scroll-mt-24">
                 <h2 className={h2Class}>Fancams, and respecting the person on stage</h2>
                 <p>
-                  In Korea, a fancam is called a <span lang="ko">직캠</span> (jikcam). It follows one
-                  idol through a whole performance. Music shows post official ones, and fans film their
+                  In Korea, a fancam is called a <span lang="ko">직캠</span> (jikcam). It focuses on
+                  one performer rather than the whole group, often capturing details that a
+                  full-stage video might miss. Music shows post official ones, and fans film their
                   own at concerts and fan events, where the rules on filming depend on the event.
                   That&apos;s how a fan video can turn a fan meeting outfit into a talking point
                   overnight.
@@ -319,8 +320,9 @@ export default function SantaKarinaAespa2026FancamsPage() {
                 </p>
                 <p>
                   If you want to enjoy moments like Santa Karina, the official stage video is a good
-                  place to start. When you share a fan&apos;s video, credit the person who filmed it,
-                  and leave the edits out.
+                  place to start. Before sharing fan-shot footage, check the event&apos;s filming rules
+                  and respect the original creator&apos;s rights. Official uploads are a good place
+                  to start.
                 </p>
               </section>
 
