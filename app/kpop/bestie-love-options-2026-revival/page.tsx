@@ -8,6 +8,10 @@ const path = "/kpop/bestie-love-options-2026-revival";
 const pageUrl = `${siteUrl}${path}`;
 const pageTitle =
   "BESTie's \"Love Options\": How a 2013 K-pop Song Won Music Bank in 2026";
+// First published on haemilkorea.com: the Vercel Production deployment of
+// PR #159 succeeded at this time (Korea time). Do not change it on later edits.
+const publishedAt = "2026-12-20T19:18:29+09:00";
+const publishedLabel = "December 20, 2026";
 const pageDescription =
   "BESTie's 2013 song \"Love Options\" went viral in 2026, reunited the group, and topped Music Bank's K-Chart. Here's how it happened, with dates.";
 
@@ -148,6 +152,7 @@ export default function BestieLoveOptions2026RevivalPage() {
       headline: pageTitle,
       description: pageDescription,
       url: pageUrl,
+      datePublished: publishedAt,
       mainEntityOfPage: { "@type": "WebPage", "@id": pageUrl },
       author: { "@type": "Organization", name: "HAEMIL", url: siteUrl },
       publisher: { "@type": "Organization", name: "HAEMIL", url: siteUrl },
@@ -191,6 +196,9 @@ export default function BestieLoveOptions2026RevivalPage() {
               <h1 className="mt-4 max-w-4xl text-4xl font-semibold leading-[1.12] tracking-tight md:text-6xl">
                 BESTie&apos;s &ldquo;Love Options&rdquo;: How a 2013 K-pop Song Won Music Bank in 2026
               </h1>
+              <p className="mt-5 text-sm text-[var(--muted)]">
+                Published <time dateTime={publishedAt}>{publishedLabel}</time>
+              </p>
             </header>
 
             <div className="mx-auto max-w-3xl space-y-11 px-6 py-9 text-base leading-8 md:mx-0 md:max-w-[62rem] md:px-12 md:py-12 md:text-lg md:leading-9">
