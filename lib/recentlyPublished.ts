@@ -20,6 +20,7 @@ import {
  * appear in "Recently published" on the home page.
  */
 export const ARTICLE_PUBLISHED_AT: Record<string, string> = {
+  "/kpop/bestie-love-options-2026-revival": "2026-12-20T19:18:29+09:00",
   "/travel/korea-tax-refund-guide-for-tourists": "2026-12-06T08:32:00+09:00",
   "/travel/how-to-book-ktx-tickets-in-korea": "2026-12-03T14:14:04+09:00",
   "/food/how-restaurant-waitlists-work-in-korea": "2026-11-28T23:59:17+09:00",
