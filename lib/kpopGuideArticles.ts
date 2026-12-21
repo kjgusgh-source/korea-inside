@@ -7,6 +7,13 @@ export type KpopGuideArticle = {
   
   export const kpopGuideArticles: KpopGuideArticle[] = [
   {
+    title: "Why Santa Karina Went Viral: aespa's 2026 Christmas Fancams Explained",
+    description:
+      "Karina's Santa outfit at aespa's sixth-anniversary fan meeting set off a wave of fancams. Here's what happened, what's confirmed, and how fancam culture works.",
+    href: "/kpop/santa-karina-aespa-2026-fancams",
+    label: "K-pop culture guide",
+  },
+  {
     title: "BESTie's \"Love Options\": How a 2013 K-pop Song Won Music Bank in 2026",
     description:
       "BESTie's 2013 song \"Love Options\" went viral in 2026, reunited the group, and topped Music Bank's K-Chart. Here's how it happened, with dates.",
