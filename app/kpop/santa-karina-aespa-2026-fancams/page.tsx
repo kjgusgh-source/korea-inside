@@ -9,6 +9,10 @@ const path = "/kpop/santa-karina-aespa-2026-fancams";
 const pageUrl = `${siteUrl}${path}`;
 const pageTitle =
   "Why Santa Karina Went Viral: aespa's 2026 Christmas Fancams Explained";
+// First published on haemilkorea.com: the Vercel Production deployment of
+// PR #161 succeeded at this time (Korea time). Do not change it on later edits.
+const publishedAt = "2026-12-21T14:44:00+09:00";
+const publishedLabel = "December 21, 2026";
 const pageDescription =
   "Karina's Santa outfit at aespa's sixth-anniversary fan meeting set off a wave of fancams. Here's what happened, what's confirmed, and how fancam culture works.";
 
@@ -158,6 +162,7 @@ export default function SantaKarinaAespa2026FancamsPage() {
       headline: pageTitle,
       description: pageDescription,
       url: pageUrl,
+      datePublished: publishedAt,
       mainEntityOfPage: { "@type": "WebPage", "@id": pageUrl },
       author: { "@type": "Organization", name: "HAEMIL", url: siteUrl },
       publisher: { "@type": "Organization", name: "HAEMIL", url: siteUrl },
@@ -196,6 +201,9 @@ export default function SantaKarinaAespa2026FancamsPage() {
               <h1 className="mt-4 max-w-4xl text-4xl font-semibold leading-[1.12] tracking-tight md:text-6xl">
                 Why Santa Karina Went Viral: aespa&apos;s 2026 Christmas Fancams Explained
               </h1>
+              <p className="mt-5 text-sm text-[var(--muted)]">
+                Published <time dateTime={publishedAt}>{publishedLabel}</time>
+              </p>
             </header>
 
             <div className="mx-auto max-w-3xl space-y-11 px-6 py-9 text-base leading-8 md:mx-0 md:max-w-[62rem] md:px-12 md:py-12 md:text-lg md:leading-9">
