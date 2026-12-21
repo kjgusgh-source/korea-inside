@@ -321,8 +321,7 @@ export default function SantaKarinaAespa2026FancamsPage() {
                 <p>
                   If you want to enjoy moments like Santa Karina, the official stage video is a good
                   place to start. Before sharing fan-shot footage, check the event&apos;s filming rules
-                  and respect the original creator&apos;s rights. Official uploads are a good place
-                  to start.
+                  and respect the original creator&apos;s rights.
                 </p>
               </section>
 
