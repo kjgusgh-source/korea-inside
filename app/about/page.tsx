@@ -5,6 +5,9 @@ export const metadata: Metadata = {
   title: "About",
   description:
     "HAEMIL shares Korean stories, K-pop moments, food, language, and culture like a local friend explaining Korea to you.",
+  alternates: {
+    canonical: "/about",
+  },
 };
 
 export default function AboutPage() {
