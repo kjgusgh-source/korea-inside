@@ -51,7 +51,54 @@ const relatedGuides = [
       "Map-friendly HAEMIL guides for exploring Korea through neighborhoods, food, local routes, and small details.",
     href: "/travel",
   },
+  {
+    label: "Travel guide",
+    title: "How to Refund a T-money Card in Korea",
+    description:
+      "Where to get your remaining T-money balance back before you leave — convenience stores, subway service desks, T-money Town, refund fees, and limits.",
+    href: "/travel/how-to-refund-a-t-money-card-in-korea",
+  },
 ];
+
+const sources = [
+  {
+    label: "Seoul Metropolitan Government — Public transport fares (Korean)",
+    href: "https://news.seoul.go.kr/traffic/archives/345",
+  },
+  {
+    label: "Seoul Metropolitan Government — Integrated transfer discount (Korean)",
+    href: "https://news.seoul.go.kr/traffic/transfer_discount?tr_code=sweb",
+  },
+  {
+    label:
+      "Seoul Metropolitan Government — Overseas cards at subway ticket machines, Mar 16, 2026 (Korean)",
+    href: "https://www.seoul.go.kr/news/news_report.do?nttNo=454185",
+  },
+  {
+    label: "Visit Seoul — Getting around Seoul",
+    href: "https://english.visitseoul.net/getting-around-seoul/1183",
+  },
+  {
+    label: "Tmoney — Foreigner Guide",
+    href: "https://pay.tmoney.co.kr/ncs/pct/ugd/ReadFrgnGd.dev",
+  },
+  {
+    label: "Seoul Metropolitan Government — Climate Card short-term pass (Korean)",
+    href: "https://news.seoul.go.kr/traffic/archives/510651",
+  },
+  {
+    label: "Seoul Metropolitan Government — 30-day Climate Card end FAQ (Korean)",
+    href: "https://news.seoul.go.kr/traffic/public/climatecard-faq/faq-stop",
+  },
+  {
+    label: "Seoul Metropolitan Government — Climate Card (English)",
+    href: "https://english.seoul.go.kr/seoul-policy-archive/climate-card/",
+  },
+];
+
+const h2Class = "text-2xl font-semibold text-[var(--text)]";
+const sourceLinkClass =
+  "font-semibold text-[var(--text)] underline decoration-[var(--accent)] decoration-2 underline-offset-4";
 
 export const metadata: Metadata = {
   title: pageTitle,
@@ -197,6 +244,8 @@ export default function HowToUseTMoneyCardInKoreaPage() {
                 you get back after the ride.
               </p>
 
+              <h2 className={h2Class}>Where to buy a T-money card</h2>
+
               <p>
                 The easiest place to buy a T-money card is usually a
                 convenience store — travelers already go there for water,
@@ -206,6 +255,8 @@ export default function HowToUseTMoneyCardInKoreaPage() {
                 top-up points. If one store does not have the card you want,
                 try another convenience store — that is normal.
               </p>
+
+              <h2 className={h2Class}>How to top it up</h2>
 
               <p>
                 Recharging is simple, but bring cash. T-money&apos;s foreigner
@@ -228,6 +279,8 @@ export default function HowToUseTMoneyCardInKoreaPage() {
                 some Korean cash for that.
               </p>
 
+              <h2 className={h2Class}>Tap in and tap out</h2>
+
               <p>
                 On the subway, tap at the gate when you enter and tap again when
                 you exit — the system needs both reads to calculate the fare.
@@ -237,6 +290,8 @@ export default function HowToUseTMoneyCardInKoreaPage() {
                 calculate fare and transfer correctly. A missed tap can affect
                 your next ride or transfer.
               </p>
+
+              <h2 className={h2Class}>How transfers work</h2>
 
               <p>
                 Transfers are one of the biggest reasons T-money is useful.
@@ -261,6 +316,8 @@ export default function HowToUseTMoneyCardInKoreaPage() {
                 instead of checking every gate and balance screen.
               </p>
 
+              <h2 className={h2Class}>Small habits that help</h2>
+
               <p>
                 A few small habits help: hold the card ready before the gate
                 instead of digging through your bag while people queue behind
@@ -272,6 +329,8 @@ export default function HowToUseTMoneyCardInKoreaPage() {
                 situation in Korea — restaurant bills, some shops, and regional
                 services may still need cash or another method.
               </p>
+
+              <h2 className={h2Class}>T-money or a Climate Card short-term pass?</h2>
 
               <p>
                 If you are staying mostly in Seoul and riding public transport
@@ -306,12 +365,31 @@ export default function HowToUseTMoneyCardInKoreaPage() {
               </p>
 
               <p className="text-sm italic leading-7 md:text-base">
-                Fares, passes, and payment rules checked on November 21, 2026,
+                Fares, passes, and payment rules checked on December 29, 2026,
                 against the Seoul Metropolitan Government&apos;s transport pages,
                 Seoul&apos;s official tourism site (Visit Seoul), and
                 T-money&apos;s foreigner guide. They can change, so check
                 station notices before you ride.
               </p>
+
+              <div className="space-y-4 border-t border-[var(--border)] pt-8">
+                <h2 className="text-xl font-semibold text-[var(--text)]">Sources</h2>
+                <ul className="space-y-2 text-sm leading-7 md:text-base">
+                  {sources.map((source) => (
+                    <li key={source.href} className="flex gap-3">
+                      <span className="text-[var(--celadon)]">•</span>
+                      <a
+                        href={source.href}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className={sourceLinkClass}
+                      >
+                        {source.label}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </div>
             </div>
           </section>
 
