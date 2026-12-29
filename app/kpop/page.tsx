@@ -9,9 +9,33 @@ import { getPublishedMemberGuides } from "../../lib/publishedGuides";
 import { getKpopGuideArticles } from "../../lib/kpopGuideArticles";
 import { getKpopSoloArtists } from "../../lib/kpopSoloArtists";
 
+const pageTitle = "K-pop Groups, Member Guides, and Fancam Culture";
+const pageDescription =
+  "Find K-pop group pages and member guides, learn fan words like bias and comeback, and see how fancams, music shows, and fan events work in Korea.";
+
+// Next.js replaces the root layout's openGraph and twitter objects instead of
+// merging them, so the shared image, site name and locale are restated here to
+// keep them on /kpop.
 export const metadata: Metadata = {
+  title: pageTitle,
+  description: pageDescription,
   alternates: {
     canonical: "/kpop",
+  },
+  openGraph: {
+    type: "website",
+    siteName: "HAEMIL",
+    title: `${pageTitle} | HAEMIL`,
+    description: pageDescription,
+    url: "/kpop",
+    locale: "en_US",
+    images: ["/brand/haemil-og.png"],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: `${pageTitle} | HAEMIL`,
+    description: pageDescription,
+    images: ["/brand/haemil-og.png"],
   },
 };
 
